@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T10:38:06.285Z",
+  "updatedAt": "2026-11-28T18:26:20.706Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,45 +28,29 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 9592,
-    "projects": 830
+    "articles": 9593,
+    "projects": 836
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261127-GEO001",
-        "ART-20261127-MDA001",
-        "ART-20261127-MDA002",
-        "ART-20261127-ROU001",
-        "ART-20261126-ETH001",
-        "ART-20261126-ETH002",
-        "ART-20261126-LAO001",
-        "ART-20261126-TUN001",
-        "ART-20261125-GHA001",
-        "ART-20261125-MDA001",
-        "ART-20261124-LAO001",
-        "ART-20261124-MAR001",
-        "ART-20261124-ROU001",
-        "ART-20261124-ZAF001",
-        "ART-20261124-ZAF002"
+        "ART-20261126-007018"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "GEO-ROAD-STEPANTSMINDA-BYPASS",
-        "MDA-IND-MOLDOVA-HITECH-PARK",
-        "MDA-WATER-SUSTAINABLE-IRRIGATION",
-        "ETH-ENERGY-DTPI-EAREP-SOLAR-PARK-STUDIES",
-        "LAO-TRANSPORT-LAO-CHINA-RAILWAY",
-        "GHA-RAIL-NATIONAL-RAILWAY-CORRIDORS-PPP",
-        "ROU-RAIL-CONSTANTA-PORT-STAGE3",
-        "ZAF-PORT-CTCT-SPREADERS",
-        "ZAF-PORT-HYDRAULIC-MOORING-UNITS",
-        "ZAF-ROAD-R57-QWAQWA"
+        "DOM-WATER-CLUB-LOS-PRADOS-DRAINAGE",
+        "FJI-ROAD-KAVANAGASAU-ROAD-UPGRADE",
+        "PER-RAIL-LIMA-METRO-L2",
+        "PER-ROAD-ANILLO-VIAL-PERIFERICO",
+        "PER-WATER-PIAA-JULIACA",
+        "PER-ENERGY-BETA-BELAUNDE-TARAPOTO-NORTE"
       ],
-      "updated": [],
+      "updated": [
+        "DOM-ROAD-AUTOPISTA-AMBAR"
+      ],
       "removed": []
     }
   },
