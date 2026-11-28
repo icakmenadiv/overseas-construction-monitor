@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:26:20.706Z",
+  "updatedAt": "2026-11-28T23:36:48.019Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -25,7 +25,7 @@
       "projects": "csv-export"
     },
     "mode": "quick",
-    "requestedMode": "quick"
+    "requestedMode": "reconcile"
   },
   "counts": {
     "articles": 9593,
@@ -33,24 +33,13 @@
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20261126-007018"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [
-        "DOM-WATER-CLUB-LOS-PRADOS-DRAINAGE",
-        "FJI-ROAD-KAVANAGASAU-ROAD-UPGRADE",
-        "PER-RAIL-LIMA-METRO-L2",
-        "PER-ROAD-ANILLO-VIAL-PERIFERICO",
-        "PER-WATER-PIAA-JULIACA",
-        "PER-ENERGY-BETA-BELAUNDE-TARAPOTO-NORTE"
-      ],
-      "updated": [
-        "DOM-ROAD-AUTOPISTA-AMBAR"
-      ],
+      "added": [],
+      "updated": [],
       "removed": []
     }
   },
