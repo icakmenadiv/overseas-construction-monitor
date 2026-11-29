@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:59:34.813Z",
+  "updatedAt": "2026-11-29T21:10:56.404Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,24 +28,74 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 9593,
-    "projects": 836
+    "articles": 9610,
+    "projects": 846
   },
   "diff": {
     "articles": {
-      "added": [],
+      "added": [
+        "ART-20261129-CHN001",
+        "ART-20261128-IRN001",
+        "ART-20261128-IRN002",
+        "ART-20261127-CHN001",
+        "ART-20261127-CHN002",
+        "ART-20261127-IRN001",
+        "ART-20261127-SGP001",
+        "ART-20261127-VNM001",
+        "ART-20261127-VNM002",
+        "ART-20261126-000001",
+        "ART-20261126-000002",
+        "ART-20261126-CHN001",
+        "ART-20261126-IRQ001",
+        "ART-20261126-SAU001",
+        "ART-20261126-SGP001",
+        "ART-20261126-VNM001",
+        "ART-20261125-IRQ001"
+      ],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [],
-      "updated": [],
+      "added": [
+        "CHN-ENERGY-TASHAN-PHASE3-COAL",
+        "CHN-TRANSPORT-WUDANG-CHANGSHUN-EXPRESSWAY",
+        "CHN-WATER-MEIPATANG-RESERVOIR",
+        "IRQ-AIR-NEW-BAGHDAD-INTERNATIONAL-AIRPORT",
+        "MEX-WATER-ZUMPANGO-POTABILIZATION-NORTH-LINE",
+        "SAU-URBAN-AJYAD-RESIDENTIAL-TOWER",
+        "SGP-DIGITAL-ONE-COMCENTRE-ODP",
+        "SGP-TRANSPORT-TANJONG-PAGAR-ROAD-UPGRADE",
+        "VNM-DIGITAL-VTS-SUBMARINE-CABLE",
+        "VNM-SOC-PHUQUOC-APEC-CONVENTION-CENTER"
+      ],
+      "updated": [
+        "IRN-RAIL-CHABAHAR-ZAHEDAN",
+        "IRQ-TRANSPORT-DEVELOPMENT-ROAD",
+        "DOM-ROAD-AUTOPISTA-AMBAR",
+        "DOM-WATER-CLUB-LOS-PRADOS-DRAINAGE",
+        "ETH-ENERGY-DTPI-EAREP-SOLAR-PARK-STUDIES",
+        "FJI-ROAD-KAVANAGASAU-ROAD-UPGRADE",
+        "GEO-ROAD-STEPANTSMINDA-BYPASS",
+        "GHA-RAIL-NATIONAL-RAILWAY-CORRIDORS-PPP",
+        "LAO-TRANSPORT-LAO-CHINA-RAILWAY",
+        "MDA-IND-MOLDOVA-HITECH-PARK",
+        "MDA-WATER-SUSTAINABLE-IRRIGATION",
+        "PER-ENERGY-BETA-BELAUNDE-TARAPOTO-NORTE",
+        "PER-RAIL-LIMA-METRO-L2",
+        "PER-ROAD-ANILLO-VIAL-PERIFERICO",
+        "PER-WATER-PIAA-JULIACA",
+        "ROU-RAIL-CONSTANTA-PORT-STAGE3",
+        "VNM-RAIL-NORTHSOUTH-HSR",
+        "ZAF-PORT-CTCT-SPREADERS",
+        "ZAF-PORT-HYDRAULIC-MOORING-UNITS",
+        "ZAF-ROAD-R57-QWAQWA"
+      ],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-11-28",
-    "articlePublishedDate": "2026-11-27",
+    "articleCollectedDate": "2026. 11. 30",
+    "articlePublishedDate": "2026. 11. 29",
     "projectUpdatedDate": "2026-11-27"
   }
 }
