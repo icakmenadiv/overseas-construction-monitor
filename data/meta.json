@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:41:17.301Z",
+  "updatedAt": "2026-11-30T12:19:10.806Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,37 +28,66 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4640,
-    "projects": 809
+    "articles": 4659,
+    "projects": 817
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261130-JPN001",
-        "ART-20261127-JPN001",
-        "ART-20261127-JPN002",
-        "ART-20261127-JPN003",
-        "ART-20261127-JPN004",
-        "ART-20261127-KHM001",
-        "ART-20261127-UZB001",
-        "ART-20261127-UZB002",
-        "ART-20261126-KHM001",
-        "ART-20261126-UZB001"
+        "ART-20261130-TZA001",
+        "ART-20261129-JOR001",
+        "ART-20261129-JOR002",
+        "ART-20261129-JOR003",
+        "ART-20261129-LBY001",
+        "ART-20261129-PAK001",
+        "ART-20261128-UKR001",
+        "ART-20261127-ARG001",
+        "ART-20261127-KEN001",
+        "ART-20261127-SDN001",
+        "ART-20261127-UKR002",
+        "ART-20261127-UKR003",
+        "ART-20261126-ARG001",
+        "ART-20261126-ARM001",
+        "ART-20261126-JOR001",
+        "ART-20261126-JOR003",
+        "ART-20261126-KEN001",
+        "ART-20261126-KEN002",
+        "ART-20261126-UKR001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
+        "JOR-LOG-AQABA-MAAN-DRY-PORT",
+        "JOR-SOC-MAFRAQ-GOV-HOSPITAL-EXPANSION",
+        "KEN-ROAD-MAU-MAU-LOT1A-KIAMBU",
+        "ARG-ENERGY-AMBA-I-TRANSMISSION",
+        "ARG-OILGAS-ARGENTINA-LNG",
+        "LBY-AIR-BENGHAZI-INTERNATIONAL-AIRPORT",
+        "TZA-TRANSPORT-CHUINI-FISHING-PORT",
+        "UKR-ENERGY-VOLYN-WIND-II"
+      ],
+      "updated": [
+        "JOR-WATER-NATIONAL-CARRIER",
+        "ARM-TRANSPORT-TRIPP-CORRIDOR",
+        "KEN-HEALTH-NANYUKI-EBOLA-QUARANTINE",
+        "EGY-IND-XIN-FENG-MING-POLYESTER-COMPLEX",
+        "EGY-TRANSPORT-BENI-SUEF-AL-SHAMLA-BRIDGE",
+        "IRN-RAIL-CHABAHAR-ZAHEDAN",
+        "IRQ-TRANSPORT-DEVELOPMENT-ROAD",
+        "TKM-OILGAS-TAPI-SERHETABAT-HERAT",
+        "TUR-RAIL-HALKALI-KAPIKULE",
+        "TUR-ROAD-ANKARA-KIRIKKALE-DELICE-HWY-ITS",
+        "TUR-URBAN-SAZLIBOSNA-1B-2ETAP-INFRA",
         "UZB-URBAN-NEW-TASHKENT-INFRASTRUCTURE"
       ],
-      "updated": [],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-11-30",
     "articlePublishedDate": "2026-11-30",
-    "projectUpdatedDate": "2026-11-29"
+    "projectUpdatedDate": "2026. 11. 29"
   }
 }
