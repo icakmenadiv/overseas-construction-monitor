@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:29:00.795Z",
+  "updatedAt": "2026-12-01T19:49:54.500Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,49 +24,82 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4712,
-    "projects": 853
+    "articles": 4742,
+    "projects": 873
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261130-AZE001",
-        "ART-20261130-ISR001",
-        "ART-20261130-NPL001",
-        "ART-20261130-NPL002",
-        "ART-20261130-TJK001",
-        "ART-20261129-NPL001",
-        "ART-20261129-NPL002",
-        "ART-20261128-MNG001",
-        "ART-20261127-BLR001",
-        "ART-20261127-BWA001",
-        "ART-20261127-TJK001"
+        "ART-20261201-BGD001",
+        "ART-20261201-BGD002",
+        "ART-20261201-QAT001",
+        "ART-20261201-QAT002",
+        "ART-20261130-BGD001",
+        "ART-20261130-BGD002",
+        "ART-20261130-CZE001",
+        "ART-20261130-IND001",
+        "ART-20261130-IND002",
+        "ART-20261130-RUS001",
+        "ART-20261129-IND001",
+        "ART-20261129-MYS001",
+        "ART-20261129-MYS002",
+        "ART-20261129-QAT001",
+        "ART-20261129-QAT002",
+        "ART-20261128-CZE001",
+        "ART-20261128-IND001",
+        "ART-20261201-LKA001",
+        "ART-20261201-LKA003",
+        "ART-20261201-LKA004",
+        "ART-20261130-CHL001",
+        "ART-20261130-COL001",
+        "ART-20261130-LKA002",
+        "ART-20261130-RWA001",
+        "ART-20261127-COL001",
+        "ART-20261127-ECU001",
+        "ART-20261127-ECU002",
+        "ART-20261127-GNQ001",
+        "ART-20261127-PNG001",
+        "ART-20261127-RWA001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "AZE-RAIL-ARAZ-VALLEY-INDUSTRIAL-PARK",
-        "NPL-ROAD-BAGMATI-PATHLAIYA",
-        "NPL-HYDRO-TAMAKOSHI-V-99MW",
-        "MNG-RAIL-BAGAKHANGAI-KHUSHIG-VALLEY",
-        "BWA-SOC-28-POLICE-STATIONS",
-        "TJK-SOC-KHUJAND-SUGHD-ARENA"
+        "BGD-AIR-HSIA-TERMINAL-3-OPERATION",
+        "QAT-SOC-35-SCHOOLS-UPGRADES-PHASE1",
+        "QAT-TRANSPORT-QAF-ACCESS-ROADS-MEDICAL-FACILITY",
+        "BGD-BRIDGE-SOMESHWARI-3-W1",
+        "BGD-ROAD-CUMILLA-BRAHMANBARIA-N102",
+        "CHL-TRANSPORT-PUENTE-CHACAO",
+        "COL-WATER-ACUEDUCTO-EL-SABLE",
+        "CZE-ROAD-OKRISKY-KRAHULOV-BYPASS",
+        "IND-WATER-ANDHERI-MEDIUM-IRRIGATION",
+        "RUS-ROAD-MOSCOW-MALYGINA-OVERPASS",
+        "IND-RAIL-KAKDWIP-GANGASAGAR",
+        "MYS-ENERGY-SABAH-SOUTHERN-MADANI-LINK",
+        "MYS-TRANSPORT-LTB-MIRI-SECTION",
+        "QAT-ENERGY-SEMAISMA-8-SUPER-SUBSTATION",
+        "QAT-IND-TRUCK-HEAVY-EQUIPMENT-PARKING",
+        "IND-PETCHEM-RAMAYAPATNAM-REFINERY",
+        "ECU-ROAD-CUENCA-MOLLETURO-EMPALME",
+        "ECU-ROAD-E25-SD-LOS-BANCOS",
+        "PNG-AIR-WEWAK-BORAM-AIRPORT-UPGRADE",
+        "RWA-IND-STEELRWA-DRI-PLANT"
       ],
-      "updated": [],
-      "removed": [
-        "KEN-ROAD-MAU-MAU-LOT1A-KIAMBU"
-      ]
+      "updated": [
+        "CZE-ENERGY-DUKOVANY-5-6-KHNP"
+      ],
+      "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-01",
-    "articlePublishedDate": "2026-11-30",
-    "projectUpdatedDate": "2026-11-30"
+    "articleCollectedDate": "2026-12-02",
+    "articlePublishedDate": "2026-12-01",
+    "projectUpdatedDate": "2026-12-01"
   }
 }
