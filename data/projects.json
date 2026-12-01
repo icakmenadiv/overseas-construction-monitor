@@ -1,5 +1,20 @@
 [
   {
+    "프로젝트 고유값": "AZE-RAIL-ARAZ-VALLEY-INDUSTRIAL-PARK",
+    "프로젝트명": "Araz Valley Economic Zone Industrial Park Railway Siding",
+    "지역": "유럽",
+    "국가": "아제르바이잔",
+    "섹터": "교통",
+    "발주처": "Tikinti-Təchizat Birliyi LLC / Azerbaijan Ministry of Economy",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-11-30",
+    "대표 기사 고유값": "ART-20261130-AZE001",
+    "비고": "2026-11-30 Hovers Group이 Araz Valley 산업단지 철도 인입선 공사 낙찰자로 선정됨. Horadiz–Aghband 노선 연결 기반시설이며, 보도된 계약액은 AZN 16.419mn(USD 9.66mn 환산)이나 공식 총사업비는 확인되지 않음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "BRA-ROAD-BH-BELVEDERE-INTERCHANGE",
     "프로젝트명": "Belo Horizonte Trevo do Belvedere 교차로 확장사업",
     "지역": "중남미",
@@ -12,6 +27,21 @@
     "최근 업데이트일": "2026-11-30",
     "대표 기사 고유값": "ART-20261130-BRA002",
     "비고": "MGC-356 3차로 조성 및 Avenida Raja Gabaglia 고가교 확폭(5→6차로), 연결로·램프 개선사업. 2026-11-30 기준 새 공정이 진행 중이며 고가교 콘크리트 타설 완료, 방호벽 설치·램프 조정 진행. 환경보상으로 약 3,000그루 식재와 25,000㎡ 이상 녹지 공원 편입 등이 포함됨. 공식 사업비·시공사 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "NPL-ROAD-BAGMATI-PATHLAIYA",
+    "프로젝트명": "Bagmati–Pathlaiya Section and Bridges Upgrade, Mahendra Highway",
+    "지역": "아시아",
+    "국가": "네팔",
+    "섹터": "교통",
+    "발주처": "Department of Roads / SRCTIP",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-11-30",
+    "대표 기사 고유값": "ART-20261130-NPL001",
+    "비고": "2026-11-30 1·2공구 낙찰: 1공구 EKK–Motidan JV, 2공구 China MCC 17 Group. 계약액은 각각 NPR 4.723bn·NPR 6.425bn; 공식 USD 총사업비 미확인. 기사ID ART-20261130-NPL002도 동일 사업 2공구 후속으로 연결.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -135,6 +165,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "NPL-HYDRO-TAMAKOSHI-V-99MW",
+    "프로젝트명": "Tamakoshi V Hydropower Project",
+    "지역": "아시아",
+    "국가": "네팔",
+    "섹터": "에너지",
+    "발주처": "Tamakoshi V Hydropower Company / Nepal Electricity Authority",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-11-29",
+    "대표 기사 고유값": "ART-20261129-NPL001",
+    "비고": "2026-11-29 공정률 30%, 99.8MW 사업. NPR 21.14bn은 보도상 추정액으로 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "PAN-WATER-PANAMA-SAN-MIGUELITO-SEWER-OM",
     "프로젝트명": "Panama and San Miguelito Sanitary Sewer System O&M and Improvement Contract",
     "지역": "중남미",
@@ -177,6 +222,21 @@
     "최근 업데이트일": "2026-11-28",
     "대표 기사 고유값": "ART-20261128-BOL001",
     "비고": "2026-11-28 협약 체결; 공사개시명령 발급 전; 발표액 Bs 60mn",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "MNG-RAIL-BAGAKHANGAI-KHUSHIG-VALLEY",
+    "프로젝트명": "Bagakhangai–Khushig Valley–Emeelt Railway (New Station–Tolgoit connection)",
+    "지역": "아시아",
+    "국가": "몽골",
+    "섹터": "교통",
+    "발주처": "Mongolian Railway (MTZ) / Ulaanbaatar Railway (UBTZ)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-11-28",
+    "대표 기사 고유값": "ART-20261128-MNG001",
+    "비고": "2026-11-28 신역–톨고이트 17.4km 연결선 개통. 127.1km 바가항가이–후시그밸리–에멜트 철도의 연장으로 기존 식별값 재사용. 공식 USD 사업비 미공개.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -223,6 +283,21 @@
     "대표 기사 고유값": "ART-20261128-PRY002",
     "비고": "관련 기사: ART-20261128-PRY001. 연면적 22,420㎡; 2027년 하반기 준공 목표.",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "BWA-SOC-28-POLICE-STATIONS",
+    "프로젝트명": "Botswana 28 Police Stations and 196 Staff Housing Project",
+    "지역": "아프리카",
+    "국가": "보츠와나",
+    "섹터": "사회인프라",
+    "발주처": "보츠와나 정부 / Botswana Police Service",
+    "사업비(달러 기준 추정액)": "USD 129.78mn",
+    "사업비 환산 환율 / 기준": "BWP 1.795bn × USD/BWP 0.0723 (Bank of Botswana, 2026-11-27)",
+    "현재 단계": "completion",
+    "최근 업데이트일": "2026-11-27",
+    "대표 기사 고유값": "ART-20261127-BWA001",
+    "비고": "관련 기사: ART-20261127-KEN001. 105km 구간, KSh 4.567bn, 공정률 88%; 2027년 4월 완료 목표. 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "HKG-ROAD-ROUTE11-TSING-LONG-BRIDGE",
@@ -315,21 +390,6 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
-    "프로젝트 고유값": "KEN-ROAD-MAU-MAU-LOT1A-KIAMBU",
-    "프로젝트명": "Mau Mau Roads Project Lot 1A (Kiambu Section)",
-    "지역": "아프리카",
-    "국가": "케냐",
-    "섹터": "교통",
-    "발주처": "",
-    "사업비(달러 기준 추정액)": "미확인",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "construction",
-    "최근 업데이트일": "2026. 11. 27",
-    "대표 기사 고유값": "ART-20261127-KEN001",
-    "비고": "관련 기사: ART-20261127-KEN001. 105km 구간, KSh 4.567bn, 공정률 88%; 2027년 4월 완료 목표. 공식 USD 사업비 미확인.",
-    "대표 기사 정보 분류": "프로젝트 정보"
-  },
-  {
     "프로젝트 고유값": "NZL-SOC-REX-MORPETH-RECREATION-HUB",
     "프로젝트명": "Rex Morpeth Recreation Hub",
     "지역": "태평양",
@@ -418,6 +478,21 @@
     "대표 기사 고유값": "ART-20261127-PRY001",
     "비고": "관련 기사: ART-20261127-PRY001. 최신 MOPC 발표 계약액은 과라니화로 공표. 전체 공식 USD 투자액과 계약액을 구분함.",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "TJK-SOC-KHUJAND-SUGHD-ARENA",
+    "프로젝트명": "Sughd Arena Sports Palace, Khujand",
+    "지역": "중앙아시아",
+    "국가": "타지키스탄",
+    "섹터": "사회인프라",
+    "발주처": "Capital Construction Department of Sughd Region",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-11-27",
+    "대표 기사 고유값": "ART-20261127-TJK001",
+    "비고": "2026-11-27 환기설비 설치 후속공사 입찰 공고; 제안 마감 2026-12-07. 전체 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "UAE-TRANSPORT-ETIHAD-RAIL-PASSENGER-NETWORK",
