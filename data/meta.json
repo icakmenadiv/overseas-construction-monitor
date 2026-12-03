@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:48:22.329Z",
+  "updatedAt": "2026-12-03T17:31:34.727Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,30 +28,90 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4776,
-    "projects": 890
+    "articles": 4803,
+    "projects": 923
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261130-SAU001",
-        "ART-20261130-SAU002",
-        "ART-20261129-SAU001"
+        "ART-20261203-IDN001",
+        "ART-20261202-IDN001",
+        "ART-20261202-UAE001",
+        "ART-20261201-IDN001",
+        "ART-20261201-IDN002",
+        "ART-20261201-UAE001",
+        "ART-20261201-USA001",
+        "ART-20261201-USA002",
+        "ART-20261130-IDN001",
+        "ART-20261130-UAE003",
+        "ART-20261130-USA001",
+        "ART-20261202-KEN001",
+        "ART-20261202-PAK001",
+        "ART-20261202-SDN001",
+        "ART-20261202-SGP001",
+        "ART-20261202-UZB001",
+        "ART-20261202-UZB002",
+        "ART-20261202-WSM001",
+        "ART-20261201-BOL001",
+        "ART-20261201-SLV001",
+        "ART-20261201-UZB001",
+        "ART-20261201-UZB002",
+        "ART-20261130-NZL001",
+        "ART-20261130-NZL002",
+        "ART-20261130-NZL003",
+        "ART-20261130-VNM001",
+        "ART-20261130-VNM002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "SAU-SOC-STADIUM-DEVELOPMENT-PROGRAM"
+        "BOL-WATER-LAPAZ-METRO-GROUNDWATER-SUPPLY",
+        "JPN-URBAN-NAKANO-SUNPLAZA-REDEVELOPMENT",
+        "THA-RAIL-THREE-AIRPORT-HSR",
+        "EGY-URBAN-HOUSING-FOR-ALL-PHASE8-51144",
+        "IDN-ENV-DENPASAR-RAYA-PSEL",
+        "JPN-URBAN-HAKATA-EAST2-OFFICE",
+        "KEN-OIL-SOUTH-LOKICHAR-DEVELOPMENT",
+        "KGZ-ROAD-BALYKCHY-BOKONBAEV-KARAKOL",
+        "KGZ-WATER-GULCHO-AKSUU-SANITATION",
+        "PAK-ROAD-INDUS-HWY-CAREC-TRANCHE3",
+        "UAE-ROAD-DUBAI-NAD-HESSA-AL-AWIR-PH1",
+        "UKR-TRANSPORT-EUROGAUGE-LVIV",
+        "UKR-TRANSPORT-WESTERN-RAIL-STUDIES",
+        "WSM-ROAD-MALIE-AFEGA-BRIDGE",
+        "ARG-WATER-PERGAMINO-FLOOD-CONTROL-DAM",
+        "JPN-RAIL-HOKKAIDO-SHINKANSEN-SAPPORO",
+        "KGZ-WATER-APKAN-OTUKCHU-REHABILITATION",
+        "KHM-TRANSPORT-FUNAN-TECHO-CANAL",
+        "LBY-DIGITAL-BAB-TRIPOLI-1-INFRASTRUCTURE",
+        "SLV-WATER-ILOPANGO-POTABLE-WATER-PLANT",
+        "UAE-TRANSPORT-DUBAI-SHARJAH-TRACKLESS-TRAM",
+        "UZB-SOC-NEW-TASHKENT-FOOTBALL-STADIUM",
+        "CHN-TRANSPORT-SHENZHEN-METRO-LINE29-PHASE1",
+        "EGY-ENERGY-EKTSADIYA-500KV-LINE",
+        "IRN-ROAD-YADEGAR-IMAM-WEST-BRANCH",
+        "MEX-ENERGY-LA-ALEGRIA-SOLAR-BESS",
+        "NZL-ENERGY-SOUTHERN-POWER-FEED",
+        "NZL-TRANSPORT-LOWER-WAITAWHEta-BRIDGE-REPLACEMENT",
+        "NZL-WATER-FEATHERSTON-WATERMAIN-RENEWALS",
+        "UAE-ROAD-AL-ITTIHAD-AL-NAHDA-UPGRADE",
+        "USA-OILGAS-SABINE-PASS-SPL-EXPANSION-PHASE1",
+        "VNM-AIR-LONG-THANH-PHASE1-COMPONENT-3",
+        "IRQ-ROAD-BAGHDAD-DOUBLE-DECKER-SUSPENSION-LINK"
       ],
-      "updated": [],
+      "updated": [
+        "UZB-URBAN-NEW-TASHKENT-INFRASTRUCTURE",
+        "ARG-OILGAS-ARGENTINA-LNG",
+        "TUR-RAIL-HALKALI-KAPIKULE"
+      ],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-03",
-    "articlePublishedDate": "2026-12-02",
-    "projectUpdatedDate": "2026-12-01"
+    "articleCollectedDate": "2026-12-04",
+    "articlePublishedDate": "2026-12-03",
+    "projectUpdatedDate": "2026-12-03"
   }
 }
