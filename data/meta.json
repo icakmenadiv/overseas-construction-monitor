@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:24:49.628Z",
+  "updatedAt": "2026-12-05T23:20:43.178Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -33,35 +33,12 @@
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20261204-FJI001",
-        "ART-20261204-PER001",
-        "ART-20261204-URY001",
-        "ART-20261203-PER001",
-        "ART-20261202-DOM001",
-        "ART-20261202-DOM002",
-        "ART-20261202-FJI003",
-        "ART-20261202-PER001",
-        "ART-20261201-PER002",
-        "ART-20261201-PER003",
-        "ART-20261201-PER004",
-        "ART-20261201-PER005"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [
-        "LAO-TRANSPORT-MEKONG-VIENTIANE-CAMBODIA-ROUTE",
-        "DOM-TRANSPORT-RESILIENT-CONNECTIVITY-PROGRAM",
-        "FJI-URBAN-WESTIN-FIJI-REDEVELOPMENT",
-        "LAO-DIGITAL-HIGH-SPEED-NETWORK-SILK-ROAD",
-        "PER-DIGITAL-PORT-COMMUNITY-SYSTEM",
-        "PER-ENERGY-SOLIMANA-SOLAR-PLANT",
-        "PER-ROAD-PNI-CANTA-QUIVES-ROUTES-CUI2548012",
-        "PER-ROAD-PNI-ICA-LOS-AQUIJES-ROUTES-CUI2464852",
-        "PER-ROAD-PNI-LA-LIBERTAD-SANTIAGO-CHUCO-CUI2515902"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     }
