@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:58:19.132Z",
+  "updatedAt": "2026-12-06T04:01:38.171Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,8 +24,8 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
     "articles": 4837,
@@ -35,75 +35,12 @@
     "articles": {
       "added": [],
       "updated": [],
-      "removed": [
-        "ART-20261204-AUS001",
-        "ART-20261204-AUS002",
-        "ART-20261204-AUS003",
-        "ART-20261204-BGD001",
-        "ART-20261204-ETH001",
-        "ART-20261204-GUM001",
-        "ART-20261204-KAZ001",
-        "ART-20261204-KAZ002",
-        "ART-20261204-MAR001",
-        "ART-20261204-MDA001",
-        "ART-20261204-MYS001",
-        "ART-20261204-NGA001",
-        "ART-20261204-ROU001",
-        "ART-20261204-TUN001",
-        "ART-20261204-TUN002",
-        "ART-20261203-BGD001",
-        "ART-20261203-CAN001",
-        "ART-20261203-GEO001",
-        "ART-20261203-GEO002",
-        "ART-20261203-GUM001",
-        "ART-20261203-MOZ001",
-        "ART-20261203-MYS001",
-        "ART-20261203-MYS002",
-        "ART-20261203-NGA001",
-        "ART-20261203-QAT001",
-        "ART-20261203-ROU001",
-        "ART-20261203-ROU002",
-        "ART-20261202-BGD001",
-        "ART-20261202-DZA001",
-        "ART-20261202-IND001",
-        "ART-20261202-IND002",
-        "ART-20261202-IND003",
-        "ART-20261202-MDA001",
-        "ART-20261202-ROU001",
-        "ART-20261202-RUS001",
-        "ART-20261201-BHR001",
-        "ART-20261201-CAN004",
-        "ART-20261201-CAN005",
-        "ART-20261201-IND001",
-        "ART-20261204-TJK001",
-        "ART-20261203-AZE001",
-        "ART-20261203-COL001",
-        "ART-20261203-ISR001",
-        "ART-20261203-LKA001",
-        "ART-20261203-NIC001",
-        "ART-20261203-NPL001",
-        "ART-20261202-AZE001",
-        "ART-20261202-COL001",
-        "ART-20261202-ECU001",
-        "ART-20261202-ECU002",
-        "ART-20261202-NPL001",
-        "ART-20261202-TWN001",
-        "ART-20261204-GNQ001",
-        "ART-20261201-CHL001",
-        "ART-20261201-COL001",
-        "ART-20261201-NIC001",
-        "ART-20261201-PNG001",
-        "ART-20261201-PNG002",
-        "ART-20261130-AZE002"
-      ]
+      "removed": []
     },
     "projects": {
       "added": [],
       "updated": [],
-      "removed": [
-        "TUN-ENERGY-TATAOUINE-2-SOLAR",
-        "TUN-TRANSPORT-TUNIS-CARTHAGE-AIRPORT-EXPANSION"
-      ]
+      "removed": []
     }
   },
   "latest": {
