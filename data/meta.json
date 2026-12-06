@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:11:03.742Z",
+  "updatedAt": "2026-12-06T21:15:30.345Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,24 +28,51 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4837,
-    "projects": 988
+    "articles": 4852,
+    "projects": 998
   },
   "diff": {
     "articles": {
-      "added": [],
+      "added": [
+        "ART-20261207-IRQ002",
+        "ART-20261204-SAU001",
+        "ART-20261204-SAU002",
+        "ART-20261204-VNM001",
+        "ART-20261203-CHN001",
+        "ART-20261203-MEX001",
+        "ART-20261203-MEX002",
+        "ART-20261203-MEX003",
+        "ART-20261203-SAU001",
+        "ART-20261203-VNM001",
+        "ART-20261207-IRQ001",
+        "ART-20261202-MEX001",
+        "ART-20261202-SAU001",
+        "ART-20261202-SGP002",
+        "ART-20261202-VNM001"
+      ],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [],
+      "added": [
+        "SAU-ENERGY-HVDC-EAST-CENTRAL-INTERCONNECTION",
+        "VNM-ROAD-HANOI-NH1A-SPATIAL-AXIS",
+        "IRQ-OILGAS-ZUBAIR-1-DEPOT-TURBOPUMPS",
+        "MEX-RAIL-IRAPUATO-GUADALAJARA-SIGNALING",
+        "MEX-RAIL-MEXICO-QUERETARO-PASSENGER-TRAIN",
+        "MEX-RAIL-QUERETARO-SALTILLO-SECTION-V",
+        "SAU-TRANSPORT-NORTH-SOUTH-RAIL-PHOSPHATE3-SECTION2",
+        "VNM-ENERGY-PHUQUOC-APEC-GRID",
+        "SAU-IND-RED-SEA-ALUMINIUM-INDUSTRIAL-COMPLEX",
+        "VNM-IND-DONGANH-IP-INFRA"
+      ],
       "updated": [],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-05",
-    "articlePublishedDate": "2026-12-04",
+    "articleCollectedDate": "2026-12-07",
+    "articlePublishedDate": "2026-12-05",
     "projectUpdatedDate": "2026-12-04"
   }
 }
