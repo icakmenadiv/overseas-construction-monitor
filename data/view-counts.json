@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:27:10.023Z",
+  "updatedAt": "2026-12-07T08:00:56.835Z",
   "source": "cloudflare-d1",
   "counts": {
     "article": {
@@ -13,7 +13,16 @@
       "ART-20260606-000295": {
         "source_link_click": 1
       },
+      "ART-20260607-000945": {
+        "source_link_click": 1
+      },
+      "ART-20260608-000936": {
+        "source_link_click": 1
+      },
       "ART-20260609-001226": {
+        "source_link_click": 1
+      },
+      "ART-20260610-000935": {
         "source_link_click": 1
       },
       "ART-20260610-001548": {
@@ -1769,6 +1778,21 @@
       },
       "ART-20261201-LAO001": {
         "source_link_click": 2
+      },
+      "ART-20261202-SGP002": {
+        "source_link_click": 1
+      },
+      "ART-20261202-VNM001": {
+        "source_link_click": 1
+      },
+      "ART-20261203-MMR001": {
+        "source_link_click": 1
+      },
+      "ART-20261203-MMR002": {
+        "source_link_click": 1
+      },
+      "ART-20261205-THA001": {
+        "source_link_click": 1
       }
     },
     "page": {
@@ -1802,6 +1826,9 @@
         "project_detail_open": 1
       },
       "BGR-ENERGY-KOZLODUY-UNITS-7-8": {
+        "project_detail_open": 1
+      },
+      "Cambodia National CORS Satellite Reference Network Project": {
         "project_detail_open": 1
       },
       "Cambodia Regional Connectivity Improvement Project Phase 1": {
@@ -1990,6 +2017,12 @@
       "VNM-RAIL-HANOI-METRO-LINES-1-2-8-10-14": {
         "project_detail_open": 1
       },
+      "뚱구 특별개발구·철도 연계 개발사업": {
+        "project_detail_open": 1
+      },
+      "스바이첵 이재민 임시시장 조성사업": {
+        "project_detail_open": 1
+      },
       "하노이 홍강 경관대로 PPP 사업": {
         "project_detail_open": 1
       }
@@ -2026,10 +2059,31 @@
     },
     {
       "targetType": "article",
+      "targetId": "ART-20260607-000945",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:24:14.670Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20260608-000936",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:24:23.098Z"
+    },
+    {
+      "targetType": "article",
       "targetId": "ART-20260609-001226",
       "eventType": "source_link_click",
       "count": 1,
       "updatedAt": "2026-06-25T01:23:49.834Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20260610-000935",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:24:29.545Z"
     },
     {
       "targetType": "article",
@@ -6708,6 +6762,41 @@
       "updatedAt": "2026-12-03T08:51:15.473Z"
     },
     {
+      "targetType": "article",
+      "targetId": "ART-20261202-SGP002",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:25:09.010Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261202-VNM001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:52:48.177Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261203-MMR001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:25:21.730Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261203-MMR002",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:25:19.198Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261205-THA001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:40:31.769Z"
+    },
+    {
       "targetType": "page",
       "targetId": "market-home",
       "eventType": "market_page_visit",
@@ -6776,6 +6865,13 @@
       "eventType": "project_detail_open",
       "count": 1,
       "updatedAt": "2026-06-24T06:47:42.439Z"
+    },
+    {
+      "targetType": "project",
+      "targetId": "Cambodia National CORS Satellite Reference Network Project",
+      "eventType": "project_detail_open",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:24:26.596Z"
     },
     {
       "targetType": "project",
@@ -7210,6 +7306,20 @@
       "eventType": "project_detail_open",
       "count": 1,
       "updatedAt": "2026-07-02T02:40:00.151Z"
+    },
+    {
+      "targetType": "project",
+      "targetId": "뚱구 특별개발구·철도 연계 개발사업",
+      "eventType": "project_detail_open",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:24:11.052Z"
+    },
+    {
+      "targetType": "project",
+      "targetId": "스바이첵 이재민 임시시장 조성사업",
+      "eventType": "project_detail_open",
+      "count": 1,
+      "updatedAt": "2026-12-07T00:24:17.902Z"
     },
     {
       "targetType": "project",
