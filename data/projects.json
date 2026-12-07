@@ -1,5 +1,50 @@
 [
   {
+    "프로젝트 고유값": "SDN-TRANSPORT-KHARTOUM-INTERNATIONAL-AIRPORT-REHAB",
+    "프로젝트명": "Khartoum International Airport Rehabilitation and Modernisation Project",
+    "지역": "중동",
+    "국가": "수단",
+    "섹터": "교통",
+    "발주처": "미확인",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-07",
+    "대표 기사 고유값": "ART-20261207-SDN001",
+    "비고": "2026-12-07 민항청과 재무부가 복구·현대화 요구를 조율. 외곽 울타리, 기상 장비, 항공안전·항행 서비스 개선 필요성이 제시됐으나 사업비·발주 일정 미공개.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "WSM-ROAD-LANO-BRIDGE",
+    "프로젝트명": "Lano Bridge Project",
+    "지역": "태평양",
+    "국가": "사모아",
+    "섹터": "교통",
+    "발주처": "Land Transport Authority / World Bank",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 USD 사업비 미확인; 원문 사업비 SAT$7,711,036.93, 환산 미적용",
+    "현재 단계": "completion",
+    "최근 업데이트일": "2026-12-07",
+    "대표 기사 고유값": "ART-20261207-WSM001",
+    "비고": "세계은행 지원 Samoa Climate Resilient Transport Project의 교량 대체사업. 2026-12-04 개통.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "KEN-ROAD-NITHI-BRIDGE",
+    "프로젝트명": "New Nithi Bridge Project",
+    "지역": "아프리카",
+    "국가": "케냐",
+    "섹터": "교통",
+    "발주처": "KeNHA / Government of Kenya",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 보도 금액 KES 7.5bn; 확인 가능한 공식 USD 환산액 미확인",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-06",
+    "대표 기사 고유값": "ART-20261206-KEN001",
+    "비고": "2026-12-06 대통령 착공 발표. 시공사 China Wu Yi Company Ltd. 880m 교량 및 양측 1km 도로 연장. 공식 계약·공기 상세 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "KWT-WATER-NORTHERN-TREATED-WATER-SYSTEM",
     "프로젝트명": "Northern Area Treated Water System",
     "지역": "중동",
@@ -28,6 +73,36 @@
     "대표 기사 고유값": "ART-20261206-KWT001",
     "비고": "입찰 SE/246. CGC 낙찰, 계약기간 1,825일. 세부 공사·운영 기간 분리 및 계약 체결 후속 확인.",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "PAK-WATER-KIV-GREATER-KARACHI-BULK-WATER",
+    "프로젝트명": "Greater Karachi Bulk Water Supply Scheme K-IV Phase-I",
+    "지역": "아시아",
+    "국가": "파키스탄",
+    "섹터": "수자원·환경",
+    "발주처": "WAPDA / Sindh Government / KWSSIP",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "Dawn 2026-12-06 보도상 PKR 72bn은 Sindh 정부 K-IV 증설분; 전체 공식 USD 사업비 미확인.",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-06",
+    "대표 기사 고유값": "ART-20261206-PAK001",
+    "비고": "관련 기사: ART-20261028-PAK001, ART-20261206-PAK001. University Road 2.7km 관로 증설; 260 MGD 공급 목표와 잔여 구간 인계·시험 추적.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "PAK-IND-REKO-DIQ-COPPER-GOLD-PROJECT",
+    "프로젝트명": "Reko Diq Copper-Gold Project",
+    "지역": "아시아",
+    "국가": "파키스탄",
+    "섹터": "산업·물류",
+    "발주처": "Barrick Mining / Government of Balochistan / Government of Pakistan",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "이번 공식 발표에서 사업비 미확인; Barrick 2026-12-05 발표상 공격 후 전면 운영중단.",
+    "현재 단계": "on-hold",
+    "최근 업데이트일": "2026-12-05",
+    "대표 기사 고유값": "ART-20261205-PAK001",
+    "비고": "대형 구리·금 광산 및 처리시설 개발사업. 현장 보안조치, 운영 재개 조건·일정 및 개발/시공일정 재검토 여부 추적. 운영중단을 사업취소로 해석하지 않음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "AUS-TRANSPORT-BEAMS-ROAD-OVERPASS",
@@ -165,6 +240,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "LBY-TRANSPORT-BENGHAZI-JALAA-BRIDGE",
+    "프로젝트명": "Jalaa Bridge Project, Benghazi",
+    "지역": "중동",
+    "국가": "리비아",
+    "섹터": "교통",
+    "발주처": "Libya Development and Reconstruction Fund",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "미확인",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026. 12. 4",
+    "대표 기사 고유값": "ART-20261207-000001",
+    "비고": "사업비 원문 미공개. 2026-12-04 철제 거더 설치 시작, 콘크리트 바닥판 타설 예정.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "MAR-SOC-FES-SPORTS-COMPLEX-RENOVATION",
     "프로젝트명": "Complexe Sportif de Fès Renovation Project",
     "지역": "중동",
@@ -225,6 +315,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "PAK-WATER-NAULONG-INTEGRATED-WATER-RESOURCES",
+    "프로젝트명": "Naulong Integrated Water Resources Development Project",
+    "지역": "아시아",
+    "국가": "파키스탄",
+    "섹터": "수자원·환경",
+    "발주처": "WAPDA / Ministry of Water Resources / ADB",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 USD 총사업비 미확인; ADB 금융 신청 및 PMSC 자문용역 EOI 확인.",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-04",
+    "대표 기사 고유값": "ART-20261204-PAK001",
+    "비고": "댐·발전·관개·용수·접근도로 포함. ADB CMS의 EOI 기한·자문사 선정, 대출 승인 및 본 공사 패키지 조달 추적.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "ROU-TRANSPORT-A13-BRASOV-BACAU",
     "프로젝트명": "A13 Brașov–Bacău Motorway",
     "지역": "유럽",
@@ -252,6 +357,21 @@
     "최근 업데이트일": "2026-12-04",
     "대표 기사 고유값": "ART-20261204-SAU002",
     "비고": "Saudi Energy와 Hitachi Energy·Nesma 컨소시엄 계약 체결 보도. 계약액·공기·착공일은 공개자료에서 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "SDN-OIL-KHARTOUM-REFINERY-REHABILITATION",
+    "프로젝트명": "Khartoum Refinery Rehabilitation and Restart Project",
+    "지역": "중동",
+    "국가": "수단",
+    "섹터": "석유가스·화학",
+    "발주처": "수단 에너지·석유부 / CNPC",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-04",
+    "대표 기사 고유값": "ART-20261204-SDN002",
+    "비고": "2026-12-04 수단 장관이 CNPC와 합의 석유사업 이행 및 기술서비스계약 연장을 논의하고, 하르툼 정유소의 신속한 기술평가·공사범위 확인·일정 수립을 요청. CNPC는 보안 여건이 허용되면 합의 사업 재개 의사를 밝힘. 신규 투자액·공사계약 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -297,6 +417,36 @@
     "최근 업데이트일": "2026-12-04",
     "대표 기사 고유값": "ART-20261204-VNM001",
     "비고": "원문 투자액 VND 145,248bn; 공식 USD 환산값 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "WSM-WATER-VAISIGANO-FLOOD-RISK-MGMT",
+    "프로젝트명": "Vaisigano River Integrated Flood Risk Management Project",
+    "지역": "태평양",
+    "국가": "사모아",
+    "섹터": "수자원·환경",
+    "발주처": "Ministry of Works, Transport and Infrastructure (MWTI) / ADB",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "예상 ADB grant USD 35mn은 총사업비로 확인되지 않아 미확인 처리",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-04",
+    "대표 기사 고유값": "ART-20261204-WSM001",
+    "비고": "2026-12-04 ADB 시장조사 사전조달 공지. 사업 준비 및 ADB 금융승인 조건부.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "ARM-TRANSPORT-YEREVAN-METRO-AJAPNYAK",
+    "프로젝트명": "Yerevan Metro Ajapnyak Station",
+    "지역": "유럽",
+    "국가": "아르메니아",
+    "섹터": "교통",
+    "발주처": "Yerevan Municipality / Government of Armenia",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-03",
+    "대표 기사 고유값": "ART-20261203-ARM001",
+    "비고": "2026-12-03 총리가 러시아의 경험 있는 기업에 아자프냐크역 건설 참여를 제안했다고 발표. 참여기업·발주구조·재원·일정 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -390,6 +540,21 @@
     "대표 기사 정보 분류": ""
   },
   {
+    "프로젝트 고유값": "KGZ-TRANSPORT-OSH-ROAD-IMPROVEMENT",
+    "프로젝트명": "Osh Road Infrastructure Improvement Project",
+    "지역": "중앙아시아",
+    "국가": "키르기스스탄",
+    "섹터": "교통",
+    "발주처": "오시 시청",
+    "사업비(달러 기준 추정액)": "USD 19.3mn",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-03",
+    "대표 기사 고유값": "ART-20261203-KGZ001",
+    "비고": "",
+    "대표 기사 정보 분류": ""
+  },
+  {
     "프로젝트 고유값": "KWT-URBAN-MUTLAA-N1-SUBURB-CENTER",
     "프로젝트명": "Al-Mutlaa City Suburb Center N1 Services, Infrastructure and Public Buildings",
     "지역": "중동",
@@ -403,6 +568,21 @@
     "대표 기사 고유값": "ART-20261206-KWT002",
     "비고": "PAHW/M/1431-2025/2026. Specialities Constructions (Specialities Group 100% subsidiary); 30개월. 착공일 미확인.",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "LBY-URBAN-SABHA-260-HOUSING-REHAB",
+    "프로젝트명": "Sabha Al-Daman & Behind Courthouse Residential Buildings Rehabilitation",
+    "지역": "중동",
+    "국가": "리비아",
+    "섹터": "도시개발·주택",
+    "발주처": "Libya Development and Reconstruction Fund",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "미확인",
+    "현재 단계": "completion",
+    "최근 업데이트일": "2026. 12. 3",
+    "대표 기사 고유값": "ART-20261207-000002",
+    "비고": "사업비 원문 미공개. Sabha 내 두 주거단지 260세대 재개관.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "LKA-WATER-CLIMATE-RESILIENT-SUPPLY-SANITATION",
@@ -837,6 +1017,21 @@
     "최근 업데이트일": "2026-12-02",
     "대표 기사 고유값": "ART-20261202-LAO001",
     "비고": "중국 무상원조 사업. 2026-12-01 착수식, CRSC 시공, 이행 기간 20개월. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "LBY-TRANSPORT-TULLAB-KUFRA-ROAD-PAVING",
+    "프로젝트명": "Al-Tullab-Kufra Road Paving Project",
+    "지역": "중동",
+    "국가": "리비아",
+    "섹터": "교통",
+    "발주처": "Libya Development and Reconstruction Fund",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "미확인",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026. 12. 2",
+    "대표 기사 고유값": "ART-20261207-000003",
+    "비고": "사업비 원문 미공개. 약 25km 구간 포장 공사 착수.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -13614,6 +13809,21 @@
     "사업비(달러 기준 추정액)": "",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "",
+    "최근 업데이트일": "",
+    "대표 기사 고유값": "",
+    "비고": "",
+    "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "TZA-TRANSPORT-DAR-BRT-PHASE5",
+    "프로젝트명": "Dar es Salaam BRT Infrastructure Phase 5",
+    "지역": "아프리카",
+    "국가": "탄자니아",
+    "섹터": "교통",
+    "발주처": "미확인",
+    "사업비(달러 기준 추정액)": "pre-procurement",
+    "사업비 환산 환율 / 기준": "2026-12-04",
+    "현재 단계": "ART-20261207-TZA001",
     "최근 업데이트일": "",
     "대표 기사 고유값": "",
     "비고": "",

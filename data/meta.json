@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:34:14.110Z",
+  "updatedAt": "2026-12-07T11:59:56.457Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,32 +28,63 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4864,
-    "projects": 1003
+    "articles": 4887,
+    "projects": 1017
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261204-JPN001",
-        "ART-20261204-KHM001",
-        "ART-20261204-UZB001"
+        "ART-20261207-SDN001",
+        "ART-20261207-WSM001",
+        "ART-20261206-JOR001",
+        "ART-20261206-KEN001",
+        "ART-20261206-KEN002",
+        "ART-20261206-PAK001",
+        "ART-20261205-PAK001",
+        "ART-20261204-ARG001",
+        "ART-20261204-KEN001",
+        "ART-20261204-PAK001",
+        "ART-20261204-SDN001",
+        "ART-20261204-SDN002",
+        "ART-20261204-WSM001",
+        "ART-20261207-000001",
+        "ART-20261207-TZA001",
+        "ART-20261207-TZA002",
+        "ART-20261203-ARM001",
+        "ART-20261203-JOR001",
+        "ART-20261203-KGZ001",
+        "ART-20261203-UKR001",
+        "ART-20261207-000002",
+        "ART-20261202-ARG001",
+        "ART-20261207-000003"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "KHM-WATER-URBAN-INFRA-SECONDARY-CITIES"
+        "SDN-TRANSPORT-KHARTOUM-INTERNATIONAL-AIRPORT-REHAB",
+        "WSM-ROAD-LANO-BRIDGE",
+        "KEN-ROAD-NITHI-BRIDGE",
+        "PAK-WATER-KIV-GREATER-KARACHI-BULK-WATER",
+        "PAK-IND-REKO-DIQ-COPPER-GOLD-PROJECT",
+        "LBY-TRANSPORT-BENGHAZI-JALAA-BRIDGE",
+        "PAK-WATER-NAULONG-INTEGRATED-WATER-RESOURCES",
+        "SDN-OIL-KHARTOUM-REFINERY-REHABILITATION",
+        "WSM-WATER-VAISIGANO-FLOOD-RISK-MGMT",
+        "ARM-TRANSPORT-YEREVAN-METRO-AJAPNYAK",
+        "KGZ-TRANSPORT-OSH-ROAD-IMPROVEMENT",
+        "LBY-URBAN-SABHA-260-HOUSING-REHAB",
+        "LBY-TRANSPORT-TULLAB-KUFRA-ROAD-PAVING",
+        "TZA-TRANSPORT-DAR-BRT-PHASE5"
       ],
-      "updated": [
-        "UZB-URBAN-NEW-TASHKENT-INFRASTRUCTURE"
-      ],
+      "updated": [],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026. 12. 7",
     "articlePublishedDate": "2026. 12. 7",
-    "projectUpdatedDate": "2026-12-06"
+    "projectUpdatedDate": "2026-12-07"
   }
 }
