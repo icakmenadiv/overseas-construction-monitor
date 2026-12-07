@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:05:42.448Z",
+  "updatedAt": "2026-12-07T02:34:14.110Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,40 +24,29 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4861,
-    "projects": 1002
+    "articles": 4864,
+    "projects": 1003
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261207-KWT001",
-        "ART-20261206-KWT001",
-        "ART-20261206-KWT002",
-        "ART-20261205-THA001",
-        "ART-20261202-EGY001",
-        "ART-20261202-EGY002",
-        "ART-20261202-THA001",
-        "ART-20261202-THA002",
-        "ART-20261202-TUR001"
+        "ART-20261204-JPN001",
+        "ART-20261204-KHM001",
+        "ART-20261204-UZB001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "KWT-WATER-SOUTHERN-TREATED-WATER-SYSTEM",
-        "KWT-URBAN-MUTLAA-N1-SUBURB-CENTER",
-        "EGY-URBAN-TAHRIR-NILEFRONT-HOSPITALITY-COMPLEX",
-        "THA-ROAD-RAMA3-DAO-KHANONG-EXPRESSWAY-C1-C2"
+        "KHM-WATER-URBAN-INFRA-SECONDARY-CITIES"
       ],
       "updated": [
-        "KWT-WATER-NORTHERN-TREATED-WATER-SYSTEM",
-        "EGY-URBAN-HOUSING-FOR-ALL-PHASE8-51144",
-        "THA-RAIL-THREE-AIRPORT-HSR"
+        "UZB-URBAN-NEW-TASHKENT-INFRASTRUCTURE"
       ],
       "removed": []
     }

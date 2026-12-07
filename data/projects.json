@@ -135,6 +135,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "KHM-WATER-URBAN-INFRA-SECONDARY-CITIES",
+    "프로젝트명": "Cambodia Urban Infrastructure Development Project",
+    "지역": "아시아",
+    "국가": "캄보디아",
+    "섹터": "수자원·환경",
+    "발주처": "Ministry of Economy and Finance / Ministry of Public Works and Transport",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-04",
+    "대표 기사 고유값": "ART-20261204-KHM001",
+    "비고": "4개 2차 도시의 하수도·폐수처리·우수배수·홍수관리 도로 사업. AIIB 제안 금융액 USD 230mn은 공식 총사업비와 구분함. 사업 페이지 상태 proposed; 도시별 조달·일정 및 ADFD 공동금융 확정 여부 확인 필요.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "LAO-TRANSPORT-MEKONG-VIENTIANE-CAMBODIA-ROUTE",
     "프로젝트명": "Vientiane–Lao-Cambodian Border Mekong Shipping Route Study",
     "지역": "아시아",
@@ -253,6 +268,21 @@
     "대표 기사 고유값": "ART-20261204-TJK001",
     "비고": "공식 USD 사업비·PMC 용역액 미확인; 2026-12-01 PMC 서비스 개시 통지, 11년 과업",
     "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "UZB-URBAN-NEW-TASHKENT-INFRASTRUCTURE",
+    "프로젝트명": "New Tashkent Urban and Social Infrastructure Development",
+    "지역": "중앙아시아",
+    "국가": "우즈베키스탄",
+    "섹터": "도시개발·주택",
+    "발주처": "뉴타슈켄트 건설국",
+    "사업비(달러 기준 추정액)": "",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-04",
+    "대표 기사 고유값": "ART-20261204-UZB001",
+    "비고": "관련 기사: ART-20261204-UZB001; 공식 사업비 미확인",
+    "대표 기사 정보 분류": ""
   },
   {
     "프로젝트 고유값": "VNM-ROAD-HANOI-NH1A-SPATIAL-AXIS",
@@ -14349,21 +14379,6 @@
     "사업비(달러 기준 추정액)": "미확인",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "construction",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
-    "프로젝트 고유값": "UZB-URBAN-NEW-TASHKENT-INFRASTRUCTURE",
-    "프로젝트명": "New Tashkent Urban and Social Infrastructure Development",
-    "지역": "중앙아시아",
-    "국가": "우즈베키스탄",
-    "섹터": "도시개발·주택",
-    "발주처": "뉴타슈켄트 건설국",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "planning",
     "최근 업데이트일": "",
     "대표 기사 고유값": "",
     "비고": "",
