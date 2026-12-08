@@ -1,5 +1,20 @@
 [
   {
+    "프로젝트 고유값": "LKA-TRANSPORT-BIA-TERMINAL2",
+    "프로젝트명": "Bandaranaike International Airport Terminal 2 Expansion Project",
+    "지역": "아시아",
+    "국가": "스리랑카",
+    "섹터": "교통",
+    "발주처": "Ministry of Ports, Civil Aviation and Energy / Airport and Aviation Services; JICA financing support",
+    "사업비(달러 기준 추정액)": "USD 783.7mn",
+    "사업비 환산 환율 / 기준": "JPY/LKR mid 2.07125; LKR/USD mid 332.3169; People’s Bank rates dated 2026-12-08",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-12-08",
+    "대표 기사 고유값": "ART-20261208-LKA001",
+    "비고": "공식 승인 계약가 JPY 83.34bn + LKR 87.82bn 환산",
+    "대표 기사 정보 분류": ""
+  },
+  {
     "프로젝트 고유값": "BRA-TRANSPORT-SANTOS-GUARUJA-IMMERSED-TUNNEL",
     "프로젝트명": "Santos–Guarujá Immersed Tunnel Project",
     "지역": "중남미",
@@ -192,6 +207,21 @@
     "최근 업데이트일": "2026-12-04",
     "대표 기사 고유값": "ART-20261204-MNG001",
     "비고": "공식 총사업비 미확인. 2026-12-04 시의회에서 편도 2,000투그릭 요금안에 다수 지지; 최종 확정 여부는 원문에서 확인되지 않음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "PNG-AIR-MT-HAGEN-KAGAMUGA-RUNWAY-UPGRADE",
+    "프로젝트명": "Mt Hagen (Kagamuga) Airport Runway Upgrade",
+    "지역": "태평양",
+    "국가": "파푸아뉴기니",
+    "섹터": "교통",
+    "발주처": "National Airports Corporation",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-04",
+    "대표 기사 고유값": "ART-20261204-PNG001",
+    "비고": "활주로 1,990m(전체 2,190m의 91%) 복구 후 운항 재개. 2026-12-16까지 전체 활주로 복구 및 Airbus A220/Boeing 737 운항 재개를 최종 이정표로 제시. 공식 사업비·시공사·조달 패키지 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -7686,21 +7716,6 @@
     "국가": "리비아",
     "섹터": "도시개발·주택",
     "발주처": "National Urban Planning Authority",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
-    "프로젝트 고유값": "LKA-TRANSPORT-BIA-TERMINAL2",
-    "프로젝트명": "Bandaranaike International Airport Terminal 2 Expansion Project",
-    "지역": "아시아",
-    "국가": "스리랑카",
-    "섹터": "교통",
-    "발주처": "Ministry of Ports, Civil Aviation and Energy / Airport and Aviation Services; JICA financing support",
     "사업비(달러 기준 추정액)": "",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "",
