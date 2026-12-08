@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:19:13.961Z",
+  "updatedAt": "2026-12-08T23:37:42.138Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,47 +28,74 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4851,
-    "projects": 946
+    "articles": 4877,
+    "projects": 967
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261208-LKA001",
-        "ART-20261208-LKA002",
-        "ART-20261207-AZE001",
-        "ART-20261207-AZE002",
-        "ART-20261207-CHL001",
-        "ART-20261207-LKA001",
-        "ART-20261207-RWA001",
-        "ART-20261207-TJK001",
-        "ART-20261206-CHL001",
-        "ART-20261206-ISR001",
-        "ART-20261205-RWA001",
-        "ART-20261204-AZE001",
-        "ART-20261204-GNQ001",
-        "ART-20261204-ISR001",
-        "ART-20261204-LKA001",
-        "ART-20261204-PNG001",
-        "ART-20261204-RWA001",
-        "ART-20261204-RWA002",
-        "ART-20261204-TJK002"
+        "ART-20261208-AUS001",
+        "ART-20261208-AUS002",
+        "ART-20261208-AUS003",
+        "ART-20261208-KAZ001",
+        "ART-20261208-NGA001",
+        "ART-20261208-RUS001",
+        "ART-20261207-CZE001",
+        "ART-20261207-DZA001",
+        "ART-20261207-IND001",
+        "ART-20261207-KAZ001",
+        "ART-20261206-AUS001",
+        "ART-20261206-NGA001",
+        "ART-20261205-BGD001",
+        "ART-20261205-BHR001",
+        "ART-20261205-IND001",
+        "ART-20261205-NGA001",
+        "ART-20261204-BGD001",
+        "ART-20261204-BGD002",
+        "ART-20261204-KAZ001",
+        "ART-20261204-KAZ002",
+        "ART-20261204-MYS001",
+        "ART-20261204-MYS002",
+        "ART-20261207-ECU001",
+        "ART-20261204-COL001",
+        "ART-20261204-COL002",
+        "ART-20261204-NIC001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "PNG-AIR-MT-HAGEN-KAGAMUGA-RUNWAY-UPGRADE"
+        "AUS-ENERGY-CALVALE-CALLIOPE-RIVER-TRANSMISSION-LINE",
+        "AUS-ROAD-MOLONGLO-RIVER-BRIDGE",
+        "AUS-ROAD-SOUTHERN-CROSS-CREEK-FLOOD-RESILIENCE",
+        "NGA-IND-AJAOKUTA-STEEL-REVIVAL-INFRASTRUCTURE",
+        "RUS-BORDER-BOLSHOY-USSURIYSKY-CHECKPOINT",
+        "CZE-RAIL-TYNISTE-CASTOLOVICE-SOLNICE-TYCASO",
+        "IND-ENERGY-POWERGRID-800KV-HVDC-GUJARAT-MAHARASHTRA",
+        "KAZ-WATER-ALMATY-WASTE-TO-ENERGY",
+        "AUS-RAIL-SUBURBAN-RAIL-LOOP-EAST",
+        "BHR-TRANSPORT-KING-FAISAL-HIGHWAY-UPGRADE",
+        "IND-ENERGY-KAKKAYAM-PUMPED-STORAGE",
+        "BGD-RAIL-RAILWAY-ROLLING-STOCK-PHASE2",
+        "COL-ROAD-SAN-GIL-BYPASS-COMPLETION",
+        "COL-WATER-BAYUNCA-PONTEZUELA-SEWER-PHASE-II",
+        "KAZ-DIGITAL-ALMATY-NATIONAL-BANK-DATA-CENTER",
+        "KAZ-ENERGY-BALKHASH-NPP",
+        "KAZ-TRANSPORT-ALMATY-METRO-LINE-2",
+        "MYS-DIGITAL-POP-PHASE2-SOUTHERN-REGION",
+        "MYS-DIGITAL-PRIVASIA-BAGAN-DATUK-DATA-CENTRE",
+        "MYS-TRANSPORT-PLUS-SIMPANG-RENGGAM-MACHAP-PHASE3",
+        "NIC-WATER-POTABLE-SYSTEMS-4-CITIES"
       ],
       "updated": [
-        "LKA-TRANSPORT-BIA-TERMINAL2"
+        "ECU-ROAD-QUINTO-PUENTE-GYE"
       ],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-08",
+    "articleCollectedDate": "2026-12-09",
     "articlePublishedDate": "2026-12-08",
     "projectUpdatedDate": "2026-12-08"
   }
