@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:59:56.457Z",
+  "updatedAt": "2026-12-08T01:33:36.324Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,63 +28,56 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4887,
-    "projects": 1017
+    "articles": 4900,
+    "projects": 1030
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261207-SDN001",
-        "ART-20261207-WSM001",
-        "ART-20261206-JOR001",
-        "ART-20261206-KEN001",
-        "ART-20261206-KEN002",
-        "ART-20261206-PAK001",
-        "ART-20261205-PAK001",
-        "ART-20261204-ARG001",
-        "ART-20261204-KEN001",
-        "ART-20261204-PAK001",
-        "ART-20261204-SDN001",
-        "ART-20261204-SDN002",
-        "ART-20261204-WSM001",
-        "ART-20261207-000001",
-        "ART-20261207-TZA001",
-        "ART-20261207-TZA002",
-        "ART-20261203-ARM001",
-        "ART-20261203-JOR001",
-        "ART-20261203-KGZ001",
-        "ART-20261203-UKR001",
-        "ART-20261207-000002",
-        "ART-20261202-ARG001",
-        "ART-20261207-000003"
+        "ART-20261207-BRA001",
+        "ART-20261207-SRB001",
+        "ART-20261207-TWN001",
+        "ART-20261207-UAE001",
+        "ART-20261204-BRA001",
+        "ART-20261204-BRA002",
+        "ART-20261204-UAE001",
+        "ART-20261204-USA001",
+        "ART-20261205-SLV001",
+        "ART-20261204-SLV001",
+        "ART-20261204-SLV002",
+        "ART-20261204-SLV003",
+        "ART-20261203-SLV001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "SDN-TRANSPORT-KHARTOUM-INTERNATIONAL-AIRPORT-REHAB",
-        "WSM-ROAD-LANO-BRIDGE",
-        "KEN-ROAD-NITHI-BRIDGE",
-        "PAK-WATER-KIV-GREATER-KARACHI-BULK-WATER",
-        "PAK-IND-REKO-DIQ-COPPER-GOLD-PROJECT",
-        "LBY-TRANSPORT-BENGHAZI-JALAA-BRIDGE",
-        "PAK-WATER-NAULONG-INTEGRATED-WATER-RESOURCES",
-        "SDN-OIL-KHARTOUM-REFINERY-REHABILITATION",
-        "WSM-WATER-VAISIGANO-FLOOD-RISK-MGMT",
-        "ARM-TRANSPORT-YEREVAN-METRO-AJAPNYAK",
-        "KGZ-TRANSPORT-OSH-ROAD-IMPROVEMENT",
-        "LBY-URBAN-SABHA-260-HOUSING-REHAB",
-        "LBY-TRANSPORT-TULLAB-KUFRA-ROAD-PAVING",
-        "TZA-TRANSPORT-DAR-BRT-PHASE5"
+        "BRA-TRANSPORT-SANTOS-GUARUJA-IMMERSED-TUNNEL",
+        "PHL-IND-SFA-CLARK-SEMICON-EXPANSION",
+        "SRB-SOC-EXPO-2027-BELGRADE-SURCIN",
+        "TWN-ENERGY-FORMOSA-4-OFFSHORE-WIND",
+        "UAE-URBAN-AL-MARYAH-ISLAND-EXPANSION",
+        "PAN-TRANSPORT-METRO-LINE1-TUNNEL-MAINTENANCE",
+        "IDN-TRANSPORT-GETASIK-TOLL-ROAD",
+        "SLV-SOC-HIGH-COMPLEXITY-ADULT-HOSPITAL",
+        "UAE-DIGITAL-AL-AIN-AI-DATA-CENTRE-CAMPUS",
+        "SLV-ROAD-SONSONATE-KM5-ACAJUTLA-HACHADURA-OVERPASS",
+        "SLV-TRANSPORT-AMSS-AEROCABLE",
+        "UAE-TRANSPORT-DUBAI-AIRPORT-EXPRESS-LINE",
+        "USA-TRANSPORT-WALLIS-ANNENBERG-WILDLIFE-CROSSING"
       ],
-      "updated": [],
+      "updated": [
+        "HUN-ENERGY-PAKS-II-UNITS-5-6",
+        "POL-RAIL-CPK-WARSAW-LODZ-HSR",
+        "HKG-TRANSPORT-CENTRAL-KOWLOON-BYPASS-KOWLOON-BAY"
+      ],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026. 12. 7",
-    "articlePublishedDate": "2026. 12. 7",
+    "articleCollectedDate": "2026-12-08",
+    "articlePublishedDate": "2026-12-07",
     "projectUpdatedDate": "2026-12-07"
   }
 }
