@@ -1,5 +1,20 @@
 [
   {
+    "프로젝트 고유값": "MDA-ROAD-MRRV-VI",
+    "프로젝트명": "Moldova Road Rehabilitation Project VI",
+    "지역": "유럽",
+    "국가": "몰도바",
+    "섹터": "교통",
+    "발주처": "National Road Administration / Ministry of Infrastructure and Regional Development",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "financing",
+    "최근 업데이트일": "2026-12-09",
+    "대표 기사 고유값": "ART-20261209-MDA001",
+    "비고": "EBRD 대출 한도 최대 EUR 344mn 및 정부부담 최대 EUR 34.2mn은 총사업비가 아님. NIP·CEF 보조금 규모와 공식 총사업비 미확인. 기존 Moldova Roads Rehabilitation V와 별도 6차 사업.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "AUS-ENERGY-CALVALE-CALLIOPE-RIVER-TRANSMISSION-LINE",
     "프로젝트명": "Calvale–Calliope River Transmission Line Reinforcement Project",
     "지역": "태평양",
@@ -237,6 +252,21 @@
     "최근 업데이트일": "2026-12-05",
     "대표 기사 고유값": "ART-20261205-BHR001",
     "비고": "공식 총사업비 환산액 USD 202.27mn. IsDB 금융한도 USD 180.72mn과 구분. 2026-12-09 확인 기준 Tender Board 국제 공개입찰 진행 중, 마감 2026-12-31.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "GEO-ROAD-KHANDO-PASANAURI-BYPASS",
+    "프로젝트명": "Khando–Pasanauri Bypass Road Project",
+    "지역": "유럽",
+    "국가": "조지아",
+    "섹터": "교통",
+    "발주처": "Roads Department of Georgia",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "미확인",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-05",
+    "대표 기사 고유값": "ART-20261205-GEO001",
+    "비고": "2026-12-02 환경 스코핑 절차 활성화; 공식 환경청 포털상 2024-07-12 이전 절차 종료. 5.83km 2차선, 교량 6개·터널 2개 계획. 공청회 2026-12-18; 공식 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
