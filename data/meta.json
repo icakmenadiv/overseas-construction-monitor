@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:31:51.504Z",
+  "updatedAt": "2026-12-10T10:51:54.726Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,43 +24,34 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 4925,
-    "projects": 631
+    "articles": 4933,
+    "projects": 635
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261209-ARG001",
-        "ART-20261209-LBY001",
-        "ART-20261209-UZB001",
-        "kgz-20261209-economist-aiib-framework",
-        "kgz-20261209-egov-state-schools-phase2",
-        "ART-20261208-TZA001",
-        "ART-20261208-TZA002",
-        "ART-20261208-UKR001",
-        "ART-20261208-UZB001",
-        "ART-20261208-UZB002",
-        "ART-20261207-ARM001"
+        "ART-20261209-JOR001",
+        "ART-20261209-PAK001",
+        "ART-20261209-PAK002",
+        "ART-20261208-KEN001",
+        "ART-20261208-KEN002",
+        "ART-20261206-JOR001",
+        "ART-20261206-PAK001",
+        "ART-20261206-SDN001"
       ],
       "updated": [],
-      "removed": [
-        "ART-20261201-PER001",
-        "ART-20261130-PER001",
-        "ART-20261130-PER002"
-      ]
+      "removed": []
     },
     "projects": {
       "added": [
-        "ARG-TRANSPORT-RETIRO-BUS-TERMINAL-REDEVELOPMENT",
-        "KGZ-SOC-BISHKEK-CHUY-SCHOOLS-PHASE2",
-        "LBY-ROAD-ZAWIYA-OIL-REFINERY-ACCESS",
-        "TUR-SOC-HOSPITAL-RESILIENCE-PREPARATION",
-        "TZA-ROAD-KIKOMBO-CHOLOLO-MAPINDUZI",
-        "TZA-ROAD-NTYUKA-MVUMI-KIKOMBO"
+        "PAK-IND-REKO-DIQ-COPPER-GOLD-MINE",
+        "PAK-ROAD-M6-HYDERABAD-SUKKUR-MOTORWAY",
+        "KEN-ROAD-NAIROBI-MOMBASA-A8-LIDAR",
+        "SUD-AIR-KHARTOUM-INTERNATIONAL-AIRPORT-REHABILITATION"
       ],
       "updated": [],
       "removed": []

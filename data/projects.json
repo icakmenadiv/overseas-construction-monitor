@@ -105,6 +105,36 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "PAK-IND-REKO-DIQ-COPPER-GOLD-MINE",
+    "프로젝트명": "Reko Diq Copper-Gold Mining Project",
+    "지역": "아시아",
+    "국가": "파키스탄",
+    "섹터": "산업·물류",
+    "발주처": "Barrick Mining Corporation / Government of Pakistan / Government of Balochistan",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "on-hold",
+    "최근 업데이트일": "2026-12-09",
+    "대표 기사 고유값": "ART-20261209-PAK002",
+    "비고": "Barrick 운영·지분 50%. 2026-12-05 공격 후 현장 운영 중단, 정부·사업자 보안협의 진행 중; 재개 시점 및 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "PAK-ROAD-M6-HYDERABAD-SUKKUR-MOTORWAY",
+    "프로젝트명": "Hyderabad-Sukkur Motorway M-6 Project",
+    "지역": "아시아",
+    "국가": "파키스탄",
+    "섹터": "교통",
+    "발주처": "Ministry of Communications / National Highway Authority (NHA)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-09",
+    "대표 기사 고유값": "ART-20261209-PAK001",
+    "비고": "장관이 2027년 1월 착수 추진을 언급했으나 구체 일자·사업비·조달방식 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "THA-URBAN-TEN-BANGKOK-MIXED-USE",
     "프로젝트명": "TEN Bangkok Mixed-Use Development",
     "지역": "아시아",
@@ -178,6 +208,21 @@
     "대표 기사 고유값": "ART-20261208-DOM001",
     "비고": "12/8 열차 03·04호 Patio y Taller 도착으로 총 4편성 확보, 고가교 시공 완료. 역 건축 마감 등 잔여 토목공사와 열차 동적시험 후속 추적.",
     "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "KEN-ROAD-NAIROBI-MOMBASA-A8-LIDAR",
+    "프로젝트명": "Nairobi-Mombasa (A8) Road 451km LiDAR Survey",
+    "지역": "아프리카",
+    "국가": "케냐",
+    "섹터": "교통",
+    "발주처": "National Infrastructure Fund / Kenya National Highways Authority",
+    "사업비(달러 기준 추정액)": "사업비 미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-08",
+    "대표 기사 고유값": "ART-20261208-KEN001",
+    "비고": "451km 도로부지 측량 용역 입찰. KeNHA-NIF LiDAR SURVEY/OT/001/2026-2027; 마감 2026-12-18. 본 도로 건설·개량의 사업비 및 조달계획은 미확인.",
+    "대표 기사 정보 분류": ""
   },
   {
     "프로젝트 고유값": "SGP-URBAN-EAST-COAST-ROAD-RESIDENTIAL-SITE",
@@ -327,6 +372,21 @@
     "최근 업데이트일": "2026-12-06",
     "대표 기사 고유값": "ART-20261206-KWT001",
     "비고": "남부 지역 처리수 시스템 개발·건설·완공·유지관리, 입찰 H S/246, 계약기간 5년. 공식 공시액 KD 159,957,023; USD 환산 근거 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "SUD-AIR-KHARTOUM-INTERNATIONAL-AIRPORT-REHABILITATION",
+    "프로젝트명": "Khartoum International Airport Rehabilitation and Modernisation",
+    "지역": "아프리카",
+    "국가": "수단",
+    "섹터": "교통",
+    "발주처": "수단 재무부·민간항공청",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-06",
+    "대표 기사 고유값": "ART-20261206-SDN001",
+    "비고": "공항의 전쟁 피해 복구 및 운영·기술설비 현대화 요건 협의 단계. 공사·재원·조달 일정 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
