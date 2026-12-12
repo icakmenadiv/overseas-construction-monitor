@@ -15,6 +15,51 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "LAO-ENERGY-LAO-GREEN-ENERGY-EXCHANGE",
+    "프로젝트명": "Laos Green Energy Exchange (LGEX)",
+    "지역": "아시아",
+    "국가": "라오스",
+    "섹터": "에너지",
+    "발주처": "Government of Lao PDR / Impact Electrons Siam (IES); IFC co-developer and mandated lead arranger",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-11",
+    "대표 기사 고유값": "ART-20261211-LAO003",
+    "비고": "IES가 1GW 이상 풍력·태양광 발전용량을 플랫폼에 연계하고 초기 300MW 단계를 2029년 상업운전 목표로 개발 중. USD 1.5bn 초기 발전사업 투자계획 및 USD 100mn 이상 송전 투자계획은 공식 총사업비와 구분해 기록함.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "LAO-TRANSPORT-BOTEN-VIENTIANE-RAILWAY",
+    "프로젝트명": "Boten–Vientiane Railway",
+    "지역": "아시아",
+    "국가": "라오스",
+    "섹터": "교통",
+    "발주처": "Laos-China Railway Company Limited",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-11",
+    "대표 기사 고유값": "ART-20261211-LAO002",
+    "비고": "422km 라오스 구간 운영 5주년 실적: 여객 15.6mn명, 화물 21.85mn톤. 후속 우선과제로 연계도로·복합물류·역세권 경제개발 및 라오스의 자율 운영 확대 제시. 본 기사상 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "LAO-TRANSPORT-VIENTIANE-VUNG-ANG-RAILWAY",
+    "프로젝트명": "Vientiane–Vũng Áng Railway Project (Laos Section)",
+    "지역": "아시아",
+    "국가": "라오스",
+    "섹터": "교통",
+    "발주처": "PPL Holding Company",
+    "사업비(달러 기준 추정액)": "USD 2bn",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-11",
+    "대표 기사 고유값": "ART-20261211-LAO001",
+    "비고": "Khammouane Province 내 140km 구간 UXO 제거 90% 완료. KPL 2026-12-11은 사업규모 USD 2bn으로 보도함; 본선 발주·금융·착공 일정은 후속 확인 필요.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "MAR-TRANSPORT-KENITRA-MARRAKECH-HSR",
     "프로젝트명": "Kénitra-Marrakech High-Speed Rail Line",
     "지역": "중동",
@@ -90,6 +135,21 @@
     "대표 기사 정보 분류": ""
   },
   {
+    "프로젝트 고유값": "ZAF-AIR-CAPE-WINELANDS-AIRPORT-DEVELOPMENT",
+    "프로젝트명": "Cape Winelands Airport Development and Expansion Project",
+    "지역": "아프리카",
+    "국가": "남아프리카공화국",
+    "섹터": "교통",
+    "발주처": "Cape Winelands Airport (Pty) Ltd / Growthpoint Properties",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-10",
+    "대표 기사 고유값": "ART-20261210-ZAF001",
+    "비고": "Final environmental authorisation and municipal rezoning approvals reported; international airport licence remains under review. Western Cape Deal Book value R9-10bn is indicative and subject to due diligence; not entered as confirmed USD project cost.",
+    "대표 기사 정보 분류": ""
+  },
+  {
     "프로젝트 고유값": "GHA-IND-AGBOGBLOSHIE-TEXTILE-INDUSTRIAL-PARK",
     "프로젝트명": "Agbogbloshie Textile and Garment Industrial Park",
     "지역": "아프리카",
@@ -102,6 +162,21 @@
     "최근 업데이트일": "2026-12-09",
     "대표 기사 고유값": "ART-20261209-GHA001",
     "비고": "2026-12-09 GNA: 옛 IRECOP 적치장 정리 마무리 후 산업단지 조성을 위한 부처 인계·건설 단계 준비. 시공사·개별 사업비·조달 일정 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "LAO-ENERGY-PHONSA-AT-SOLAR-BESS",
+    "프로젝트명": "Phonsa-at Renewable Energy Project",
+    "지역": "아시아",
+    "국가": "라오스",
+    "섹터": "에너지",
+    "발주처": "Charoen Sekong Energy Co., Ltd. (CSE)",
+    "사업비(달러 기준 추정액)": "USD 158mn",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-09",
+    "대표 기사 고유값": "ART-20261209-LAO001",
+    "비고": "KPL 2026-12-09: 총투자액 USD 158mn, CSE 전액 재원으로 보도. 1단계 100MWac 발전·캄보디아 수출 개시; 후속 2·3단계 확대 일정 추적 필요.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -135,6 +210,21 @@
     "대표 기사 정보 분류": ""
   },
   {
+    "프로젝트 고유값": "ZAF-RAIL-PASSENGER-RAIL-INFRASTRUCTURE-RENEWAL",
+    "프로젝트명": "Passenger Rail Infrastructure Renewal Project",
+    "지역": "아프리카",
+    "국가": "남아프리카공화국",
+    "섹터": "교통",
+    "발주처": "National Treasury / Passenger Rail Agency of South Africa (PRASA)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "financing",
+    "최근 업데이트일": "2026-12-09",
+    "대표 기사 고유값": "ART-20261209-ZAF001",
+    "비고": "2026-12-09 Treasury: NDB financing agreement USD 1bn signed for six passenger rail corridors; this is a loan amount, not a confirmed total project cost. NDB concept summary reports total project cost ZAR 26.8bn; no USD conversion entered.",
+    "대표 기사 정보 분류": ""
+  },
+  {
     "프로젝트 고유값": "BLR-ROAD-M3-MINSK-VITEBSK-KM8-87",
     "프로젝트명": "M-3 Minsk-Vitebsk Road Reconstruction Project, km 8.6-87.95",
     "지역": "유럽",
@@ -148,6 +238,21 @@
     "대표 기사 고유값": "ART-20261208-BLR001",
     "비고": "",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "LAO-WATER-THAKHAEK-MEKONG-EMBANKMENT",
+    "프로젝트명": "Thakhaek Mekong River Embankment Project",
+    "지역": "아시아",
+    "국가": "라오스",
+    "섹터": "수자원·환경",
+    "발주처": "",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-08",
+    "대표 기사 고유값": "ART-20261208-LAO001",
+    "비고": "Dongtai–Nameuang 사이 7개 구간, 총 20km. 점검 당시 공정 약 70%, 준공 목표 2027-02; 시공사 PSL Company 및 Charoensouk Bridge and Road Construction Company. 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "TUN-ROAD-TUNIS-JELMA-MOTORWAY",
@@ -5631,21 +5736,6 @@
     "국가": "라오스",
     "섹터": "에너지",
     "발주처": "Électricité du Laos (EDL) / Nam Ngum 3 Power Sole Co., Ltd.",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
-    "프로젝트 고유값": "LAO-ENERGY-PHONSA-AT-SOLAR-BESS",
-    "프로젝트명": "Phonsa-at Renewable Energy Project",
-    "지역": "아시아",
-    "국가": "라오스",
-    "섹터": "에너지",
-    "발주처": "Charoen Sekong Energy Co., Ltd. (CSE)",
     "사업비(달러 기준 추정액)": "",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "",
