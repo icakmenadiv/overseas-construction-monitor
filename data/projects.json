@@ -165,6 +165,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "SAU-URBAN-WESTFIELD-JEDDAH-MALL",
+    "프로젝트명": "Westfield Jeddah Mall Development",
+    "지역": "중동",
+    "국가": "사우디아라비아",
+    "섹터": "도시개발·주택",
+    "발주처": "Cenomi Centers / Durrat Al Bahr Al Ahmar Investment Company",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-11",
+    "대표 기사 고유값": "ART-20261211-SAU001",
+    "비고": "2026-12-11 금융종결한 SAR 1.8bn Murabaha는 기존 차입금 상환·일부 출자금 환급·임차인 fit-out 비용에 사용되며 공식 총사업비와 구분함. 2026-07-30 초기 운영 개시; 임차인 fit-out 잔여 개발이 금융 대상임.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "FJI-URBAN-MAUI-BAY-WATER-PARK",
     "프로젝트명": "Maui Bay Water Park Development",
     "지역": "태평양",
@@ -223,6 +238,21 @@
     "대표 기사 고유값": "ART-20261210-RUS001",
     "비고": "2026-12-10 대통령 발언: 공정은 전반적으로 진행 중이나 소폭 일정 지연. 2028년 개통 목표 유지 여부와 패키지별 기준공정 확인 필요.",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "SAU-URBAN-NEW-MURABBA-ASAS-MAKEEN-MIXED-USE",
+    "프로젝트명": "Asas Makeen New Murabba Mixed-Use Project",
+    "지역": "중동",
+    "국가": "사우디아라비아",
+    "섹터": "도시개발·주택",
+    "발주처": "New Murabba Development Company / Asas Makeen",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-10",
+    "대표 기사 고유값": "ART-20261210-SAU001",
+    "비고": "토지취득가 SAR 325.57mn 및 약 SAR 1.2bn 유닛 매출 추정액은 공식 총사업비와 구분함. 사업은 700개 이상 유닛, 연면적 96,728㎡로 계획되며 기반시설 제공 예정은 2029-07~2030-06임.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "ZAF-AIR-CAPE-WINELANDS-AIRPORT-DEVELOPMENT",

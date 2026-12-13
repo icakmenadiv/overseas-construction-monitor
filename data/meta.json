@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:28:57.988Z",
+  "updatedAt": "2026-12-13T16:00:17.787Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,39 +24,33 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 5022,
-    "projects": 716
+    "articles": 5024,
+    "projects": 718
   },
   "diff": {
     "articles": {
-      "added": [],
+      "added": [
+        "ART-20261211-SAU001",
+        "ART-20261210-SAU001"
+      ],
       "updated": [],
-      "removed": [
-        "ART-20261210-GHA001",
-        "ART-20261209-GHA001",
-        "ART-20261130-NZL001",
-        "ART-20261130-NZL002",
-        "ART-20261130-NZL003",
-        "ART-20261129-SAU001"
-      ]
+      "removed": []
     },
     "projects": {
-      "added": [],
+      "added": [
+        "SAU-URBAN-WESTFIELD-JEDDAH-MALL",
+        "SAU-URBAN-NEW-MURABBA-ASAS-MAKEEN-MIXED-USE"
+      ],
       "updated": [],
-      "removed": [
-        "GHA-IND-AGBOGBLOSHIE-TEXTILE-INDUSTRIAL-PARK",
-        "SAU-URBAN-QIDDIYA-DISTRICT-ZERO-INFRASTRUCTURE-PKGS-1-2",
-        "URY-RAIL-MONTEVIDEO-METROPOLITAN-TRANSFORMATION",
-        "VNM-URBAN-HANOI-TRUMP-TOWER"
-      ]
+      "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-13",
+    "articleCollectedDate": "2026-12-14",
     "articlePublishedDate": "2026-12-11",
     "projectUpdatedDate": "2026-12-12"
   }
