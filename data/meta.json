@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:35:44.675Z",
+  "updatedAt": "2026-12-13T02:14:55.672Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,41 +28,45 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 5019,
-    "projects": 712
+    "articles": 5028,
+    "projects": 720
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261211-LAO001",
-        "ART-20261211-LAO002",
-        "ART-20261211-LAO003",
-        "ART-20261211-LAO004",
-        "ART-20261210-ZAF001",
-        "ART-20261209-ZAF001",
-        "ART-20261208-LAO001"
+        "ART-20261208-URY001",
+        "ART-20261211-DOM001",
+        "ART-20261211-FJI001",
+        "ART-20261211-PER001",
+        "ART-20261210-DOM001",
+        "ART-20261210-DOM002",
+        "ART-20261210-FJI001",
+        "ART-20261209-FJI003",
+        "ART-20261208-FJI002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "LAO-ENERGY-LAO-GREEN-ENERGY-EXCHANGE",
-        "LAO-TRANSPORT-BOTEN-VIENTIANE-RAILWAY",
-        "LAO-TRANSPORT-VIENTIANE-VUNG-ANG-RAILWAY",
-        "ZAF-AIR-CAPE-WINELANDS-AIRPORT-DEVELOPMENT",
-        "ZAF-RAIL-PASSENGER-RAIL-INFRASTRUCTURE-RENEWAL",
-        "LAO-WATER-THAKHAEK-MEKONG-EMBANKMENT"
+        "DOM-AIR-PLAYA-GRANDE-INTERNATIONAL-AIRPORT",
+        "DOM-TRANSPORT-AILA-AIRPORT-OPERATIONS-CENTER",
+        "DOM-URBAN-CIUDAD-COLONIAL-REVITALIZATION",
+        "FJI-ROAD-NABOUWALU-NASOLO-ROAD-UPGRADE",
+        "PER-TRANSPORT-CUSCO-CHOQUEQUIRAO-INFRASTRUCTURE-CONNECTIVITY",
+        "FJI-URBAN-MAUI-BAY-WATER-PARK",
+        "FJI-WATER-BA-FLOOD-RISK-URBAN-RESILIENCE",
+        "URY-OILGAS-HIF-PAYSANDU-EFUELS"
       ],
       "updated": [
-        "LAO-ENERGY-PHONSA-AT-SOLAR-BESS"
+        "FJI-ROAD-SCRIP-RURAL-INFRA"
       ],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-12",
+    "articleCollectedDate": "2026-12-13",
     "articlePublishedDate": "2026-12-11",
-    "projectUpdatedDate": "2026-12-11"
+    "projectUpdatedDate": "2026-12-12"
   }
 }
