@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:14:55.672Z",
+  "updatedAt": "2026-12-13T07:28:57.988Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,44 +24,35 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "quick",
-    "requestedMode": "quick"
+    "mode": "reconcile",
+    "requestedMode": "reconcile"
   },
   "counts": {
-    "articles": 5028,
-    "projects": 720
+    "articles": 5022,
+    "projects": 716
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20261208-URY001",
-        "ART-20261211-DOM001",
-        "ART-20261211-FJI001",
-        "ART-20261211-PER001",
-        "ART-20261210-DOM001",
-        "ART-20261210-DOM002",
-        "ART-20261210-FJI001",
-        "ART-20261209-FJI003",
-        "ART-20261208-FJI002"
-      ],
+      "added": [],
       "updated": [],
-      "removed": []
+      "removed": [
+        "ART-20261210-GHA001",
+        "ART-20261209-GHA001",
+        "ART-20261130-NZL001",
+        "ART-20261130-NZL002",
+        "ART-20261130-NZL003",
+        "ART-20261129-SAU001"
+      ]
     },
     "projects": {
-      "added": [
-        "DOM-AIR-PLAYA-GRANDE-INTERNATIONAL-AIRPORT",
-        "DOM-TRANSPORT-AILA-AIRPORT-OPERATIONS-CENTER",
-        "DOM-URBAN-CIUDAD-COLONIAL-REVITALIZATION",
-        "FJI-ROAD-NABOUWALU-NASOLO-ROAD-UPGRADE",
-        "PER-TRANSPORT-CUSCO-CHOQUEQUIRAO-INFRASTRUCTURE-CONNECTIVITY",
-        "FJI-URBAN-MAUI-BAY-WATER-PARK",
-        "FJI-WATER-BA-FLOOD-RISK-URBAN-RESILIENCE",
-        "URY-OILGAS-HIF-PAYSANDU-EFUELS"
-      ],
-      "updated": [
-        "FJI-ROAD-SCRIP-RURAL-INFRA"
-      ],
-      "removed": []
+      "added": [],
+      "updated": [],
+      "removed": [
+        "GHA-IND-AGBOGBLOSHIE-TEXTILE-INDUSTRIAL-PARK",
+        "SAU-URBAN-QIDDIYA-DISTRICT-ZERO-INFRASTRUCTURE-PKGS-1-2",
+        "URY-RAIL-MONTEVIDEO-METROPOLITAN-TRANSFORMATION",
+        "VNM-URBAN-HANOI-TRUMP-TOWER"
+      ]
     }
   },
   "latest": {
