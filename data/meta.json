@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:41:34.241Z",
+  "updatedAt": "2026-12-15T01:29:58.244Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,41 +24,85 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 5068,
-    "projects": 738
+    "articles": 5100,
+    "projects": 758
   },
   "diff": {
     "articles": {
       "added": [
-        "kgz-20261211-egov-cku-inspection",
-        "ART-20261210-ARM001",
-        "ART-20261210-ARM002",
-        "ART-20261210-ARM003",
-        "ART-20261210-ARM004",
-        "kgz-20261210-trend-ebrd-framework"
+        "ART-20261214-BRA001",
+        "ART-20261214-IDN001",
+        "ART-20261214-MMR001",
+        "ART-20261214-PAN001",
+        "ART-20261214-TWN001",
+        "ART-20261213-TWN001",
+        "ART-20261212-OMN001",
+        "ART-20261212-PHL001",
+        "ART-20261211-HKG001",
+        "ART-20261211-HKG002",
+        "ART-20261211-HKG003",
+        "ART-20261211-PAN001",
+        "ART-20261211-PHL001",
+        "ART-20261211-PHL002",
+        "ART-20261211-TWN001",
+        "ART-20261211-TWN002",
+        "ART-20261211-USA001",
+        "ART-20261211-USA002",
+        "ART-20261210-HKG001",
+        "ART-20261214-PAK001",
+        "ART-20261213-JOR001",
+        "ART-20261212-BOL001",
+        "ART-20261212-JOR001",
+        "ART-20261212-PAK001",
+        "ART-20261211-KEN001",
+        "ART-20261211-NZL001",
+        "ART-20261211-SDN001",
+        "ART-20261211-SLV001",
+        "ART-20261214-000001",
+        "ART-20261210-BOL001",
+        "ART-20261210-BOL002",
+        "ART-20261214-000002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [],
-      "updated": [
-        "KGZ-TRANSPORT-CKU-RAILWAY",
-        "ARM-TRANSPORT-TRIPP-CORRIDOR",
-        "KGZ-SOC-BISHKEK-CHUY-SCHOOLS-PHASE2"
+      "added": [
+        "IDN-SOC-KOPERBI-PHASE-3-INFRASTRUCTURE",
+        "MMR-WATER-MANDALAY-TADAU-WUNDWIN-SCHEMES",
+        "PAK-WATER-DIAMER-BHASHA-DAM",
+        "PAN-ROAD-CORREDOR-SUR-MARINE-EXPANSION",
+        "TWN-ROAD-JINGGUO-BRIDGE-TRAFFIC-IMPROVEMENT",
+        "TWN-WATER-ERREN-RIVER-WASTE-CLEANUP-PHASE-2",
+        "BOL-ROAD-SANTA-BARBARA-CARANAVI-TRAMO-I",
+        "JOR-IND-AQABA-STEEL-PIPE-FACTORY",
+        "PAK-ENERGY-CASA-1000-HVDC",
+        "PHL-TRANSPORT-SAMAL-DAVAO-CONNECTOR",
+        "HKG-TRANSPORT-HSWRL-HUNGSHUIKIU-QIANHAI",
+        "HKG-TRANSPORT-TUNGCHUNG-WEST-STATION",
+        "KEN-WATER-LVWATSAN-KISUMU",
+        "NZL-ROAD-SECOND-ASHBURTON-BRIDGE",
+        "PAN-SOC-HOSPITAL-ANITA-MORENO-REHABILITATION",
+        "TWN-DIGITAL-SHALUN-SMART-COMPUTING-CENTER",
+        "USA-DIGITAL-STAMPEDE-DATA-CENTER",
+        "USA-GAS-NORTHWOODS-PIPELINE",
+        "BOL-ROAD-UYUNI-HITO-LX",
+        "BOL-TRANS-MI-TELEFERICO-BROWN-LINE-SECTION-2"
       ],
-      "removed": [
-        "USA-ENERGY-SKULL-CREEK-SOLAR"
-      ]
+      "updated": [
+        "JOR-WATER-NATIONAL-CARRIER",
+        "OMN-URBAN-MUSCAT-DOWNTOWN"
+      ],
+      "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-14",
-    "articlePublishedDate": "2026-12-13",
-    "projectUpdatedDate": "2026-12-13"
+    "articleCollectedDate": "2026-12-15 08:30",
+    "articlePublishedDate": "2026-12-14",
+    "projectUpdatedDate": "2026-12-14"
   }
 }
