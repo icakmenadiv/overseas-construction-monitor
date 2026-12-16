@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:54:55.145Z",
+  "updatedAt": "2026-12-16T17:09:33.392Z",
   "source": "cloudflare-d1",
   "counts": {
     "article": {
@@ -1804,6 +1804,9 @@
         "source_link_click": 2
       },
       "ART-20261211-KHM001": {
+        "source_link_click": 1
+      },
+      "ART-20261211-LAO004": {
         "source_link_click": 1
       },
       "ART-20261211-SGP001": {
@@ -6841,6 +6844,13 @@
       "eventType": "source_link_click",
       "count": 1,
       "updatedAt": "2026-12-15T00:15:44.841Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261211-LAO004",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-16T08:53:20.062Z"
     },
     {
       "targetType": "article",
