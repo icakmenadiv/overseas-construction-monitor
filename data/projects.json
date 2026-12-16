@@ -1,5 +1,20 @@
 [
   {
+    "프로젝트 고유값": "GHA-ROAD-VOLIVO-BRIDGE-EASTERN-CORRIDOR",
+    "프로젝트명": "Eastern Corridor Volivo Bridge Project",
+    "지역": "아프리카",
+    "국가": "가나",
+    "섹터": "교통",
+    "발주처": "Ministry of Roads and Highways / Ghana Highway Authority / Japan International Cooperation Agency",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "financing",
+    "최근 업데이트일": "2026-12-16",
+    "대표 기사 고유값": "ART-20261216-GHA001",
+    "비고": "2026-12-16 일본 MOFA 발표: 2단계 엔화차관 한도 JPY 27.454bn 서명·교환. 2016년 JPY 11.239bn 차관에 이은 물가상승 대응 추가 차관임. 전체 공식 사업비와 최종 계약 체결 여부 미확인.",
+    "대표 기사 정보 분류": ""
+  },
+  {
     "프로젝트 고유값": "AUS-IND-BUTCHERBIRD-EXPANSION",
     "프로젝트명": "Butcherbird Expansion Project",
     "지역": "태평양",
@@ -88,6 +103,21 @@
     "대표 기사 고유값": "ART-20261215-DZA001",
     "비고": "총연장 1,575km 철도사업 추진위원회 설치. Laghouat–Ghardaïa–El Meniaa 495km 구간은 2026년 11월 착공, 공사기간 24개월로 발표됨. 나머지 구간별 사업비·조달일정 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "GHA-SOC-NATIONAL-CATHEDRAL-OF-GHANA",
+    "프로젝트명": "National Cathedral of Ghana",
+    "지역": "아프리카",
+    "국가": "가나",
+    "섹터": "사회인프라",
+    "발주처": "National Cathedral of Ghana / Ecumenical Technical Committee",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "on-hold",
+    "최근 업데이트일": "2026-12-15",
+    "대표 기사 고유값": "ART-20261215-GHA001",
+    "비고": "2026-12-15 Christian Council 자문보고서: Ridge 부지에서 원칙적 지속, 교회 주도 거버넌스·재원 권고. 재정·계약·법률·구조 검토와 공식 승인 전 공사 재개 불가. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": ""
   },
   {
     "프로젝트 고유값": "GUM-SOC-MANGILAO-NEW-HOSPITAL",
