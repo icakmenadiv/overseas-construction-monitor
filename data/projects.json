@@ -75,6 +75,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "TUR-TRANS-TRIPP-ZANGEZUR-CORRIDOR",
+    "프로젝트명": "Trump Route for International Peace and Prosperity (TRIPP) / Zangezur Corridor",
+    "지역": "중동",
+    "국가": "튀르키예",
+    "섹터": "교통",
+    "발주처": "튀르키예·아제르바이잔·아르메니아 및 공동선언 참여국",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-16",
+    "대표 기사 고유값": "ART-20261216-TUR001",
+    "비고": "12/16 튀르키예 교통부 장관이 공동선언 후 회랑 건설 착수에 장애물이 남지 않았다고 언급. 튀르키예 측 Kars–Iğdır–Dilucu 철도는 공사 중이며 전체 회랑의 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "CHN-TRANSPORT-CHONGQING-WANZHOU-HSR",
     "프로젝트명": "Chongqing-Wanzhou High-Speed Railway",
     "지역": "아시아",
@@ -87,6 +102,51 @@
     "최근 업데이트일": "2026-12-15",
     "대표 기사 고유값": "ART-20261215-CHN001",
     "비고": "약 254km, 설계속도 350km/h, 5개 역. 2026-12-15 종합시험 완료 후 시운행 진입. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "EGY-TRANSPORT-DAHAB-NUWEIBA-ROAD-UPGRADE",
+    "프로젝트명": "Dahab–Nuweiba Road Upgrade",
+    "지역": "중동",
+    "국가": "이집트",
+    "섹터": "교통",
+    "발주처": "Ministry of Transport / General Authority for Roads and Bridges",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-15",
+    "대표 기사 고유값": "ART-20261215-EGY001",
+    "비고": "복수 구간별 공정이 상이함: 일부 완료·일부 공사 중·별도 구간 설계 중. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "IRN-OILGAS-BELAL-GAS-FIELD-DEVELOPMENT",
+    "프로젝트명": "Belal Gas Field Development Project",
+    "지역": "중동",
+    "국가": "이란",
+    "섹터": "석유가스·화학",
+    "발주처": "Pars Oil and Gas Company / Petropars Group",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-15",
+    "대표 기사 고유값": "ART-20261215-IRN001",
+    "비고": "공유 해상 가스전 개발. 플랫폼 구조 완성, 데크 구조 공정률 90%, 데크·부속 EPC 공정률 53.3%(2026-12-15 보도 기준). 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "THA-RAIL-AIRPORT-RAIL-LINK-OPERATIONS",
+    "프로젝트명": "Bangkok Airport Rail Link Operations and Maintenance",
+    "지역": "아시아",
+    "국가": "태국",
+    "섹터": "교통",
+    "발주처": "State Railway of Thailand (SRT) / S.R.T. Electrified Train Co. Ltd. (SRTET)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-15",
+    "대표 기사 고유값": "ART-20261215-THA001",
+    "비고": "2027-02-01~2027-09-30 8개월 운영·유지관리 위탁 승인. THB 957.60mn은 운영예산 한도로 프로젝트 사업비와 구분; 공식 USD 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -180,6 +240,36 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "EGY-URBAN-MOGAMMA-EL-TAHRIR-CAIRO-HOUSE-HOTEL",
+    "프로젝트명": "Cairo House Hotel Conversion at Mogamma El Tahrir",
+    "지역": "중동",
+    "국가": "이집트",
+    "섹터": "도시개발·주택",
+    "발주처": "Cairo House Egypt / Global Ventures Group / Oxford Capital Group / Al Otaiba Investments / Zoser Capital Partners",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "financing",
+    "최근 업데이트일": "2026-12-13",
+    "대표 기사 고유값": "ART-20261213-EGY002",
+    "비고": "USD 116mn 대출 추진 및 USD 200mn 총사업비는 익명 협상 관계자 인용 보도이며 공식 약정·사업비 확인 전까지 미확인 유지.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "EGY-URBAN-THE-SPINE-MADINATY-SPECIAL-INVESTMENT-ZONE",
+    "프로젝트명": "The Spine Special Investment Zone, Madinaty",
+    "지역": "중동",
+    "국가": "이집트",
+    "섹터": "도시개발·주택",
+    "발주처": "Orion Urban Development / Egyptian Cabinet",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-13",
+    "대표 기사 고유값": "ART-20261213-EGY001",
+    "비고": "총리령 제3943호(2026)로 약 506페단 투자구역 설립 및 Orion의 복합개발 인가. 기사상 EGP 1.4tn은 USD 공식 사업비로 환산하지 않음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "JOR-WATER-NATIONAL-CARRIER",
     "프로젝트명": "National Water Carrier Project",
     "지역": "중동",
@@ -192,6 +282,21 @@
     "최근 업데이트일": "2026-12-13",
     "대표 기사 고유값": "ART-20261213-JOR001",
     "비고": "관련 기사: ART-20260611-001173, ART-20260618-004200, ART-20260705-011474, ART-20260708-012936, ART-20261119-JOR001, ART-20261119-JOR002, ART-20261119-JOR003, ART-20261126-JOR001, ART-20261129-JOR001, ART-20261213-JOR001. Aqaba-Amman 대형 담수화·송수 PPP. 연간 3억㎥ 공급, 약 440km 송수시스템 및 태양광 발전소 포함. 2026-11-19 기공식 이후 construction 단계임. EBRD 2026-11-26 원문과 SUEZ 자료 기준 공식 총사업가치 USD 6.7bn; 금융액과 구분. 2026-12-13 취수부 유틸리티 이설 및 담수화시설 주 변전소 사전 준비작업 확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "KWT-ENERGY-WAFRA-AGRICULTURAL-SUBSTATIONS",
+    "프로젝트명": "Al-Wafra Agricultural Area Development – Four HV Substations",
+    "지역": "중동",
+    "국가": "쿠웨이트",
+    "섹터": "에너지",
+    "발주처": "Ministry of Electricity, Water and Renewable Energy / Central Agency for Public Tenders",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-13",
+    "대표 기사 고유값": "ART-20261213-KWT001",
+    "비고": "알와프라 농업지구 개발 관련 고압 변전소 4기 및 feeder·부속 공사 입찰. 공식 사업비·세부 입찰 일정 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
