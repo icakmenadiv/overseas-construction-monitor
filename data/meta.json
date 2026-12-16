@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:46:39.825Z",
+  "updatedAt": "2026-12-16T08:28:09.164Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,51 +24,75 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "quick",
-    "requestedMode": "quick"
+    "mode": "reconcile",
+    "requestedMode": "reconcile"
   },
   "counts": {
-    "articles": 5134,
-    "projects": 773
+    "articles": 5162,
+    "projects": 791
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261215-AUS001",
-        "ART-20261215-BGD001",
-        "ART-20261215-CZE001",
-        "ART-20261215-RUS001",
-        "ART-20261214-AUS001",
-        "ART-20261214-CZE001",
-        "ART-20261214-MYS001",
-        "ART-20261214-QAT001",
-        "ART-20261213-QAT001",
-        "ART-20261212-IND001",
-        "ART-20261212-MYS001",
-        "ART-20261212-MYS002",
-        "ART-20261211-CZE001",
-        "ART-20261211-COL001"
+        "ART-20261215-BHR001",
+        "ART-20261215-CAN001",
+        "ART-20261215-CAN002",
+        "ART-20261215-CAN003",
+        "ART-20261215-DZA001",
+        "ART-20261215-GUM001",
+        "ART-20261215-MAR001",
+        "ART-20261215-MDA001",
+        "ART-20261215-ROU001",
+        "ART-20261215-ROU002",
+        "ART-20261215-ROU003",
+        "ART-20261215-ROU004",
+        "ART-20261215-TKM001",
+        "ART-20261215-TUN001",
+        "ART-20261215-TUN002",
+        "ART-20261214-CAN001",
+        "ART-20261214-CAN002",
+        "ART-20261214-DZA001",
+        "ART-20261214-GEO001",
+        "ART-20261214-GEO002",
+        "ART-20261214-GUM001",
+        "ART-20261214-KAZ001",
+        "ART-20261214-KAZ002",
+        "ART-20261214-MAR001",
+        "ART-20261213-DZA001",
+        "ART-20261213-ETH001",
+        "ART-20261213-ETH002",
+        "ART-20261213-MAR001",
+        "ART-20261213-NGA001",
+        "ART-20261211-KAZ001"
       ],
       "updated": [],
-      "removed": []
+      "removed": [
+        "ART-20261211-MAR001",
+        "ART-20261211-MAR002"
+      ]
     },
     "projects": {
       "added": [
-        "AUS-IND-BUTCHERBIRD-EXPANSION",
-        "BGD-RAIL-LAKSAM-CHATTOGRAM-DUAL-GAUGE-DOUBLE-TRACK",
-        "RUS-RAIL-YAROSLAVSKY-STATION-RENOVATION",
-        "QAT-SOC-WELLINGTON-COLLEGE-INTERNATIONAL-QATAR",
-        "QAT-ROAD-SOUTH-SEMAISMA-PKG2-COMPLETION",
-        "IND-ENERGY-KA01-KARLAKATTI-PUMPED-STORAGE",
-        "MYS-TRANSPORT-EAST-COAST-RAIL-LINK",
-        "MYS-TRANSPORT-ECRL-KOTA-BHARU-RANTAU-PANJANG-EXTENSION",
-        "COL-ROAD-ARMENIA-CALARCA-SECOND-CARRIAGEWAY",
-        "CZE-URBAN-NOVE-KBELY-RESIDENTIAL-DEVELOPMENT"
+        "BHR-SOC-BAHRAIN-INTERNATIONAL-CIRCUIT-PADDOCK-UPGRADE",
+        "CAN-PORT-QUEBEC-WHARF-MODERNIZATION",
+        "CAN-ROAD-BERENS-RIVER-BRIDGE",
+        "DZA-RAIL-LAGHOUAT-TAMANRASSET-CORRIDOR",
+        "GUM-SOC-MANGILAO-NEW-HOSPITAL",
+        "MAR-TRANSPORT-MOHAMMED-V-AIRPORT-RP3038-INTERCHANGE",
+        "MDA-ROAD-M5-CRIVA-BALTI-LOT-IV",
+        "ROU-ENERGY-FANTANELE-ELECTRICA-69MWH-STORAGE",
+        "ROU-ROAD-A3-SUPLACU-CHIRIBIS",
+        "TKM-OILGAS-GALKYNYS-4TH-PHASE",
+        "TUN-ENERGY-TUNISIA-ALGERIA-1400MW-POWER-PLANT",
+        "TUN-TRANSPORT-TUNIS-BIZERTE-RAIL-REHABILITATION",
+        "GEO-PORT-ANAKLIA-DEEPSEA",
+        "KAZ-TRANSPORT-PODSTEPNOE-TEREKTY-RUSSIA-ROAD",
+        "MAR-SOC-LARBI-ZAOULI-STADIUM-RECONSTRUCTION",
+        "DZA-DIGITAL-MEDUSA-ALGERIA-EUROPE",
+        "ETH-URBAN-SHERATON-ADDIS-HOTEL-EXPANSION",
+        "MAR-WATER-AIN-KSOB-DAM"
       ],
-      "updated": [
-        "CZE-ROAD-D35-OPATOVEC-MOHELNICE-PPP",
-        "QAT-ROAD-NORTH-SEMAISMA-P07A"
-      ],
+      "updated": [],
       "removed": []
     }
   },
