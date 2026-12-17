@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:57:54.750Z",
+  "updatedAt": "2026-12-17T22:32:06.465Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,8 +24,8 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
     "articles": 5259,
@@ -33,31 +33,12 @@
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20261217-TWN001",
-        "ART-20261216-HKG001",
-        "ART-20261216-PAN001",
-        "ART-20261215-HKG001",
-        "ART-20261215-PAN001",
-        "ART-20261214-HUN001",
-        "ART-20261214-PAN002",
-        "ART-20261213-PAN001",
-        "ART-20261212-TWN001"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [
-        "TWN-TRANSPORT-TAINAN-MRT-BLUE-LINE-PHASE-1",
-        "HKG-TRANSPORT-KAI-TAK-SGMTS",
-        "PAN-DIGITAL-ALISIOS-SUBSEA-CABLE",
-        "PAN-OILGAS-ENERGY-CORRIDOR-PIPELINE",
-        "HUN-RAIL-NORTH-BALATON-STATIONS-UPGRADE",
-        "PAN-PORT-COROZAL-TELFERS-TERMINALS",
-        "PAN-TRANSPORT-DAVID-RIO-HATO-AIRPORTS",
-        "TWN-WATER-CHIAYI-BIOMASS-ZERO-WASTE-BOT"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     }
