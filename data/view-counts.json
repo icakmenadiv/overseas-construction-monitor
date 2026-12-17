@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:00:59.183Z",
+  "updatedAt": "2026-12-17T05:46:46.514Z",
   "source": "cloudflare-d1",
   "counts": {
     "article": {
@@ -1797,22 +1797,43 @@
       "ART-20261208-SGP001": {
         "source_link_click": 1
       },
+      "ART-20261209-VNM001": {
+        "article_detail_open": 1,
+        "source_link_click": 1
+      },
       "ART-20261210-SGP001": {
         "source_link_click": 2
       },
       "ART-20261210-SGP002": {
         "source_link_click": 2
       },
+      "ART-20261210-THA001": {
+        "article_detail_open": 1,
+        "source_link_click": 1
+      },
       "ART-20261211-KHM001": {
         "source_link_click": 1
       },
       "ART-20261211-LAO004": {
-        "source_link_click": 1
+        "source_link_click": 2
       },
       "ART-20261211-SGP001": {
         "source_link_click": 1
       },
+      "ART-20261211-VNM001": {
+        "article_detail_open": 1,
+        "source_link_click": 1
+      },
+      "ART-20261212-MYS002": {
+        "source_link_click": 1
+      },
+      "ART-20261214-LAO001": {
+        "source_link_click": 2
+      },
       "ART-20261214-MMR001": {
+        "source_link_click": 1
+      },
+      "ART-20261214-VNM001": {
         "source_link_click": 1
       }
     },
@@ -6826,6 +6847,20 @@
     },
     {
       "targetType": "article",
+      "targetId": "ART-20261209-VNM001",
+      "eventType": "article_detail_open",
+      "count": 1,
+      "updatedAt": "2026-12-17T00:08:37.803Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261209-VNM001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-17T00:08:19.271Z"
+    },
+    {
+      "targetType": "article",
       "targetId": "ART-20261210-SGP001",
       "eventType": "source_link_click",
       "count": 2,
@@ -6840,6 +6875,20 @@
     },
     {
       "targetType": "article",
+      "targetId": "ART-20261210-THA001",
+      "eventType": "article_detail_open",
+      "count": 1,
+      "updatedAt": "2026-12-17T00:32:44.856Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261210-THA001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-17T00:32:41.057Z"
+    },
+    {
+      "targetType": "article",
       "targetId": "ART-20261211-KHM001",
       "eventType": "source_link_click",
       "count": 1,
@@ -6849,8 +6898,8 @@
       "targetType": "article",
       "targetId": "ART-20261211-LAO004",
       "eventType": "source_link_click",
-      "count": 1,
-      "updatedAt": "2026-12-16T08:53:20.062Z"
+      "count": 2,
+      "updatedAt": "2026-12-17T00:23:51.284Z"
     },
     {
       "targetType": "article",
@@ -6861,10 +6910,45 @@
     },
     {
       "targetType": "article",
+      "targetId": "ART-20261211-VNM001",
+      "eventType": "article_detail_open",
+      "count": 1,
+      "updatedAt": "2026-12-17T00:33:11.240Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261211-VNM001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-17T00:54:41.593Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261212-MYS002",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-17T00:44:50.439Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261214-LAO001",
+      "eventType": "source_link_click",
+      "count": 2,
+      "updatedAt": "2026-12-17T01:45:22.570Z"
+    },
+    {
+      "targetType": "article",
       "targetId": "ART-20261214-MMR001",
       "eventType": "source_link_click",
       "count": 1,
       "updatedAt": "2026-12-16T00:04:58.397Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261214-VNM001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-17T00:33:40.124Z"
     },
     {
       "targetType": "page",
