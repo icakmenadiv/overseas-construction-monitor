@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:51:39.677Z",
+  "updatedAt": "2026-12-18T22:15:56.850Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,58 +24,29 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 5335,
-    "projects": 906
+    "articles": 5339,
+    "projects": 907
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261218-IND001",
-        "ART-20261218-IND002",
-        "ART-20261218-IND003",
-        "ART-20261218-IND004",
-        "ART-20261218-NGA001",
-        "ART-20261217-AUS001",
-        "ART-20261217-NGA001",
-        "ART-20261216-AUS001",
-        "ART-20261216-AUS002",
-        "ART-20261216-NGA001",
-        "ART-20261216-NGA002",
-        "ART-20261215-AUS002",
-        "ART-20261215-AUS003",
-        "ART-20261215-AUS004",
-        "ART-20261215-NGA001",
-        "ART-20261215-NGA002"
+        "ART-20261218-KAZ001",
+        "ART-20261217-KAZ001",
+        "ART-20261217-KAZ002",
+        "ART-20261215-KAZ001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "IND-DIGITAL-ADANICONNEX-NAVI-MUMBAI-DATA-CENTRE-CAMPUS",
-        "IND-DIGITAL-POWERGRID-MANESAR-DATA-CENTRE",
-        "IND-RAIL-DELHI-METRO-PHASE-5A",
-        "IND-URBAN-AMARAVATI-GPRA-RESIDENTIAL-QUARTERS",
-        "NGA-TRANSPORT-THIRD-MAINLAND-BRIDGE-UNDERWATER-RECONSTRUCTION",
-        "AUS-ROAD-GARFIELD-ROAD-EAST-UPGRADE",
-        "AUS-AIR-PARABURDOO-AIRPORT-TERMINAL-UPGRADE",
-        "AUS-ROAD-COFFS-HARBOUR-BYPASS",
-        "NGA-ENERGY-AJAOKUTA-KADUNA-KANO-GAS-PIPELINE",
-        "AUS-RAIL-CANBERRA-LIGHT-RAIL-STAGE-2A",
-        "AUS-RAIL-SUNSHINE-COAST-THE-WAVE-STAGE-3",
-        "AUS-ROAD-MAITLAND-NEW-ENGLAND-WESTBOUND-OVERPASS",
-        "AUS-ROAD-MOOLOROOLAH-RIVER-INTERCHANGE-UPGRADE",
-        "NGA-OILGAS-OLOKOLA-LNG",
-        "NGA-URBAN-EDO-RENEWED-HOPE-CITY-518-UNITS"
+        "KAZ-TRANSPORT-PETROPAVLOVSK-BYPASS-ISHIM-BRIDGE"
       ],
-      "updated": [
-        "NGA-IND-AJAOKUTA-STEEL-REVIVAL-INFRASTRUCTURE",
-        "BGD-RAIL-LAKSAM-CHATTOGRAM-DUAL-GAUGE-DOUBLE-TRACK"
-      ],
+      "updated": [],
       "removed": []
     }
   },
