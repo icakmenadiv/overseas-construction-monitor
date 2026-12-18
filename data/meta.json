@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:32:06.465Z",
+  "updatedAt": "2026-12-18T01:40:54.926Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,23 +28,40 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 5259,
-    "projects": 853
+    "articles": 5268,
+    "projects": 859
   },
   "diff": {
     "articles": {
-      "added": [],
+      "added": [
+        "ART-20261217-BRA001",
+        "ART-20261217-BRA002",
+        "ART-20261217-BRA003",
+        "ART-20261217-BRA004",
+        "ART-20261217-SRB001",
+        "ART-20261216-SRB001",
+        "ART-20261214-OMN001",
+        "ART-20261214-OMN002",
+        "ART-20261214-SRB001"
+      ],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [],
+      "added": [
+        "BRA-AIR-BRASILIA-AIRPORT-REPACTUATION",
+        "BRA-RAIL-MINAS-RIO-CORRIDOR",
+        "BRA-ROAD-ROTA-2-JULHO-BR116-BR324",
+        "BRA-WATER-CEARA-SANEADO-INTERIOR-PPP",
+        "SRB-TRANSPORT-BELGRADE-PARLIAMENT-UNDERGROUND-PARKING",
+        "OMN-DIGITAL-SALALAH-AI-DATA-CENTRE-150MW"
+      ],
       "updated": [],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-18 10:50 KST",
+    "articleCollectedDate": "2026-12-18 08:30 KST",
     "articlePublishedDate": "2026-12-17",
     "projectUpdatedDate": "2026-12-17"
   }
