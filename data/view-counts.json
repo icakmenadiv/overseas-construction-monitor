@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:00:37.136Z",
+  "updatedAt": "2026-12-18T05:15:42.539Z",
   "source": "cloudflare-d1",
   "counts": {
     "article": {
@@ -1833,7 +1833,16 @@
       "ART-20261214-MMR001": {
         "source_link_click": 1
       },
+      "ART-20261214-SGP001": {
+        "source_link_click": 2
+      },
       "ART-20261214-VNM001": {
+        "source_link_click": 1
+      },
+      "ART-20261216-KHM001": {
+        "source_link_click": 1
+      },
+      "ART-20261216-SGP001": {
         "source_link_click": 1
       }
     },
@@ -6945,10 +6954,31 @@
     },
     {
       "targetType": "article",
+      "targetId": "ART-20261214-SGP001",
+      "eventType": "source_link_click",
+      "count": 2,
+      "updatedAt": "2026-12-18T00:52:09.771Z"
+    },
+    {
+      "targetType": "article",
       "targetId": "ART-20261214-VNM001",
       "eventType": "source_link_click",
       "count": 1,
       "updatedAt": "2026-12-17T00:33:40.124Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261216-KHM001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-18T02:08:38.362Z"
+    },
+    {
+      "targetType": "article",
+      "targetId": "ART-20261216-SGP001",
+      "eventType": "source_link_click",
+      "count": 1,
+      "updatedAt": "2026-12-18T00:03:21.630Z"
     },
     {
       "targetType": "page",
