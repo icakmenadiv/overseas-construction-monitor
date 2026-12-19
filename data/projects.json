@@ -1,5 +1,50 @@
 [
   {
+    "프로젝트 고유값": "CAN-TRANSPORT-CENTREPORT-CORRIDORLINK-TWINRAIL",
+    "프로젝트명": "CorridorLink and TwinRail Logistics Park Project",
+    "지역": "북미",
+    "국가": "캐나다",
+    "섹터": "교통",
+    "발주처": "Transport Canada / CentrePort Canada Inc.",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-18",
+    "대표 기사 고유값": "ART-20261218-CAN001",
+    "비고": "연방 지원 최대 CAD 74.5mn; 총사업비 USD 미확인. 약 4.5km 도로와 18km 철도, 225-acre TwinRail 물류단지 개발.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "CAN-URBAN-THUNDER-BAY-CENTRAL-AVENUE-DEVELOPMENT-LANDS",
+    "프로젝트명": "Central Avenue Development Lands Infrastructure Project (Phase 2)",
+    "지역": "북미",
+    "국가": "캐나다",
+    "섹터": "도시개발·주택",
+    "발주처": "City of Thunder Bay / Governments of Canada and Ontario",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-18",
+    "대표 기사 고유값": "ART-20261218-CAN002",
+    "비고": "전체 기반시설 프로그램에 대한 CAD 28mn 공공지원; 2단계 총사업비 USD 미확인. 2026년 12월 입찰·2027년 2월 착공 예정으로 보도됨.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "DZA-RAIL-EASTERN-MINING-LINE",
+    "프로젝트명": "Eastern Mining Railway Line Modernization Project (Annaba–Tébessa)",
+    "지역": "중동",
+    "국가": "알제리",
+    "섹터": "교통",
+    "발주처": "공공사업·기반시설부 / ANESRIF",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-18",
+    "대표 기사 고유값": "ART-20261218-DZA001",
+    "비고": "Annaba–Tébessa 동부 광산철도 422km 사업. 2026-12-18 기준 Bouchegouf–Aïn Seynour 72km 구간은 철도교 30개·터널 2개 시공을 완료하고 궤도 부설 및 잔여 토공을 진행, 구간 최종 단계. 전체 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "IND-DIGITAL-ADANICONNEX-NAVI-MUMBAI-DATA-CENTRE-CAMPUS",
     "프로젝트명": "AdaniConneX Navi Mumbai Data Centre Projects (NMI01, NMI03 and NMI06)",
     "지역": "아시아",
@@ -117,6 +162,21 @@
     "최근 업데이트일": "2026-12-17",
     "대표 기사 고유값": "ART-20261217-AUS001",
     "비고": "공식 총사업비 A$440mn; 목표 완료 2029년 말",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "CAN-ROAD-FRASER-RIVER-TUNNEL",
+    "프로젝트명": "George Massey Crossing Replacement Project (Tunnel-to-Bridge Redesign)",
+    "지역": "북미",
+    "국가": "캐나다",
+    "섹터": "교통",
+    "발주처": "British Columbia Ministry of Transportation and Transit / Government of Canada",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-17",
+    "대표 기사 고유값": "ART-20261217-CAN001",
+    "비고": "기존 Fraser River Tunnel 대체사업을 교량안으로 전환. 범위·비용·일정·조달모델은 2027 사업계획에서 확정 예정. 최대 CAD 3bn은 연방 지원 상한이며 총사업비가 아님.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -538,6 +598,21 @@
     "대표 기사 고유값": "ART-20261215-UAE002",
     "비고": "J·W 우선협상 이후 금융종결·양허 협의 중이며 Package J에 AIIB USD 400mn 금융 제안 공개(승인 전). 복수 패키지 중 최선행 상태인 bid-evaluation 유지.",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "CAN-SOC-BOWMANVILLE-HOSPITAL-REDEVELOPMENT",
+    "프로젝트명": "Lakeridge Health Bowmanville Hospital Expansion and Revitalization Project",
+    "지역": "북미",
+    "국가": "캐나다",
+    "섹터": "사회인프라",
+    "발주처": "Lakeridge Health / Infrastructure Ontario",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-14",
+    "대표 기사 고유값": "ART-20261214-CAN001",
+    "비고": "주정부 발표 투자액 CAD 950mn 초과; 공식 총사업비 USD 미확인. PCL Partnerships 설계·시공·금융 사업자 선정.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "CZE-ROAD-D35-OPATOVEC-MOHELNICE-PPP",
