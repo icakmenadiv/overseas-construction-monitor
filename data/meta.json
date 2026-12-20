@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:46:56.003Z",
+  "updatedAt": "2026-12-20T21:28:22.305Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,28 +24,25 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "quick",
-    "requestedMode": "quick"
+    "mode": "reconcile",
+    "requestedMode": "reconcile"
   },
   "counts": {
-    "articles": 5391,
-    "projects": 940
+    "articles": 5393,
+    "projects": 941
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261220-IRN001",
-        "ART-20261220-IRN002",
-        "ART-20261218-CHN001",
-        "ART-20261218-MEX001",
-        "ART-20261216-CHN002"
+        "ART-20261220-THA001",
+        "ART-20261219-THA001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "CHN-RAIL-CHANGSHA-GANZHOU-HSR"
+        "THA-TRANSPORT-THREE-AIRPORT-HSR"
       ],
       "updated": [],
       "removed": []
