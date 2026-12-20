@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:28:22.305Z",
+  "updatedAt": "2026-12-20T23:55:59.503Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,25 +24,30 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 5393,
-    "projects": 941
+    "articles": 5399,
+    "projects": 943
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261220-THA001",
-        "ART-20261219-THA001"
+        "ART-20261219-EGY001",
+        "ART-20261219-TUR001",
+        "ART-20261217-EGY001",
+        "ART-20261216-EGY001",
+        "ART-20261216-EGY002",
+        "ART-20261215-EGY002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "THA-TRANSPORT-THREE-AIRPORT-HSR"
+        "TUR-URBAN-SINPAS-KASABA-THERMAL-WELLNESS-RESORT",
+        "EGY-TRANSPORT-ELARISH-TABA-CORRIDOR"
       ],
       "updated": [],
       "removed": []
