@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:14:29.101Z",
+  "updatedAt": "2026-12-20T17:46:45.813Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,24 +28,40 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 5379,
-    "projects": 932
+    "articles": 5386,
+    "projects": 939
   },
   "diff": {
     "articles": {
-      "added": [],
+      "added": [
+        "ART-20261220-SAU001",
+        "ART-20261218-IRQ001",
+        "ART-20261217-SAU001",
+        "ART-20261217-SGP001",
+        "ART-20261217-VNM001",
+        "ART-20261217-VNM002",
+        "ART-20261217-VNM003"
+      ],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [],
+      "added": [
+        "SAU-WATER-JEDDAH-AZ-SH-NETWORK-CLEANING-21337",
+        "IRQ-URBAN-AL-TAYEB-ECONOMIC-CITY",
+        "SAU-LOG-RIYADH-HS-LOGISTICS-3-4-5-6",
+        "SGP-DIGITAL-CHANGI-AIRPORT-INTEGRATED-DIGITAL-TOWER",
+        "VNM-ROAD-MEKONG-3-HIGHWAYS",
+        "VNM-TRANSPORT-PHUQUOC-MRO-HUB",
+        "VNM-WATER-HAIPHONG-RESILIENCE"
+      ],
       "updated": [],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-19 19:20 KST",
-    "articlePublishedDate": "2026-12-19",
-    "projectUpdatedDate": "2026-12-18"
+    "articleCollectedDate": "2026-12-21 00:10 KST",
+    "articlePublishedDate": "2026-12-20",
+    "projectUpdatedDate": "2026-12-20"
   }
 }
