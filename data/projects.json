@@ -30,6 +30,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "LBY-TRANSPORT-EMSAED-RAS-AJDIR-COASTAL-HIGHWAY",
+    "프로젝트명": "Emsaed–Ras Ajdir Coastal Highway Project",
+    "지역": "중동",
+    "국가": "리비아",
+    "섹터": "교통",
+    "발주처": "Emsaad-Ras Jedir Road Implementation and Management Authority",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "초기재원 EUR 1.7bn(2027년 계획; 전체 공식 사업비 아님)",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-19",
+    "대표 기사 고유값": "ART-20261219-LBY001",
+    "비고": "2027년 초기 재원 배정 계획; Benghazi–Tobruk 및 Al-Khums–Tawergha 재입찰 준비, Todini 계약 절차 진행. 전체 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "TUR-URBAN-SINPAS-KASABA-THERMAL-WELLNESS-RESORT",
     "프로젝트명": "Sinpaş Kasaba Thermal Wellness Resort Project",
     "지역": "중동",
@@ -60,6 +75,51 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "JPN-RAIL-HOKURIKU-SHINKANSEN-TSURUGA-SHINOSAKA",
+    "프로젝트명": "Hokuriku Shinkansen Tsuruga–Shin-Osaka Extension",
+    "지역": "아시아",
+    "국가": "일본",
+    "섹터": "교통",
+    "발주처": "미확인",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 사업비 미확인",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-18",
+    "대표 기사 고유값": "ART-20261218-JPN001",
+    "비고": "국토교통성 소위원회 2026-12-18 중간정리: 개별 B/C 0.5, 전구간 연계평가 B/C 1.1. 비용·수익성·착공 5조건 검토 중, 2027년 중 정리 목표. 총사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "KHM-TRANSPORT-BASSAC-CHAK-ANGRE-PREK-PRA-BRIDGE",
+    "프로젝트명": "Chak Angre Krom–Prek Pra Bassac River Bridge Project",
+    "지역": "아시아",
+    "국가": "캄보디아",
+    "섹터": "교통",
+    "발주처": "Ministry of Public Works and Transport",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-18",
+    "대표 기사 고유값": "ART-20261218-KHM001",
+    "비고": "12월 중순 공정률 88.33%, 접근도로 70%; Shanghai Construction Group 시공. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "KHM-WATER-URBAN-INFRA-4PROVINCES",
+    "프로젝트명": "Cambodia Urban Infrastructure Development Project",
+    "지역": "아시아",
+    "국가": "캄보디아",
+    "섹터": "수자원·환경",
+    "발주처": "Ministry of Public Works and Transport",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-18",
+    "대표 기사 고유값": "ART-20261218-KHM002",
+    "비고": "기존 결과 탭 기사 ART-20260617-003971의 프로젝트ID 재사용. 후속 기사 ART-20261218-KHM002: AIIB 조달계획 갱신, 국제경쟁 제도·운영관리 자문용역(USD 600,000 추정; 공고예정 2027-06-30), 국가 도로 엔지니어 자문용역(USD 150,000 추정; 공고예정 2027-05-10). 추정액은 프로젝트 공식 사업비가 아님.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "PNG-OILGAS-PAPUA-LNG",
     "프로젝트명": "Papua LNG Project",
     "지역": "태평양",
@@ -87,6 +147,21 @@
     "최근 업데이트일": "2026-12-17",
     "대표 기사 고유값": "ART-20261217-IDN001",
     "비고": "ESDM 2026-12-17: FID 목표는 2027년 1월, FEED 완료·국내 가스공급 계약 체결. 해외 하도급은 고난도 작업에 한해 검토 중.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "LBY-URBAN-QANFOUDA-20000-HOUSING",
+    "프로젝트명": "Qanfouda 20,000-Unit Housing Project",
+    "지역": "중동",
+    "국가": "리비아",
+    "섹터": "도시개발·주택",
+    "발주처": "Libya Development and Reconstruction Fund / National Development Authority",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 사업비 미확인",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-17",
+    "대표 기사 고유값": "ART-20261217-LBY001",
+    "비고": "2만 세대 주거단지 3단계 추진; 기반시설·서비스 포함. 공식 사업비·업체별 계약액 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {

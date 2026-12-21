@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:55:59.503Z",
+  "updatedAt": "2026-12-21T03:20:24.241Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,26 +28,31 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 5399,
-    "projects": 943
+    "articles": 5407,
+    "projects": 948
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261219-EGY001",
-        "ART-20261219-TUR001",
-        "ART-20261217-EGY001",
-        "ART-20261216-EGY001",
-        "ART-20261216-EGY002",
-        "ART-20261215-EGY002"
+        "ART-20261219-LBY001",
+        "ART-20261218-JPN001",
+        "ART-20261218-KHM001",
+        "ART-20261218-KHM002",
+        "ART-20261218-UZB001",
+        "ART-20261218-UZB002",
+        "ART-20261217-JPN003",
+        "ART-20261217-LBY001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "TUR-URBAN-SINPAS-KASABA-THERMAL-WELLNESS-RESORT",
-        "EGY-TRANSPORT-ELARISH-TABA-CORRIDOR"
+        "LBY-TRANSPORT-EMSAED-RAS-AJDIR-COASTAL-HIGHWAY",
+        "JPN-RAIL-HOKURIKU-SHINKANSEN-TSURUGA-SHINOSAKA",
+        "KHM-TRANSPORT-BASSAC-CHAK-ANGRE-PREK-PRA-BRIDGE",
+        "KHM-WATER-URBAN-INFRA-4PROVINCES",
+        "LBY-URBAN-QANFOUDA-20000-HOUSING"
       ],
       "updated": [],
       "removed": []
