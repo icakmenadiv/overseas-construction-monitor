@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:01:35.840Z",
+  "updatedAt": "2026-12-22T21:21:25.397Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,48 +28,47 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2650,
-    "projects": 996
+    "articles": 2661,
+    "projects": 1006
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261221-CZE002",
-        "ART-20261220-CZE001",
-        "ART-20261218-LKA003",
-        "ART-20261220-GNQ001",
-        "ART-20261219-COL001",
-        "ART-20261218-CHL001",
-        "ART-20261218-CHL002",
-        "ART-20261218-COL001",
-        "ART-20261218-LKA001",
-        "ART-20261218-LKA002",
-        "ART-20261218-RWA001",
-        "ART-20261218-RWA002",
-        "ART-20261217-000001"
+        "ART-20261222-AUS002",
+        "ART-20261222-QAT001",
+        "ART-20261223-NGA001",
+        "ART-20261221-BGD001",
+        "ART-20261221-IND001",
+        "ART-20261221-MYS001",
+        "ART-20261221-QAT001",
+        "ART-20261221-RUS001",
+        "ART-20261220-AUS001",
+        "ART-20261219-IND001",
+        "ART-20261219-IND002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "CZE-TRANSPORT-VYTON-RAILWAY-BRIDGE",
-        "COL-TRANSPORT-BOGOTA-AVENIDA-68-TRONCAL",
-        "CHL-DIGITAL-CABLE-HUMBOLDT",
-        "COL-TRANSPORT-FUNDACION-ARACATACA-BRIDGE",
-        "LKA-DIGITAL-ADVANCING-TRANSFORMATION"
+        "AUS-ROAD-NORTH-BRISBANE-LINKFIELD-BEAMS",
+        "NGA-ROAD-FCT-SOUTHERN-PARKWAY-SERVICE-LANES",
+        "QAT-ROAD-WEST-MUAITHER-PKG3",
+        "BGD-URBAN-DHAKA-MONORAIL-PRIORITY-ROUTES",
+        "IND-ROAD-KAGAL-SATARA-NH48-PKG1",
+        "MYS-SOC-MELAKA-WOMEN-CHILD-HOSPITAL-BLOCK",
+        "RUS-RAIL-VOLOCHAEVKA-KOMSOMOLSK-ELECTRIFICATION",
+        "AUS-ROAD-MIDLAND-HWY-CAMPBELL-TOWN-CONARA",
+        "IND-IND-DADRI-MULTIMODAL-LOGISTICS-HUB",
+        "IND-RAIL-SARKHEJ-DHOLERA-SHSR"
       ],
-      "updated": [
-        "RWA-WATER-KIGALI-NORTH-CENTRAL-WATER-SUPPLY-IMPROVEMENT",
-        "RWA-WATER-KIGALI-WETLANDS-PARK",
-        "PNG-OILGAS-PAPUA-LNG"
-      ],
+      "updated": [],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-12-23",
-    "articlePublishedDate": "2026-12-21",
-    "projectUpdatedDate": "2026-12-21"
+    "articlePublishedDate": "2026-12-22",
+    "projectUpdatedDate": "2026-12-22"
   }
 }

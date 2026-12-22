@@ -1,5 +1,50 @@
 [
   {
+    "프로젝트 고유값": "AUS-ROAD-NORTH-BRISBANE-LINKFIELD-BEAMS",
+    "프로젝트명": "North Brisbane Linkfield Road Overpass and Gympie-Beams Road Upgrade Project",
+    "지역": "태평양",
+    "국가": "호주",
+    "섹터": "교통",
+    "발주처": "호주 연방정부·퀸즐랜드주 정부",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-AUS002",
+    "비고": "Bielby Hull JV에 2억 600만 호주달러 건설계약. 계약액과 프로젝트 총사업비는 구분.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "NGA-ROAD-FCT-SOUTHERN-PARKWAY-SERVICE-LANES",
+    "프로젝트명": "FCT Southern Parkway Service Lanes Project",
+    "지역": "아프리카",
+    "국가": "나이지리아",
+    "섹터": "교통",
+    "발주처": "Federal Capital Territory Administration / FCT Ministry",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "completion",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261223-NGA001",
+    "비고": "Southern Parkway 서비스도로(Oladipo Diya Road~Ring Road II), 2026-12-31 개통 예정. 2026-06-23 착공 기사(ART-20260623-005299) 후속 업데이트.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "QAT-ROAD-WEST-MUAITHER-PKG3",
+    "프로젝트명": "Remaining Roads and Infrastructure Works in West Muaither - Package 3",
+    "지역": "중동",
+    "국가": "카타르",
+    "섹터": "교통",
+    "발주처": "Public Works Authority (Ashghal)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 USD 사업비 미확인",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-QAT001",
+    "비고": "Ashghal 공식 발표 기준 공정률 50%; 사업비 미공개",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "AZE-DIGITAL-WIND-GATE-CASPIAN-AI-CAMPUS",
     "프로젝트명": "Wind Gate – Caspian AI Campus",
     "지역": "유럽",
@@ -75,6 +120,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "BGD-URBAN-DHAKA-MONORAIL-PRIORITY-ROUTES",
+    "프로젝트명": "Dhaka Monorail Network (Priority Routes)",
+    "지역": "아시아",
+    "국가": "방글라데시",
+    "섹터": "교통",
+    "발주처": "Ministry of Road Transport and Bridges / Prime Minister's Office",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 USD 사업비 미확인",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026. 12. 21",
+    "대표 기사 고유값": "ART-20261221-BGD001",
+    "비고": "DPP 및 노선별 범위·사업비 확인 필요; 노선명 보도 간 차이 대조 필요",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "BRA-WATER-TIETE-PINHEIROS-DREDGING-PPP",
     "프로젝트명": "PPP for Continuous Dredging of the Tietê and Pinheiros Rivers",
     "지역": "중남미",
@@ -87,6 +147,36 @@
     "최근 업데이트일": "2026-12-21",
     "대표 기사 고유값": "ART-20261221-BRA001",
     "비고": "15년 PPP, 2027년 상반기 입찰·경매 예정. 홍수대응계획의 배수펌프 추가 설치 및 지역 배수계획 개정 포함.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "IND-ROAD-KAGAL-SATARA-NH48-PKG1",
+    "프로젝트명": "Kagal–Satara NH-48 Six-Laning Project (Package-I)",
+    "지역": "아시아",
+    "국가": "인도",
+    "섹터": "교통",
+    "발주처": "National Highways Authority of India (NHAI)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-12-21",
+    "대표 기사 고유값": "ART-20261221-IND001",
+    "비고": "INR 9.4482bn은 잔여공사 계약액이며 전체 사업비 아님. 공식 USD 단일 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "MYS-SOC-MELAKA-WOMEN-CHILD-HOSPITAL-BLOCK",
+    "프로젝트명": "Melaka Women and Child Hospital Block Project",
+    "지역": "아시아",
+    "국가": "말레이시아",
+    "섹터": "사회인프라",
+    "발주처": "Naluri Rezeki Sdn Bhd",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-12-21",
+    "대표 기사 고유값": "ART-20261221-MYS001",
+    "비고": "하도급 계약으로 확인; 공식 USD 사업비 미확인",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -105,6 +195,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "RUS-RAIL-VOLOCHAEVKA-KOMSOMOLSK-ELECTRIFICATION",
+    "프로젝트명": "Volochayevka II–Komsomolsk-Sortirovochny Railway Electrification Project",
+    "지역": "유럽",
+    "국가": "러시아",
+    "섹터": "교통",
+    "발주처": "Russian Railways (RZD) / Rosseti",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 USD 사업비 미확인",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-21",
+    "대표 기사 고유값": "ART-20261221-RUS001",
+    "비고": "360km 구간 전기기관차 운행 개시; 신규 견인변전소 6곳 및 기존 변전소 1곳 개량; Vanino까지 전철화 노선 총 830km로 제시",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "UAE-WATER-DUBAI-DSST",
     "프로젝트명": "Dubai Strategic Sewerage Tunnels(DSST) 사업",
     "지역": "중동",
@@ -118,6 +223,21 @@
     "대표 기사 고유값": "ART-20261221-UAE001",
     "비고": "",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "AUS-ROAD-MIDLAND-HWY-CAMPBELL-TOWN-CONARA",
+    "프로젝트명": "Midland Highway Campbell Town–Conara Upgrade Project",
+    "지역": "태평양",
+    "국가": "호주",
+    "섹터": "교통",
+    "발주처": "호주 연방정부·태즈메이니아주 정부",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-20",
+    "대표 기사 고유값": "ART-20261220-AUS001",
+    "비고": "Midland Highway Action Plan 최종 10km 구간 업그레이드. 6억 500만 호주달러는 Action Plan 전체액으로 해당 구간 총사업비 아님.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "CZE-TRANSPORT-VYTON-RAILWAY-BRIDGE",
@@ -178,6 +298,36 @@
     "대표 기사 고유값": "ART-20261219-COL001",
     "비고": "",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "IND-IND-DADRI-MULTIMODAL-LOGISTICS-HUB",
+    "프로젝트명": "Dadri Integrated Multimodal Logistics Hub",
+    "지역": "아시아",
+    "국가": "인도",
+    "섹터": "산업·물류",
+    "발주처": "DMIC Integrated Industrial Township Greater Noida Limited",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-12-19",
+    "대표 기사 고유값": "ART-20261219-IND001",
+    "비고": "Essar 발표 투자액 약 INR 80bn. 공식 USD 단일 사업비 확인 안 됨.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "IND-RAIL-SARKHEJ-DHOLERA-SHSR",
+    "프로젝트명": "Ahmedabad (Sarkhej)–Dholera Semi High-Speed Rail Project",
+    "지역": "아시아",
+    "국가": "인도",
+    "섹터": "교통",
+    "발주처": "Ministry of Railways / Western Railway",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-19",
+    "대표 기사 고유값": "ART-20261219-IND002",
+    "비고": "승인 총사업비 INR 206.67bn. 기사상 EPC 계약 규모 INR 189.0168bn과 구분; 공식 USD 환산 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "NPL-ENERGY-SINGATI-LAMOSANGHU-132KV",
