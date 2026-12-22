@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:28:03.329Z",
+  "updatedAt": "2026-12-22T16:01:35.840Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,55 +28,47 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2637,
-    "projects": 991
+    "articles": 2650,
+    "projects": 996
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261221-AZE001",
-        "ART-20261221-AZE002",
-        "ART-20261221-AZE003",
-        "ART-20261221-AZE004",
-        "ART-20261221-AZE005",
-        "ART-20261221-BLR001",
-        "ART-20261221-TJK001",
-        "ART-20261220-MNG001",
-        "ART-20261219-NPL001",
-        "ART-20261218-BWA001",
-        "ART-20261218-GBR001",
-        "ART-20261218-GBR002",
-        "ART-20261218-MNG001",
-        "ART-20261218-MNG002",
-        "ART-20261218-MNG003",
-        "ART-20261218-NPL001",
-        "ART-20261218-TJK001",
-        "ART-20261218-TJK002"
+        "ART-20261221-CZE002",
+        "ART-20261220-CZE001",
+        "ART-20261218-LKA003",
+        "ART-20261220-GNQ001",
+        "ART-20261219-COL001",
+        "ART-20261218-CHL001",
+        "ART-20261218-CHL002",
+        "ART-20261218-COL001",
+        "ART-20261218-LKA001",
+        "ART-20261218-LKA002",
+        "ART-20261218-RWA001",
+        "ART-20261218-RWA002",
+        "ART-20261217-000001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "AZE-DIGITAL-WIND-GATE-CASPIAN-AI-CAMPUS",
-        "AZE-RAIL-AGHDAM-KHANKENDI",
-        "AZE-RAIL-HORADIZ-AGHBAND",
-        "AZE-ROAD-HORADIZ-JABRAYIL-ZANGILAN-AGHBAND",
-        "AZE-TRANSPORT-LACHIN-CABLE-CAR",
-        "MNG-TRANSPORT-ULAANBAATAR-HUNNU-MRT",
-        "NPL-ENERGY-SINGATI-LAMOSANGHU-132KV",
-        "BWA-ROAD-MOGODITSHANE-GABANE-MMANKGODI-A10",
-        "GBR-ENERGY-SELLAFIELD-PACE",
-        "MNG-ENERGY-DENJIIN-MYANGA-GAS-HEATING"
+        "CZE-TRANSPORT-VYTON-RAILWAY-BRIDGE",
+        "COL-TRANSPORT-BOGOTA-AVENIDA-68-TRONCAL",
+        "CHL-DIGITAL-CABLE-HUMBOLDT",
+        "COL-TRANSPORT-FUNDACION-ARACATACA-BRIDGE",
+        "LKA-DIGITAL-ADVANCING-TRANSFORMATION"
       ],
       "updated": [
-        "MNG-TRANSPORT-ULAANBAATAR-CABLE-CAR"
+        "RWA-WATER-KIGALI-NORTH-CENTRAL-WATER-SUPPLY-IMPROVEMENT",
+        "RWA-WATER-KIGALI-WETLANDS-PARK",
+        "PNG-OILGAS-PAPUA-LNG"
       ],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-22",
+    "articleCollectedDate": "2026-12-23",
     "articlePublishedDate": "2026-12-21",
     "projectUpdatedDate": "2026-12-21"
   }
