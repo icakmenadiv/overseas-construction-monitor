@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:21:25.397Z",
+  "updatedAt": "2026-12-22T22:56:37.754Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,46 +24,37 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "quick",
-    "requestedMode": "quick"
+    "mode": "reconcile",
+    "requestedMode": "reconcile"
   },
   "counts": {
-    "articles": 2661,
-    "projects": 1006
+    "articles": 2667,
+    "projects": 1009
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261222-AUS002",
-        "ART-20261222-QAT001",
-        "ART-20261223-NGA001",
-        "ART-20261221-BGD001",
-        "ART-20261221-IND001",
-        "ART-20261221-MYS001",
-        "ART-20261221-QAT001",
-        "ART-20261221-RUS001",
-        "ART-20261220-AUS001",
-        "ART-20261219-IND001",
-        "ART-20261219-IND002"
+        "ART-20261222-DZA001",
+        "ART-20261222-DZA002",
+        "ART-20261222-DZA003",
+        "ART-20261221-KAZ002",
+        "ART-20261222-KAZ001",
+        "ART-20261219-DZA001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "AUS-ROAD-NORTH-BRISBANE-LINKFIELD-BEAMS",
-        "NGA-ROAD-FCT-SOUTHERN-PARKWAY-SERVICE-LANES",
-        "QAT-ROAD-WEST-MUAITHER-PKG3",
-        "BGD-URBAN-DHAKA-MONORAIL-PRIORITY-ROUTES",
-        "IND-ROAD-KAGAL-SATARA-NH48-PKG1",
-        "MYS-SOC-MELAKA-WOMEN-CHILD-HOSPITAL-BLOCK",
-        "RUS-RAIL-VOLOCHAEVKA-KOMSOMOLSK-ELECTRIFICATION",
-        "AUS-ROAD-MIDLAND-HWY-CAMPBELL-TOWN-CONARA",
-        "IND-IND-DADRI-MULTIMODAL-LOGISTICS-HUB",
-        "IND-RAIL-SARKHEJ-DHOLERA-SHSR"
+        "DZA-ENERGY-MARSAT-500MW-SIMPLE-CYCLE",
+        "DZA-IND-LITHIUM-BATTERY-MANUFACTURING-PLANT",
+        "DZA-ROAD-ORAN-AHMED-ZABANA-INTERCHANGE",
+        "DZA-WATER-RAS-DJINET-KOUDIET-ACERDOUNE-TRANSFER"
       ],
       "updated": [],
-      "removed": []
+      "removed": [
+        "CAN-ROAD-FRASER-RIVER-TUNNEL"
+      ]
     }
   },
   "latest": {
