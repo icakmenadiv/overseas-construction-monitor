@@ -15,6 +15,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "CAN-RAIL-ALTO-HSR-TORONTO-QUEBEC",
+    "프로젝트명": "Alto Toronto-Quebec City High-Speed Rail Project",
+    "지역": "북미",
+    "국가": "캐나다",
+    "섹터": "교통",
+    "발주처": "Cadence / Alto",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 사업비 미확인",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-CAN001",
+    "비고": "통합 철도시스템 공급자 RFEOI 개시; 프로젝트 총사업비 미확인",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "DZA-ENERGY-MARSAT-500MW-SIMPLE-CYCLE",
     "프로젝트명": "Marsat 500MW Simple-Cycle Power Plant Project",
     "지역": "중동",
@@ -180,6 +195,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "BHR-WATER-SHARRAKKAN-BLOCK1044-SEWER",
+    "프로젝트명": "Sewerage Network Project in Block 1044, Shahrakkan",
+    "지역": "중동",
+    "국가": "바레인",
+    "섹터": "수자원·환경",
+    "발주처": "Ministry of Works",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 사업비 미확인",
+    "현재 단계": "completion",
+    "최근 업데이트일": "2026-12-21",
+    "대표 기사 고유값": "ART-20261221-BHR001",
+    "비고": "공공사업부 발표 기준 준공, 129개 이상 부동산에 하수 서비스 제공; 사업비·시공사 미공개",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "BRA-WATER-TIETE-PINHEIROS-DREDGING-PPP",
     "프로젝트명": "PPP for Continuous Dredging of the Tietê and Pinheiros Rivers",
     "지역": "중남미",
@@ -192,6 +222,36 @@
     "최근 업데이트일": "2026-12-21",
     "대표 기사 고유값": "ART-20261221-BRA001",
     "비고": "15년 PPP, 2027년 상반기 입찰·경매 예정. 홍수대응계획의 배수펌프 추가 설치 및 지역 배수계획 개정 포함.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "CAN-WATER-CALGARY-BEARSPAW-SOUTH-FEEDER-MAIN",
+    "프로젝트명": "Bearspaw South Feeder Main Replacement Project",
+    "지역": "북미",
+    "국가": "캐나다",
+    "섹터": "수자원·환경",
+    "발주처": "City of Calgary",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 사업비 미확인",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-21",
+    "대표 기사 고유값": "ART-20261221-CAN002",
+    "비고": "6.5km 신규 급수관 2026-12-19 운전 개시. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "GUM-IND-P608-EARTH-COVERED-MAGAZINES",
+    "프로젝트명": "P-608 Earth Covered Magazines Project",
+    "지역": "태평양",
+    "국가": "괌",
+    "섹터": "산업·물류",
+    "발주처": "U.S. Navy / Naval Facilities Engineering Systems Command, Marianas",
+    "사업비(달러 기준 추정액)": "USD 107.439mn",
+    "사업비 환산 환율 / 기준": "FY2025 Military Construction Program, P608",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-21",
+    "대표 기사 고유값": "ART-20261221-GUM001",
+    "비고": "6개 지중형 탄약저장고, 부지 개선·습지 완화·관련 기반시설 포함; 공개 의견수렴 2027-02-01까지",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -282,6 +342,21 @@
     "최근 업데이트일": "2026-12-20",
     "대표 기사 고유값": "ART-20261220-AUS001",
     "비고": "Midland Highway Action Plan 최종 10km 구간 업그레이드. 6억 500만 호주달러는 Action Plan 전체액으로 해당 구간 총사업비 아님.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "BHR-URBAN-MALKIYA-COAST",
+    "프로젝트명": "Malkiya Coast Development",
+    "지역": "중동",
+    "국가": "바레인",
+    "섹터": "도시개발·주택",
+    "발주처": "Ministry of Housing and Urban Planning / private developer",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 사업비 미확인",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-20",
+    "대표 기사 고유값": "ART-20261220-BHR002",
+    "비고": "577,000㎡, 주거용 1,388필지 및 상업용 10필지, 800m 해안부. 개발사가 도로·전기·수도·하수·통신 기반시설 설치 예정; 건축 가능 시점 미정.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:56:37.754Z",
+  "updatedAt": "2026-12-23T01:29:08.346Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,37 +24,36 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2667,
-    "projects": 1009
+    "articles": 2673,
+    "projects": 1014
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261222-DZA001",
-        "ART-20261222-DZA002",
-        "ART-20261222-DZA003",
-        "ART-20261221-KAZ002",
-        "ART-20261222-KAZ001",
-        "ART-20261219-DZA001"
+        "ART-20261222-CAN001",
+        "ART-20261221-BHR001",
+        "ART-20261221-CAN002",
+        "ART-20261221-GUM001",
+        "ART-20261220-BHR002",
+        "ART-20261220-GUM002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "DZA-ENERGY-MARSAT-500MW-SIMPLE-CYCLE",
-        "DZA-IND-LITHIUM-BATTERY-MANUFACTURING-PLANT",
-        "DZA-ROAD-ORAN-AHMED-ZABANA-INTERCHANGE",
-        "DZA-WATER-RAS-DJINET-KOUDIET-ACERDOUNE-TRANSFER"
+        "CAN-RAIL-ALTO-HSR-TORONTO-QUEBEC",
+        "BHR-WATER-SHARRAKKAN-BLOCK1044-SEWER",
+        "CAN-WATER-CALGARY-BEARSPAW-SOUTH-FEEDER-MAIN",
+        "GUM-IND-P608-EARTH-COVERED-MAGAZINES",
+        "BHR-URBAN-MALKIYA-COAST"
       ],
       "updated": [],
-      "removed": [
-        "CAN-ROAD-FRASER-RIVER-TUNNEL"
-      ]
+      "removed": []
     }
   },
   "latest": {
