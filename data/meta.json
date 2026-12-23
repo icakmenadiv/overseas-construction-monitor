@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:38:37.228Z",
+  "updatedAt": "2026-12-23T22:49:19.322Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,50 +24,39 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "quick",
-    "requestedMode": "quick"
+    "mode": "reconcile",
+    "requestedMode": "reconcile"
   },
   "counts": {
-    "articles": 2708,
-    "projects": 1033
+    "articles": 2715,
+    "projects": 1035
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261223-CHN001",
-        "ART-20261223-SGP002",
-        "ART-20261224-SAU001",
-        "ART-20261222-CHN001",
-        "ART-20261222-MEX001",
-        "ART-20261222-SGP001",
-        "ART-20261224-IRQ001",
-        "ART-20261221-VNM001",
-        "ART-20261224-IRN001",
-        "ART-20261224-SAU002",
-        "ART-20261224-SAU003"
+        "ART-20261223-EGY001",
+        "ART-20261222-THA001",
+        "ART-20261222-THA002",
+        "ART-20261221-EGY001",
+        "ART-20261221-EGY002",
+        "ART-20261221-KWT001",
+        "ART-20261220-KWT001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "MEX-ROAD-PALENQUE-AGUA-AZUL-RUTA-CULTURAS-MAYAS",
-        "SAU-URBAN-ROSHN-SEDRA-PHASES-6-9",
-        "SAU-WATER-SHAQRA-MARAT-NWC-NETWORK",
-        "SGP-URBAN-HDB-PROJECT-EM-976-HOMES",
-        "SGP-URBAN-JURONG-EAST-AVE1-EC",
-        "VNM-DIGITAL-HOLAC-G-CAMPUS"
+        "THA-URBAN-EECITI-CENTRAL-UTILITIES-PPP",
+        "EGY-URBAN-CITYGATE-NEW-CAIRO",
+        "THA-WATER-BANG-PA-IN-CENTRAL-WWTP-EXPANSION",
+        "KWT-TRANSPORT-KUWAIT-INTL-AIRPORT-PROJECTS"
       ],
-      "updated": [
-        "IRQ-TRANSPORT-DEVELOPMENT-ROAD",
-        "DOM-ENERGY-SANTANA-BESS",
-        "DOM-TRANSPORT-DAJABON-RURAL-ROADS",
-        "DOM-URBAN-CIUDAD-COLONIAL-REVITALIZATION",
-        "RWA-WATER-KIGALI-WETLANDS-PARK",
-        "SAU-WATER-JEDDAH-AZ-SH-NETWORK-CLEANING-21337",
-        "URY-URBAN-LOS-CORDEROS-RESETTLEMENT"
-      ],
-      "removed": []
+      "updated": [],
+      "removed": [
+        "TUN-ENERGY-BENI-MHIRA-SOLAR-BESS",
+        "TUN-TRANSPORT-TUNIS-GHAR-DAMMAH-RAIL-STRUCTURES"
+      ]
     }
   },
   "latest": {
