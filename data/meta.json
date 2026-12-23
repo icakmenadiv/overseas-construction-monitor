@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:29:08.346Z",
+  "updatedAt": "2026-12-23T07:40:00.181Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,29 +28,36 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2673,
-    "projects": 1014
+    "articles": 2686,
+    "projects": 1019
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261222-CAN001",
-        "ART-20261221-BHR001",
-        "ART-20261221-CAN002",
-        "ART-20261221-GUM001",
-        "ART-20261220-BHR002",
-        "ART-20261220-GUM002"
+        "ART-20261222-MAR001",
+        "ART-20261222-MAR002",
+        "ART-20261222-MDA001",
+        "ART-20261222-MOZ001",
+        "ART-20261222-ROU001",
+        "ART-20261222-ROU002",
+        "ART-20261221-MDA001",
+        "ART-20261221-MDA002",
+        "ART-20261221-ROU001",
+        "ART-20261220-ETH001",
+        "ART-20261220-GEO001",
+        "ART-20261219-MAR001",
+        "ART-20261218-TKM001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "CAN-RAIL-ALTO-HSR-TORONTO-QUEBEC",
-        "BHR-WATER-SHARRAKKAN-BLOCK1044-SEWER",
-        "CAN-WATER-CALGARY-BEARSPAW-SOUTH-FEEDER-MAIN",
-        "GUM-IND-P608-EARTH-COVERED-MAGAZINES",
-        "BHR-URBAN-MALKIYA-COAST"
+        "ETH-URBAN-SELAM-PARK",
+        "MAR-IND-BOUMADINE-POLYMETALLIC-PROJECT",
+        "ROU-TRANSPORT-CLUJ-CROSS-CITY-RAIL-EMU",
+        "ROU-TRANSPORT-CONSTANTA-PORT-ROAD-UPGRADE",
+        "MDA-ROAD-CIMISLIA-BYPASS"
       ],
       "updated": [],
       "removed": []
@@ -59,6 +66,6 @@
   "latest": {
     "articleCollectedDate": "2026-12-23",
     "articlePublishedDate": "2026-12-22",
-    "projectUpdatedDate": "2026-12-22"
+    "projectUpdatedDate": "2026-12-23"
   }
 }
