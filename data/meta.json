@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:47:04.583Z",
+  "updatedAt": "2026-12-24T14:26:21.619Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,54 +28,68 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2735,
-    "projects": 1042
+    "articles": 2760,
+    "projects": 1057
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261223-ARG001",
-        "ART-20261223-ARG002",
-        "ART-20261223-ARM001",
-        "ART-20261223-LBY001",
-        "ART-20261223-TZA001",
-        "ART-20261224-JPN002",
-        "ART-20261222-ARG001",
-        "ART-20261222-ARG002",
-        "ART-20261222-ARM001",
-        "ART-20261222-ARM002",
-        "ART-20261222-ARM003",
-        "ART-20261222-UZB001",
-        "ART-20261222-UZB002",
-        "ART-20261224-JPN001",
-        "ART-20261221-ARG001",
-        "ART-20261220-TZA001",
-        "ART-20261220-UKR001"
+        "ART-20261224-KEN001",
+        "ART-20261224-PAK002",
+        "ART-20261223-KGZ001",
+        "ART-20261223-KGZ002",
+        "ART-20261223-NZL001",
+        "ART-20261223-NZL002",
+        "ART-20261223-PAK001",
+        "ART-20261223-PRY001",
+        "ART-20261223-PRY002",
+        "ART-20261223-PRY003",
+        "ART-20261223-SDN001",
+        "ART-20261223-SDN002",
+        "ART-20261223-SLV001",
+        "ART-20261222-KEN001",
+        "ART-20261222-KEN002",
+        "ART-20261222-KEN003",
+        "ART-20261222-KGZ001",
+        "ART-20261222-KGZ002",
+        "ART-20261222-KGZ003",
+        "ART-20261222-PRY001",
+        "ART-20261221-JOR001",
+        "ART-20261221-KGZ001",
+        "ART-20261221-PRY001",
+        "ART-20261221-PRY002",
+        "ART-20261220-JOR001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "ARM-TRANSPORT-YEREVAN-AJAPNYAK-METRO",
-        "LBY-AIR-BENGHAZI-INTERNATIONAL-AIRPORT",
-        "TZA-TRANSPORT-UVINZA-MUSONGATI-SGR",
-        "ARM-ENERGY-CAUCASUS-TRANSMISSION-NETWORK-IV",
-        "UZB-WATER-BUKHARA-REGION-WSSP-PHASE1",
-        "ARG-TRANSPORT-PILAR-INDUSTRIAL-PARK-ACCESS-ROAD"
+        "KEN-ROAD-NAIROBI-MOMBASA-A8-DUALING",
+        "PAK-WATER-CHACHAR-MITHAWAN-HILL-TORRENT",
+        "KGZ-ENERGY-HPP5-FLOATING-SOLAR",
+        "KGZ-TRANSPORT-OSH-ELECTRIC-PUBLIC-TRANSPORT",
+        "NZL-DIGITAL-TASMAN-EXPRESS-SUBMARINE-CABLE",
+        "NZL-TRANSPORT-HAWKES-BAY-PAKOWHAI-INTERCHANGE",
+        "PAK-WATER-SINDH-URBAN-WATER-PREP",
+        "PRY-TRANSPORT-PY21-PUERTO-INDIO",
+        "SDN-TRANSPORT-SENNAR-DAMAZIN-ROAD-REHAB",
+        "KEN-DIGITAL-KILIFI-TIVATERRA-DATACENTER",
+        "KGZ-ENERGY-ALAMEDIN-SOLAR-BESS",
+        "PRY-TRANSPORT-PY05-NEA-EMERGENCY-CROSSING",
+        "KGZ-ENERGY-MAILUU-SUU-SHPP",
+        "PRY-ENERGY-EMBOSCADA-HORQUETA-500KV-LINE",
+        "JOR-TRANSPORT-AMMAN-AL-MAHATTA-PASSENGER-TERMINAL"
       ],
       "updated": [
-        "ARG-OILGAS-ARGENTINA-LNG",
-        "ARG-PORT-USHUAIA-MILITARY-PIER",
-        "UZB-ROAD-TASHKENT-ANDIJAN-TOLL",
-        "TZA-TRANSPORT-SHINYANGA-AIRPORT-REHAB"
+        "PRY-ROAD-AVENIDA-ARTIGAS-RECOVERY"
       ],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-12-24",
-    "articlePublishedDate": "2026-12-23",
-    "projectUpdatedDate": "2026-12-23"
+    "articlePublishedDate": "2026-12-24",
+    "projectUpdatedDate": "2026-12-24"
   }
 }
