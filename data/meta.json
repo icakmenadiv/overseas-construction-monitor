@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:06:06.436Z",
+  "updatedAt": "2026-12-24T22:47:06.384Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,57 +24,55 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "quick",
-    "requestedMode": "quick"
+    "mode": "reconcile",
+    "requestedMode": "reconcile"
   },
   "counts": {
-    "articles": 2777,
-    "projects": 1069
+    "articles": 2789,
+    "projects": 1077
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261224-IDN001",
-        "ART-20261224-PHL001",
-        "ART-20261223-HUN001",
-        "ART-20261223-POL001",
-        "ART-20261223-POL002",
-        "ART-20261222-HUN001",
-        "ART-20261222-PHL001",
-        "ART-20261222-POL001",
-        "ART-20261222-UAE001",
-        "ART-20261222-USA001",
-        "ART-20261221-PHL001",
-        "ART-20261221-POL001",
-        "ART-20261221-POL002",
-        "ART-20261221-POL003",
-        "ART-20261221-USA001",
-        "ART-20261220-PHL001",
-        "ART-20261221-BOL001"
+        "ART-20261224-HKG001",
+        "ART-20261224-OMN001",
+        "ART-20261224-TWN001",
+        "ART-20261223-HKG001",
+        "ART-20261223-OMN001",
+        "ART-20261223-PAN001",
+        "ART-20261223-TWN001",
+        "ART-20261222-HKG001",
+        "ART-20261222-OMN001",
+        "ART-20261222-PAN001",
+        "ART-20261222-PAN002",
+        "ART-20261221-OMN001",
+        "ART-20261220-OMN002"
       ],
       "updated": [],
-      "removed": []
+      "removed": [
+        "ART-20261218-HUN001"
+      ]
     },
     "projects": {
       "added": [
-        "POL-ENERGY-LUBIATOWO-KOPALINO-NUCLEAR",
-        "POL-ROAD-A4-KRZYZOWA-LEGNICA",
-        "POL-ROAD-KALISZ-BYPASS-DK25",
-        "POL-ROAD-ODRA-CIECHOWICE-GRZEGORZOWICE-BRIDGE",
-        "POL-ROAD-S10-WALCZ-PILA-NORTH",
-        "POL-ROAD-S8-KOBIERZYCE-LAGIEWNIKI",
-        "IDN-ENERGY-WADO-HYDRO-POWER",
-        "HUN-RAIL-DEBRECEN-NAGYKEREKI-106-RECONSTRUCTION",
-        "HUN-RAIL-ZAHONY-AXLE-CHANGE-PIT-TRACK-RENEWAL",
-        "PHL-ROAD-LAGUNA-LAKESHORE",
-        "BOL-ENERGY-CHICHAS-SOLAR",
-        "PHL-TRANSPORT-MALABANG-VIADUCT"
+        "HKG-TRANSPORT-ROUTE11-TSING-LUNG-BRIDGE-INTERCHANGE",
+        "TWN-TRANSPORT-MATAIAN-UPSTREAM-ACCESS-ROAD",
+        "HKG-URBAN-HSITP-LAND-PARCEL-P5-DEVELOPMENT",
+        "OMN-TRANSPORT-DUQM-SEZ-INTERNAL-ROADS",
+        "PAN-BRIDGE-FOURTH-PANAMA-CANAL",
+        "TWN-TRANSPORT-DANHAI-LRT-PHASE-2",
+        "PAN-WATER-RIO-INDIO-RESERVOIR",
+        "TWN-IND-OMEGA-TAOYUAN-YANGMEI-LOGISTICS",
+        "TWN-URBAN-DANHAI-V07-TAMSUI-ADMIN-STATION",
+        "OMN-WATER-MUSCAT-ATHAIBA-DRAINAGE-CHANNEL"
       ],
       "updated": [
-        "PHL-TRANSPORT-CASIGURAN-INTERNATIONAL-NEW-PORT",
-        "PHL-TRANSPORT-SUBIC-INTERNATIONAL-AIRPORT"
+        "PAN-SOCIAL-CENTRAL-PENITENTIARY-DIVISA"
       ],
-      "removed": []
+      "removed": [
+        "AUS-ROAD-MOOLOROOLAH-RIVER-INTERCHANGE-UPGRADE",
+        "NGA-OILGAS-OLOKOLA-LNG"
+      ]
     }
   },
   "latest": {

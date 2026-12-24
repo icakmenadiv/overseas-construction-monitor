@@ -90,6 +90,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "HKG-TRANSPORT-ROUTE11-TSING-LUNG-BRIDGE-INTERCHANGE",
+    "프로젝트명": "Route 11 - Tsing Lung Bridge and Tsing Lung Tau Interchange Works",
+    "지역": "아시아",
+    "국가": "홍콩",
+    "섹터": "교통",
+    "발주처": "Highways Department (HyD)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-24",
+    "대표 기사 고유값": "ART-20261224-HKG001",
+    "비고": "계약 HY/2026/13. 입찰 마감이 2027-02-05에서 2027-02-19로 연장됨. 설계·감독 Arup–Mott MacDonald JV. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "IDN-ENERGY-WADO-HYDRO-POWER",
     "프로젝트명": "PLTA Wado 50MW 수력발전사업",
     "지역": "아시아",
@@ -150,6 +165,21 @@
     "대표 기사 정보 분류": ""
   },
   {
+    "프로젝트 고유값": "TWN-TRANSPORT-MATAIAN-UPSTREAM-ACCESS-ROAD",
+    "프로젝트명": "Mataian River Upper-Reach Construction Access Road",
+    "지역": "아시아",
+    "국가": "대만",
+    "섹터": "교통",
+    "발주처": "Executive Yuan / Forestry and Nature Conservation Agency",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-24",
+    "대표 기사 고유값": "ART-20261224-TWN001",
+    "비고": "16km 중 13km 개설, 잔여 구간은 2027년 3월 전 완공 목표. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "ARM-TRANSPORT-YEREVAN-AJAPNYAK-METRO",
     "프로젝트명": "Ajapnyak Metro Station Project",
     "지역": "유럽",
@@ -162,6 +192,21 @@
     "최근 업데이트일": "2026-12-23",
     "대표 기사 고유값": "ART-20261223-ARM001",
     "비고": "2026-12-22 보도에서 경쟁입찰 문서 준비 중, 특정 기업 협상·합의 없음이 확인됨(ART-20261222-ARM002). 2026-12-23 시장 발표는 2027년 3월 시공·기술감리·계약관리 3개 입찰 계획을 제시함(ART-20261223-ARM001). 실제 공고, 정부 예산 집행, 입찰조건과 업체 참여를 후속 확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "HKG-URBAN-HSITP-LAND-PARCEL-P5-DEVELOPMENT",
+    "프로젝트명": "Hong Kong-Shenzhen Innovation and Technology Park Land Parcel P5 Development",
+    "지역": "아시아",
+    "국가": "홍콩",
+    "섹터": "도시개발·주택",
+    "발주처": "Hong Kong-Shenzhen Innovation and Technology Park Limited",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-23",
+    "대표 기사 고유값": "ART-20261223-HKG001",
+    "비고": "P5 부지 개발 수량산출 컨설팅 CA/041 공고. 제안서 마감 2027-01-11, 용역 2027년 2월 개시 예정. 공식 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -270,6 +315,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "OMN-TRANSPORT-DUQM-SEZ-INTERNAL-ROADS",
+    "프로젝트명": "Duqm Special Economic Zone Internal Road Projects (Commercial District and Medium and Light Industries Area)",
+    "지역": "중동",
+    "국가": "오만",
+    "섹터": "교통",
+    "발주처": "Special Economic Zone at Duqm (SEZAD) / Tatweer / OPAZ",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "completion",
+    "최근 업데이트일": "2026-12-23",
+    "대표 기사 고유값": "ART-20261223-OMN001",
+    "비고": "상업지구 및 중·경공업지구 내부도로 2개 사업 개통. 합산 비용 OMR 32.5mn; 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "PAK-WATER-SINDH-URBAN-WATER-PREP",
     "프로젝트명": "Preparing Urban and Water Projects in Sindh",
     "지역": "아시아",
@@ -282,6 +342,21 @@
     "최근 업데이트일": "2026-12-23",
     "대표 기사 고유값": "ART-20261223-PAK001",
     "비고": "Sindh 5개 도시의 후속 도시·수자원 사업을 준비하는 ADB PRF. USD 15mn은 준비금융이며 최대 USD 1bn 포트폴리오는 확정 사업비가 아님. 타당성조사·상세설계·개발계획과 지방정부 역량 강화 지원.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "PAN-BRIDGE-FOURTH-PANAMA-CANAL",
+    "프로젝트명": "Fourth Bridge over the Panama Canal Project",
+    "지역": "중남미",
+    "국가": "파나마",
+    "섹터": "교통",
+    "발주처": "Ministerio de Obras Públicas (MOP)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-23",
+    "대표 기사 고유값": "ART-20261223-PAN001",
+    "비고": "공정률 40%; 2027년 작업구역 확대, 2028년 인도 목표. 공식 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -312,6 +387,21 @@
     "최근 업데이트일": "2026-12-23",
     "대표 기사 고유값": "ART-20261223-SDN001",
     "비고": "센나르–다마진 도로 재건이 12/23 정부 고위 관계자 회의에서 논의됨. 예산·재원·조달·착공 및 계약 상대방 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "TWN-TRANSPORT-DANHAI-LRT-PHASE-2",
+    "프로젝트명": "DanHai Light Rail Phase 2 Route Project",
+    "지역": "아시아",
+    "국가": "대만",
+    "섹터": "교통",
+    "발주처": "New Taipei City Department of Rapid Transit Systems",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "bid-evaluation",
+    "최근 업데이트일": "2026-12-23",
+    "대표 기사 고유값": "ART-20261223-TWN001",
+    "비고": "1차 입찰 유찰 후 재공고 입찰 평가 중. 중앙정부 수정계획 승인 후 계약·착공 절차 예정. 공식 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -450,6 +540,36 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "PAN-SOCIAL-CENTRAL-PENITENTIARY-DIVISA",
+    "프로젝트명": "Complejo Penitenciario de Provincias Centrales Project",
+    "지역": "중남미",
+    "국가": "파나마",
+    "섹터": "사회인프라",
+    "발주처": "Ministerio de Gobierno (Mingob)",
+    "사업비(달러 기준 추정액)": "",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-PAN002",
+    "비고": "공개입찰 이후 공익사업 지정 및 환경 인허가 절차 진행 중. 공사 착수 승인은 아님.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "PAN-WATER-RIO-INDIO-RESERVOIR",
+    "프로젝트명": "Río Indio Multipurpose Reservoir Project",
+    "지역": "중남미",
+    "국가": "파나마",
+    "섹터": "수자원·환경",
+    "발주처": "Autoridad del Canal de Panamá (ACP)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-PAN001",
+    "비고": "자문용역 제안서 접수 예정; 저수지 본공사 설계·시공 입찰은 2027년 말 예정. 공식 USD 사업비는 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "PHL-ROAD-LAGUNA-LAKESHORE",
     "프로젝트명": "Laguna Lakeshore Road Network Project Phase I",
     "지역": "아시아",
@@ -507,6 +627,36 @@
     "최근 업데이트일": "2026-12-22",
     "대표 기사 고유값": "ART-20261222-TUR001",
     "비고": "ICIEC-covered EUR 200mn facility disclosed; not total project cost. Official USD project cost unconfirmed.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "TWN-IND-OMEGA-TAOYUAN-YANGMEI-LOGISTICS",
+    "프로젝트명": "OMEGA Smart Logistics Facility, Taoyuan Yangmei",
+    "지역": "아시아",
+    "국가": "대만",
+    "섹터": "산업·물류",
+    "발주처": "Taiwan Mitsui Fudosan / Dalu Construction / ALP",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-TWN001",
+    "비고": "공동 출자비율 Mitsui 65%, Dalu 25%, ALP 10%. 2027년 착공·2030년 준공 목표. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "TWN-URBAN-DANHAI-V07-TAMSUI-ADMIN-STATION",
+    "프로젝트명": "DanHai Light Rail V07 Tamsui Administrative Center Station Joint Development",
+    "지역": "아시아",
+    "국가": "대만",
+    "섹터": "도시개발·주택",
+    "발주처": "New Taipei City Department of Rapid Transit Systems / Dalu Development",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "contracted",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-TWN002",
+    "비고": "투자계약 체결. 발표 투자액 약 NT$1.5bn이나 USD 기준을 확인하지 않아 공식 USD 사업비 미확인. 2032년 완공 목표.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -597,6 +747,21 @@
     "최근 업데이트일": "2026-12-21",
     "대표 기사 고유값": "ART-20261221-KGZ001",
     "비고": "26.4MW, 연간 발전량 약 109GWh 계획. 마일루수 주민 식수 공급 포함. 착공 2027년 2~3월, 준공·식수 공급 2028년 말 목표. CHMC 회의·논의 확인, 시공사 선정이나 계약 체결은 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "OMN-WATER-MUSCAT-ATHAIBA-DRAINAGE-CHANNEL",
+    "프로젝트명": "Al Athaiba Drainage Channel Project",
+    "지역": "중동",
+    "국가": "오만",
+    "섹터": "수자원·환경",
+    "발주처": "Muscat Municipality",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-21",
+    "대표 기사 고유값": "ART-20261221-OMN001",
+    "비고": "무스카트 국제공항 인근 배수로 설계·건설 사업. 사업비와 전체 공정·시공사는 미공개.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -1161,21 +1326,6 @@
     "국가": "호주",
     "섹터": "교통",
     "발주처": "ACT Government / Australian Government",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
-    "프로젝트 고유값": "AUS-ROAD-MOOLOROOLAH-RIVER-INTERCHANGE-UPGRADE",
-    "프로젝트명": "Mooloolah River Interchange Upgrade",
-    "지역": "태평양",
-    "국가": "호주",
-    "섹터": "교통",
-    "발주처": "Queensland Department of Transport and Main Roads",
     "사업비(달러 기준 추정액)": "",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "",
@@ -9555,21 +9705,6 @@
     "대표 기사 정보 분류": ""
   },
   {
-    "프로젝트 고유값": "NGA-OILGAS-OLOKOLA-LNG",
-    "프로젝트명": "Olokola Liquefied Natural Gas Project",
-    "지역": "아프리카",
-    "국가": "나이지리아",
-    "섹터": "석유가스·화학",
-    "발주처": "NNPC Limited / Renaissance Africa Energy Company",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
     "프로젝트 고유값": "NGA-POWER-KAINJI-330KV-BAYS",
     "프로젝트명": "Kainji Substation 2x330kV Bays Construction Project",
     "지역": "아프리카",
@@ -10791,21 +10926,6 @@
     "국가": "파나마",
     "섹터": "사회인프라",
     "발주처": "Ministerio de Salud (MINSA)",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
-    "프로젝트 고유값": "PAN-SOCIAL-CENTRAL-PENITENTIARY-DIVISA",
-    "프로젝트명": "Complejo Penitenciario de Provincias Centrales Project",
-    "지역": "중남미",
-    "국가": "파나마",
-    "섹터": "사회인프라",
-    "발주처": "Ministerio de Gobierno (Mingob)",
     "사업비(달러 기준 추정액)": "",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "",
