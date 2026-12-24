@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:26:21.619Z",
+  "updatedAt": "2026-12-24T20:06:06.436Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,68 +28,58 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2760,
-    "projects": 1057
+    "articles": 2777,
+    "projects": 1069
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261224-KEN001",
-        "ART-20261224-PAK002",
-        "ART-20261223-KGZ001",
-        "ART-20261223-KGZ002",
-        "ART-20261223-NZL001",
-        "ART-20261223-NZL002",
-        "ART-20261223-PAK001",
-        "ART-20261223-PRY001",
-        "ART-20261223-PRY002",
-        "ART-20261223-PRY003",
-        "ART-20261223-SDN001",
-        "ART-20261223-SDN002",
-        "ART-20261223-SLV001",
-        "ART-20261222-KEN001",
-        "ART-20261222-KEN002",
-        "ART-20261222-KEN003",
-        "ART-20261222-KGZ001",
-        "ART-20261222-KGZ002",
-        "ART-20261222-KGZ003",
-        "ART-20261222-PRY001",
-        "ART-20261221-JOR001",
-        "ART-20261221-KGZ001",
-        "ART-20261221-PRY001",
-        "ART-20261221-PRY002",
-        "ART-20261220-JOR001"
+        "ART-20261224-IDN001",
+        "ART-20261224-PHL001",
+        "ART-20261223-HUN001",
+        "ART-20261223-POL001",
+        "ART-20261223-POL002",
+        "ART-20261222-HUN001",
+        "ART-20261222-PHL001",
+        "ART-20261222-POL001",
+        "ART-20261222-UAE001",
+        "ART-20261222-USA001",
+        "ART-20261221-PHL001",
+        "ART-20261221-POL001",
+        "ART-20261221-POL002",
+        "ART-20261221-POL003",
+        "ART-20261221-USA001",
+        "ART-20261220-PHL001",
+        "ART-20261221-BOL001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "KEN-ROAD-NAIROBI-MOMBASA-A8-DUALING",
-        "PAK-WATER-CHACHAR-MITHAWAN-HILL-TORRENT",
-        "KGZ-ENERGY-HPP5-FLOATING-SOLAR",
-        "KGZ-TRANSPORT-OSH-ELECTRIC-PUBLIC-TRANSPORT",
-        "NZL-DIGITAL-TASMAN-EXPRESS-SUBMARINE-CABLE",
-        "NZL-TRANSPORT-HAWKES-BAY-PAKOWHAI-INTERCHANGE",
-        "PAK-WATER-SINDH-URBAN-WATER-PREP",
-        "PRY-TRANSPORT-PY21-PUERTO-INDIO",
-        "SDN-TRANSPORT-SENNAR-DAMAZIN-ROAD-REHAB",
-        "KEN-DIGITAL-KILIFI-TIVATERRA-DATACENTER",
-        "KGZ-ENERGY-ALAMEDIN-SOLAR-BESS",
-        "PRY-TRANSPORT-PY05-NEA-EMERGENCY-CROSSING",
-        "KGZ-ENERGY-MAILUU-SUU-SHPP",
-        "PRY-ENERGY-EMBOSCADA-HORQUETA-500KV-LINE",
-        "JOR-TRANSPORT-AMMAN-AL-MAHATTA-PASSENGER-TERMINAL"
+        "POL-ENERGY-LUBIATOWO-KOPALINO-NUCLEAR",
+        "POL-ROAD-A4-KRZYZOWA-LEGNICA",
+        "POL-ROAD-KALISZ-BYPASS-DK25",
+        "POL-ROAD-ODRA-CIECHOWICE-GRZEGORZOWICE-BRIDGE",
+        "POL-ROAD-S10-WALCZ-PILA-NORTH",
+        "POL-ROAD-S8-KOBIERZYCE-LAGIEWNIKI",
+        "IDN-ENERGY-WADO-HYDRO-POWER",
+        "HUN-RAIL-DEBRECEN-NAGYKEREKI-106-RECONSTRUCTION",
+        "HUN-RAIL-ZAHONY-AXLE-CHANGE-PIT-TRACK-RENEWAL",
+        "PHL-ROAD-LAGUNA-LAKESHORE",
+        "BOL-ENERGY-CHICHAS-SOLAR",
+        "PHL-TRANSPORT-MALABANG-VIADUCT"
       ],
       "updated": [
-        "PRY-ROAD-AVENIDA-ARTIGAS-RECOVERY"
+        "PHL-TRANSPORT-CASIGURAN-INTERNATIONAL-NEW-PORT",
+        "PHL-TRANSPORT-SUBIC-INTERNATIONAL-AIRPORT"
       ],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-24",
+    "articleCollectedDate": "2026-12-25",
     "articlePublishedDate": "2026-12-24",
-    "projectUpdatedDate": "2026-12-24"
+    "projectUpdatedDate": "2026-12-25"
   }
 }
