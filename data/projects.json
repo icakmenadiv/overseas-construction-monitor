@@ -1,5 +1,20 @@
 [
   {
+    "프로젝트 고유값": "KHM-TRANSPORT-BASSAC-CHAK-ANGRE-PREK-PRA-BRIDGE",
+    "프로젝트명": "Chak Angre Krom–Prek Pra Bassac River Bridge Project",
+    "지역": "아시아",
+    "국가": "캄보디아",
+    "섹터": "교통",
+    "발주처": "Ministry of Public Works and Transport",
+    "사업비(달러 기준 추정액)": "",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-23",
+    "대표 기사 고유값": "ART-20261223-KHM001",
+    "비고": "",
+    "대표 기사 정보 분류": ""
+  },
+  {
     "프로젝트 고유값": "IRQ-TRANSPORT-DEVELOPMENT-ROAD",
     "프로젝트명": "Iraq Development Road Project",
     "지역": "중동",
@@ -43,6 +58,21 @@
     "대표 기사 고유값": "ART-20261222-THA001",
     "비고": "RFP 초안 및 2027년 초 민간사업자 모집 계획; PPP 계약기간 50년, 2028년 Pilot Phase 계획",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "TUR-RAIL-MERSIN-ADANA-OSMANIYE-GAZIANTEP",
+    "프로젝트명": "Mersin–Adana–Osmaniye–Gaziantep High-Standard Railway Project",
+    "지역": "중동",
+    "국가": "튀르키예",
+    "섹터": "교통",
+    "발주처": "Republic of Türkiye / Ministry of Treasury and Finance; Ministry of Transport and Infrastructure",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-TUR001",
+    "비고": "ICIEC-covered EUR 200mn facility disclosed; not total project cost. Official USD project cost unconfirmed.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "EGY-URBAN-CITYGATE-NEW-CAIRO",
@@ -6921,21 +6951,6 @@
     "국가": "캄보디아",
     "섹터": "사회인프라",
     "발주처": "Svay Rieng Provincial Administration / Vietnam Ministry of Public Security cooperation",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
-    "프로젝트 고유값": "KHM-TRANSPORT-BASSAC-CHAK-ANGRE-PREK-PRA-BRIDGE",
-    "프로젝트명": "Chak Angre Krom–Prek Pra Bassac River Bridge Project",
-    "지역": "아시아",
-    "국가": "캄보디아",
-    "섹터": "교통",
-    "발주처": "Ministry of Public Works and Transport",
     "사업비(달러 기준 추정액)": "",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "",
