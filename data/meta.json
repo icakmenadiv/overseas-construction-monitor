@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:46:15.900Z",
+  "updatedAt": "2026-12-24T06:47:04.583Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,25 +28,47 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2718,
-    "projects": 1036
+    "articles": 2735,
+    "projects": 1042
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261223-KHM001",
-        "ART-20261222-TUR001",
-        "ART-20261220-TUR001"
+        "ART-20261223-ARG001",
+        "ART-20261223-ARG002",
+        "ART-20261223-ARM001",
+        "ART-20261223-LBY001",
+        "ART-20261223-TZA001",
+        "ART-20261224-JPN002",
+        "ART-20261222-ARG001",
+        "ART-20261222-ARG002",
+        "ART-20261222-ARM001",
+        "ART-20261222-ARM002",
+        "ART-20261222-ARM003",
+        "ART-20261222-UZB001",
+        "ART-20261222-UZB002",
+        "ART-20261224-JPN001",
+        "ART-20261221-ARG001",
+        "ART-20261220-TZA001",
+        "ART-20261220-UKR001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "TUR-RAIL-MERSIN-ADANA-OSMANIYE-GAZIANTEP"
+        "ARM-TRANSPORT-YEREVAN-AJAPNYAK-METRO",
+        "LBY-AIR-BENGHAZI-INTERNATIONAL-AIRPORT",
+        "TZA-TRANSPORT-UVINZA-MUSONGATI-SGR",
+        "ARM-ENERGY-CAUCASUS-TRANSMISSION-NETWORK-IV",
+        "UZB-WATER-BUKHARA-REGION-WSSP-PHASE1",
+        "ARG-TRANSPORT-PILAR-INDUSTRIAL-PARK-ACCESS-ROAD"
       ],
       "updated": [
-        "KHM-TRANSPORT-BASSAC-CHAK-ANGRE-PREK-PRA-BRIDGE"
+        "ARG-OILGAS-ARGENTINA-LNG",
+        "ARG-PORT-USHUAIA-MILITARY-PIER",
+        "UZB-ROAD-TASHKENT-ANDIJAN-TOLL",
+        "TZA-TRANSPORT-SHINYANGA-AIRPORT-REHAB"
       ],
       "removed": []
     }
