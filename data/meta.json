@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:05:11.844Z",
+  "updatedAt": "2026-12-25T05:46:18.319Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,28 +28,48 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2790,
-    "projects": 1078
+    "articles": 2803,
+    "projects": 1085
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261223-BRA001"
+        "ART-20261225-MMR001",
+        "ART-20261224-NPL001",
+        "ART-20261224-SRB001",
+        "ART-20261223-BLR001",
+        "ART-20261223-BLR002",
+        "ART-20261223-GBR001",
+        "ART-20261223-GBR002",
+        "ART-20261223-GBR003",
+        "ART-20261223-MNG001",
+        "ART-20261223-MNG002",
+        "ART-20261222-MNG001",
+        "ART-20261221-BWA001",
+        "ART-20261221-MNG001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "BRA-ENERGY-BAHIA-PETROBRAS-EDF-WIND-FARM"
+        "NPL-RAIL-KERUNG-KATHMANDU",
+        "SRB-SOC-EXPO-2027-BELGRADE-EXHIBITION-COMPLEX",
+        "BLR-IND-GOMELSTEKLO-TECHLINE1-MODERNIZATION",
+        "GBR-TRANSPORT-GIBRALTAR-SOUTH-MOLE-UPGRADE",
+        "MNG-OILGAS-POWER-OF-SIBERIA-2-MONGOLIA-TRANSIT",
+        "MNG-URBAN-HUNNU-CITY-INFRASTRUCTURE",
+        "MNG-WATER-ULAANBAATAR-SLUDGE-DRYING-INCINERATION"
       ],
-      "updated": [],
+      "updated": [
+        "GBR-TRANSPORT-HS2-PHASE-1"
+      ],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-12-25",
-    "articlePublishedDate": "2026-12-24",
+    "articlePublishedDate": "2026-12-25",
     "projectUpdatedDate": "2026-12-25"
   }
 }
