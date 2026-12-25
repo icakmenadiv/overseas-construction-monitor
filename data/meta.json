@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:44:45.382Z",
+  "updatedAt": "2026-12-25T23:20:15.533Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,8 +24,8 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
     "articles": 2849,
@@ -33,32 +33,13 @@
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20261225-BGD001",
-        "ART-20261225-KAZ001",
-        "ART-20261225-NGA001",
-        "ART-20261223-AUS001",
-        "ART-20261222-BGD001",
-        "ART-20261222-KAZ002",
-        "ART-20261222-NGA002",
-        "ART-20261221-AUS001",
-        "ART-20261221-AUS002",
-        "ART-20261221-DZA001",
-        "ART-20261221-NGA001"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [
-        "KAZ-AIR-KENDERLI-AIRPORT",
-        "NGA-ROAD-ENUGU-PORT-HARCOURT-SECTION-II",
-        "AUS-IND-NOLANS-RARE-EARTHS-PROJECT"
-      ],
-      "updated": [
-        "NGA-ROAD-FCT-SOUTHERN-PARKWAY-SERVICE-LANES",
-        "DZA-ROAD-ORAN-AHMED-ZABANA-INTERCHANGE"
-      ],
+      "added": [],
+      "updated": [],
       "removed": []
     }
   },
