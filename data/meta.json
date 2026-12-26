@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:55:25.705Z",
+  "updatedAt": "2026-12-26T19:48:26.861Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -33,31 +33,12 @@
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20261225-LAO001",
-        "ART-20261224-FJI001",
-        "ART-20261224-LAO001",
-        "ART-20261223-PER001",
-        "ART-20261226-DOM002",
-        "ART-20261222-FJI001",
-        "ART-20261222-URY001",
-        "ART-20261222-URY002",
-        "ART-20261226-DOM001"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [
-        "FJI-URBAN-VALELEVU-COMMERCIAL-COMPLEX",
-        "LAO-WATER-CHAMPASACK-MEKONG-RIVERBANK-PROTECTION-PHASE-2",
-        "PER-PETCHEM-CONCHAN-REFINERY-TERMINALS",
-        "DOM-PORT-MANZANILLO-INTL-TRADE-AREA",
-        "FJI-ENERGY-FIJI-AIRWAYS-AVIATION-ACADEMY-SOLAR",
-        "LAO-POWER-CSG-LAOS-OPERATIONS-CENTRE",
-        "URY-ROAD-RUTA9-DUPLICATION-RUTA8-GREGORIO-AZNAREZ",
-        "URY-URBAN-CORFISA-NEIGHBORHOOD-REGULARIZATION"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     }
