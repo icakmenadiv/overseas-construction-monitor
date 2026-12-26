@@ -120,6 +120,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "FJI-URBAN-VALELEVU-COMMERCIAL-COMPLEX",
+    "프로젝트명": "Valelevu Commercial Complex Development",
+    "지역": "태평양",
+    "국가": "피지",
+    "섹터": "도시개발·주택",
+    "발주처": "Grace Road Group / Nasinu Town Council",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "보도상 3,500만 달러(통화 표기 확인 불충분); USD 환산 미적용",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-24",
+    "대표 기사 고유값": "ART-20261224-FJI001",
+    "비고": "원문은 사업규모를 3,500만 달러로 보도했으나 통화 및 공식 USD 기준 비용 미확인",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "GEO-TRANSPORT-BORJOMI-BAKURIANI-KUKUSHKA",
     "프로젝트명": "Borjomi–Bakuriani Narrow-Gauge Railway Rehabilitation and Passenger Service",
     "지역": "유럽",
@@ -192,6 +207,21 @@
     "최근 업데이트일": "2026-12-24",
     "대표 기사 고유값": "ART-20261224-IND001",
     "비고": "NH-65 226.30km, 2개 패키지, BOT(Toll), 2.5년 건설·20년 운영권 계획. 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "LAO-WATER-CHAMPASACK-MEKONG-RIVERBANK-PROTECTION-PHASE-2",
+    "프로젝트명": "Champasack Mekong Riverbank Protection Project, Phase 2 (Contract-2)",
+    "지역": "아시아",
+    "국가": "라오스",
+    "섹터": "수자원·환경",
+    "발주처": "Department of Waterways, Ministry of Public Works and Transport / Lao Government",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 사업비 미확인",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-24",
+    "대표 기사 고유값": "ART-20261225-LAO001",
+    "비고": "계약 2 감리 JV는 ISAN Corporation–Yooshin Engineering Corporation. EDCF 양허성 차관 및 라오스 대응자금; 공사 예정 2027-01~2030-12. 공식 2단계 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -375,6 +405,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "PER-PETCHEM-CONCHAN-REFINERY-TERMINALS",
+    "프로젝트명": "Conchán Refinery Storage and Maritime Terminal Expansion",
+    "지역": "중남미",
+    "국가": "페루",
+    "섹터": "석유가스·화학",
+    "발주처": "PROINVERSIÓN / Petroperú",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-23",
+    "대표 기사 고유값": "ART-20261223-PER001",
+    "비고": "Refinería Conchán 저장·해상터미널 증설. 제2터미널 공정률 50%, 2027년 완공 목표; 접안시설 확장 및 Aframax급 대응 배관은 2027년 말 가동 목표. USD 30mn은 2027년 탱크·정유소 유지보수와 터미널 공사를 합친 계획액이며 총사업비로 확인되지 않음.",
+    "대표 기사 정보 분류": ""
+  },
+  {
     "프로젝트 고유값": "ROU-TRANSPORT-BUCHAREST-M6-1MAI-TOKYO",
     "프로젝트명": "Bucharest Metro Line M6 1 Mai–Tokyo Section",
     "지역": "유럽",
@@ -450,6 +495,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "DOM-PORT-MANZANILLO-INTL-TRADE-AREA",
+    "프로젝트명": "Montecristi International Free Trade and Services Area and Manzanillo Port",
+    "지역": "중남미",
+    "국가": "도미니카공화국",
+    "섹터": "교통",
+    "발주처": "Autoridad Portuaria Dominicana (APORDOM) / Corporación Portuaria del Atlántico, S.A.",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 USD 사업비 미확인",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261226-DOM001",
+    "비고": "Decreto 923-26으로 개발 재개 및 APORDOM concession 계약 권한 확인. 기존 DOM-PORT-MANZANILLO-REHAB-EXPANSION 항만 재활·확장 사업과 범위 연계는 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "DZA-ROAD-ORAN-AHMED-ZABANA-INTERCHANGE",
     "프로젝트명": "Ahmed Zabana Urban Pole–Oran First Ring Road Interchange Project",
     "지역": "중동",
@@ -462,6 +522,21 @@
     "최근 업데이트일": "2026-12-22",
     "대표 기사 고유값": "ART-20261222-DZA002",
     "비고": "",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "FJI-ENERGY-FIJI-AIRWAYS-AVIATION-ACADEMY-SOLAR",
+    "프로젝트명": "Fiji Airways Aviation Academy Solar System",
+    "지역": "태평양",
+    "국가": "피지",
+    "섹터": "에너지",
+    "발주처": "Fiji Airways",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 투자비 미공개",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-FJI001",
+    "비고": "130kW 태양광 설비; 사업비 미공개",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -492,6 +567,21 @@
     "최근 업데이트일": "2026-12-22",
     "대표 기사 고유값": "ART-20261224-IRQ001",
     "비고": "개발도로의 기술·물류 준비 및 2027년 초 착공식 추진. 발표상 본선 착공일·계약자·공식 사업비 미확정.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "LAO-POWER-CSG-LAOS-OPERATIONS-CENTRE",
+    "프로젝트명": "China Southern Power Grid Laos Operations Centre",
+    "지역": "아시아",
+    "국가": "라오스",
+    "섹터": "에너지",
+    "발주처": "China Southern Power Grid (CSG) / Electricité du Laos (EDL)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 사업비 미확인",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261224-LAO001",
+    "비고": "12월 22일 착공식 개최. 정확한 부지·공사비·시공사·완공 일정 미공개.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -597,6 +687,36 @@
     "최근 업데이트일": "2026-12-22",
     "대표 기사 고유값": "ART-20261222-TKM001",
     "비고": "입찰 제226호: 아슈가바트 주유소관리국 및 아나우 석유제품 사용 통제 국가서비스 행정청사 2개 동 턴키 건설. 제출기한 2027-02-02; 계약액·총사업비 미공개.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "URY-ROAD-RUTA9-DUPLICATION-RUTA8-GREGORIO-AZNAREZ",
+    "프로젝트명": "Ruta 9 Duplication and Route 8 Interchange Project – Gregorio Aznárez",
+    "지역": "중남미",
+    "국가": "우루과이",
+    "섹터": "교통",
+    "발주처": "MTOP / Corporación Vial del Uruguay / project contractors",
+    "사업비(달러 기준 추정액)": "USD 90mn+",
+    "사업비 환산 환율 / 기준": "우루과이 정부 공식 발표, 2026-12-22: 총투자액 USD 90mn 초과",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-URY001",
+    "비고": "27km 사업 중 21km 복선구간 및 Ruta 8 입체교차로 개통; 2027년 1분기 전체 완료 예상. 총투자 USD 90mn 초과.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "URY-URBAN-CORFISA-NEIGHBORHOOD-REGULARIZATION",
+    "프로젝트명": "Corfisa Neighborhood Regularization and Housing Relocation Project",
+    "지역": "중남미",
+    "국가": "우루과이",
+    "섹터": "도시개발·주택",
+    "발주처": "MVOT / Canelones Department / Más Barrio",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "공식 USD 사업비 미확인",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-22",
+    "대표 기사 고유값": "ART-20261222-URY002",
+    "비고": "1차 공사 입찰은 2026-12-11 공개. 총 105가구 계획 중 64가구 신축 및 기반시설 개선, 1차 구간 37가구 포함. 공사 시작은 2027-05 예정.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
