@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:20:15.533Z",
+  "updatedAt": "2026-12-26T03:07:53.805Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,18 +28,48 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2849,
-    "projects": 1114
+    "articles": 2862,
+    "projects": 1126
   },
   "diff": {
     "articles": {
-      "added": [],
+      "added": [
+        "ART-20261225-BHR001",
+        "ART-20261225-BHR002",
+        "ART-20261225-TKM001",
+        "ART-20261224-CAN001",
+        "ART-20261224-MOZ002",
+        "ART-20261224-MOZ003",
+        "ART-20261224-MOZ004",
+        "ART-20261224-MOZ005",
+        "ART-20261224-MOZ006",
+        "ART-20261224-MOZ007",
+        "ART-20261223-GUM001",
+        "ART-20261222-CAN003",
+        "ART-20261222-TKM001"
+      ],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [],
-      "updated": [],
+      "added": [
+        "BHR-IND-SALMAN-INDUSTRIAL-CITY-EXPANSION",
+        "TKM-LOGISTICS-FARAP-ALAT-CENTER",
+        "CAN-URBAN-DARTMOUTH-TOWERS",
+        "MOZ-WATER-UWSP-W04-ZAMBEZIA-TETE",
+        "MOZ-WATER-UWSP-W05-MANICA-SOFALA",
+        "MOZ-WATER-UWSP-W06-MAPUTO-INHAMBANE",
+        "MOZ-WATER-UWSP-W07-GAZA",
+        "MOZ-WATER-UWSP-W09-INHAMBANE-SOFALA-418-POINTS",
+        "MOZ-WATER-UWSP-W10-MAPUTO-GAZA-436-POINTS",
+        "CAN-RAIL-LAC-MEGANTIC-BYPASS",
+        "MOZ-WATER-NANTE-DIKE-LICUNGO",
+        "TKM-SOC-TURKMENNEBIT-ADMIN-BUILDINGS-226"
+      ],
+      "updated": [
+        "BHR-TRANSPORT-KING-FAISAL-HIGHWAY-UPGRADE",
+        "GUM-IND-P608-EARTH-COVERED-MAGAZINES"
+      ],
       "removed": []
     }
   },
