@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:13:00.297Z",
+  "updatedAt": "2026-12-27T16:09:18.537Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,24 +28,39 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2889,
-    "projects": 1146
+    "articles": 2895,
+    "projects": 1151
   },
   "diff": {
     "articles": {
-      "added": [],
+      "added": [
+        "ART-20261226-VNM001",
+        "ART-20261226-VNM002",
+        "ART-20261225-SAU001",
+        "ART-20261224-SAU004",
+        "ART-20261224-VNM001",
+        "ART-20261224-VNM002"
+      ],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [],
-      "updated": [],
+      "added": [
+        "VNM-ROAD-HCMC-RING-ROAD-3",
+        "SAU-IND-NEW-MURABBA-SITEWIDE-LOGISTICS",
+        "SAU-SOC-QIDDIYA-NATIONAL-GOLF-CLUBHOUSE",
+        "SAU-TRANSPORT-ABHA-NEW-INTERNATIONAL-AIRPORT",
+        "VNM-PORT-LACHHUYEN-BERTHS-7-8"
+      ],
+      "updated": [
+        "SAU-URBAN-ROSHN-SEDRA-PHASES-6-9"
+      ],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-26",
-    "articlePublishedDate": "2026-12-25",
-    "projectUpdatedDate": "2026-12-25"
+    "articleCollectedDate": "2026-12-28",
+    "articlePublishedDate": "2026-12-26",
+    "projectUpdatedDate": "2026-12-26"
   }
 }
