@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:12:47.180Z",
+  "updatedAt": "2026-12-28T06:25:33.394Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,29 +28,65 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2914,
-    "projects": 1164
+    "articles": 2931,
+    "projects": 1174
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261225-TUR001",
-        "ART-20261225-TUR002"
+        "ART-20261227-ARG001",
+        "ART-20261226-LBY001",
+        "ART-20261226-LBY002",
+        "ART-20261225-ARM001",
+        "ART-20261225-ARM002",
+        "ART-20261225-ARM003",
+        "ART-20261225-JPN001",
+        "ART-20261225-JPN002",
+        "ART-20261225-KHM001",
+        "ART-20261225-UKR001",
+        "ART-20261225-UKR002",
+        "ART-20261225-UZB001",
+        "ART-20261224-ARM001",
+        "ART-20261224-LBY001",
+        "ART-20261224-TZA001",
+        "ART-20261224-UKR001",
+        "ART-20261224-UKR002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
+        "ARM-TRANSPORT-DILIJAN-CABLE-CAR",
+        "ARM-WATER-YEREVAN-NUBARASHEN-WASTE-PROCESSING-PLANT",
+        "ARM-TRANSPORT-YEREVAN-ISAKOV-ARSHAKUNYATS-ROADLINK",
+        "ARG-WATER-PASO-DE-LA-PATRIA-COASTAL-DEFENSE",
+        "JPN-IND-FUKUOKA-ISLAND-CITY-LOGISTICS",
+        "KHM-TRANSPORT-SIHANOUKVILLE-PORT-NCT-PHASE-1",
+        "LBY-AIR-TRIPOLI-INTERNATIONAL-AIRPORT-TERMINAL-2",
+        "LBY-ENERGY-TOBRUK-GAS-SUPPLY-PLATFORM",
+        "TZA-TRANSPORT-BABATI-HANANG-SINGIDA-ROAD-REHABILITATION",
+        "UZB-RAIL-TASHGUZOR-BOYSUN-KUMKURGAN-MODERNIZATION"
+      ],
+      "updated": [
+        "UKR-RAIL-STEER",
+        "CHN-RAIL-JINAN-BINZHOU-HSR",
+        "IRN-ENERGY-ARDABIL-SHAHID-SOLEIMANI-HOUSING-ELECTRIFICATION",
+        "IRN-IND-SHIRAZ-WHOLESALERS-MARKET",
+        "IRN-ROAD-AGHBAND-KALALA-BRIDGE",
+        "KWT-TRANSPORT-KOC-ROAD-MAINTENANCE",
+        "MEX-RAIL-INTEROCEANIC-TRAIN",
+        "THA-RAIL-MRT-BLUE-LINE-MAINTENANCE",
+        "THA-RAIL-MRT-ORANGE-EAST-MAINTENANCE",
+        "THA-ROAD-BANG-PA-IN-NAKHON-RATCHASIMA-M6-MOTORWAY",
         "TUR-ENERGY-PALANDOKEN-154-33KV-GIS-SUBSTATION"
       ],
-      "updated": [],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-12-28",
     "articlePublishedDate": "2026-12-27",
-    "projectUpdatedDate": "2026-12-27"
+    "projectUpdatedDate": "2026-12-25"
   }
 }
