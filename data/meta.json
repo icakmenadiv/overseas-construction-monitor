@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:45:39.097Z",
+  "updatedAt": "2026-12-29T07:51:01.101Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,50 +24,88 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2957,
-    "projects": 1200
+    "articles": 2970,
+    "projects": 1208
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261227-MMR001"
+        "ART-20261228-BLR001",
+        "ART-20261228-MNG001",
+        "ART-20261228-MNG002",
+        "ART-20261226-AZE001",
+        "ART-20261226-GBR001",
+        "ART-20261226-MNG001",
+        "ART-20261226-NPL001",
+        "ART-20261226-NPL002",
+        "ART-20261225-AZE001",
+        "ART-20261225-AZE002",
+        "ART-20261225-BLR001",
+        "ART-20261225-MNG001",
+        "ART-20261225-NPL001"
       ],
       "updated": [],
-      "removed": [
-        "ART-20261227-IRN001",
-        "ART-20261227-IRN002",
-        "ART-20261227-KWT001",
-        "ART-20261226-CHN001",
-        "ART-20261226-IRN001",
-        "ART-20261226-IRN002",
-        "ART-20261225-CHN001",
-        "ART-20261225-IRN001",
-        "ART-20261225-THA001",
-        "ART-20261224-KWT001",
-        "ART-20261224-KWT002",
-        "ART-20261224-MEX001",
-        "ART-20261224-MEX002",
-        "ART-20261224-THA001",
-        "ART-20261223-NZL001",
-        "ART-20261223-NZL002",
-        "ART-20261223-SLV001"
-      ]
+      "removed": []
     },
     "projects": {
       "added": [
-        "MMR-ROAD-SWA-CHAUNG-OUTBOUND-BRIDGE"
+        "BLR-TRANSPORT-MINSK-ZELENOLUZHSKAYA-LINE-EXTENSION",
+        "AZE-URBAN-SHAHDAG-RESIDENCES",
+        "NPL-ROAD-PARASI-MAHESHPUR-4LANE",
+        "AZE-RAIL-KHIRDALAN-SUMGAYIT-REHABILITATION",
+        "MNG-ENERGY-MYANGAD-SOLAR-BESS",
+        "MNG-ENERGY-ROX-KHERLEN-BESS",
+        "MNG-ENERGY-ULAANBAATAR-TPP5",
+        "MNG-URBAN-ULAANBAATAR-WARM-HOME-HEALTHY-FUTURE"
       ],
-      "updated": [],
+      "updated": [
+        "NPL-ROAD-MUGLING-MALEKHU-BRIDGES",
+        "ARM-TRANSPORT-DILIJAN-CABLE-CAR",
+        "ARM-TRANSPORT-YEREVAN-ISAKOV-ARSHAKUNYATS-ROADLINK",
+        "ARM-WATER-YEREVAN-NUBARASHEN-WASTE-PROCESSING-PLANT",
+        "HKG-URBAN-TO-KWA-WAN-WING-KWONG-DEVELOPMENT",
+        "HUN-ENERGY-PAKS-II-NEW-UNITS",
+        "HUN-TRANSPORT-TISZAFURED-HORTOBAGY-CYCLEWAY",
+        "IRQ-TRANSPORT-DEVELOPMENT-ROAD",
+        "JOR-SOC-MIRAS-HOSPITAL-ZARQA",
+        "KEN-TRANSPORT-NAIROBI-CENTRAL-KIBERA-TALANTA-RAIL-LINK",
+        "KGZ-URBAN-MANAS-FINANCIAL-ECONOMIC-CENTER",
+        "MDA-ROAD-CHISINAU-URBAN-ENHANCEMENT",
+        "MMR-ROAD-SWA-CHAUNG-OUTBOUND-BRIDGE",
+        "NZL-TRANSPORT-AUCKLAND-HARBOUR-BRIDGE-SUMMER-WORKS-2026-27",
+        "NZL-TRANSPORT-EASTERN-BUSWAY-PAKURANGA-BOTANY",
+        "PAK-TRANSPORT-GWADAR-EASTBAY-EXPRESSWAY-PHASE-2",
+        "PAK-WATER-CHILL-DRAINAGE-CHACH-HAZRO",
+        "PAK-WATER-CRMCP-GB-KP",
+        "PAN-SOCIAL-CENTRAL-PENITENTIARY-DIVISA",
+        "PAN-WATER-PANAMA-SAN-MIGUELITO-SEWER-O&M",
+        "PAN-WATER-TOCUMEN-ACUEDUCTO-MEJORAS",
+        "PHL-SOC-ANTIQUE-GOVERNMENT-CENTER",
+        "PHL-TRANSPORT-QUIRINO-BRIDGE-RETROFIT",
+        "PNG-OILGAS-PAPUA-LNG",
+        "POL-ENERGY-PORT-POLSKA-ENERGIA",
+        "POL-ENERGY-ZARNOWIEC-GRYFINO-BESS",
+        "PRY-WATER-CONCEPCION-COASTAL-DEFENSE",
+        "SRB-TRANSPORT-BELGRADE-HUNGARY-RAIL-MAINTENANCE",
+        "TWN-METRO-TAICHUNG-BLUE-LINE",
+        "TWN-METRO-WANDA-LINE-PHASE-1",
+        "UAE-URBAN-DAMAC-RIVERSIDE",
+        "UKR-RAIL-STEER",
+        "USA-SOC-EAST-POTOMAC-PARK-GOLF-LINKS",
+        "USA-TRANSPORT-CHICAGO-HALSTED-BRIDGE-VIADUCT",
+        "UZB-ROAD-TASHKENT-ANDIJAN-TOLL",
+        "WSM-ENERGY-PACIFIC-CAPACITY-SUPPLEMENTATION"
+      ],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-12-29",
     "articlePublishedDate": "2026-12-29",
-    "projectUpdatedDate": "2026-12-29"
+    "projectUpdatedDate": "2026-12-28"
   }
 }
