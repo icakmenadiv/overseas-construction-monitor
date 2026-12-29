@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:02:38.568Z",
+  "updatedAt": "2026-12-29T00:56:32.027Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,66 +28,57 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2954,
-    "projects": 1187
+    "articles": 2973,
+    "projects": 1199
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261227-IDN001",
-        "ART-20261226-IDN001",
-        "ART-20261225-UAE001",
-        "ART-20261224-UAE001",
-        "ART-20261224-USA002",
-        "ART-20261223-USA001",
-        "ART-20261228-JOR003",
-        "ART-20261228-KEN001",
-        "ART-20261228-PRY001",
-        "ART-20261227-PAK004",
-        "ART-20261227-PAK005",
-        "ART-20261227-SDN001",
-        "ART-20261228-JOR001",
-        "ART-20261228-JOR002",
-        "ART-20261228-JOR004",
-        "ART-20261225-NZL001",
-        "ART-20261224-BOL001",
-        "ART-20261224-KGZ001",
-        "ART-20261224-NZL001",
-        "ART-20261224-PAK003",
-        "ART-20261224-SDN001",
-        "ART-20261224-SLV001",
-        "ART-20261224-WSM001"
+        "ART-20261229-PHL001",
+        "ART-20261228-HUN001",
+        "ART-20261228-POL001",
+        "ART-20261226-PAN002",
+        "ART-20261229-SRB002",
+        "ART-20261225-000001",
+        "ART-20261225-PAN001",
+        "ART-20261225-PHL001",
+        "ART-20261225-PHL002",
+        "ART-20261229-SRB001",
+        "ART-20261224-000001",
+        "ART-20261224-HKG002",
+        "ART-20261224-HKG003",
+        "ART-20261224-HKG004",
+        "ART-20261224-HUN001",
+        "ART-20261224-POL001",
+        "ART-20261224-TWN002",
+        "ART-20261224-TWN003",
+        "ART-20261229-BRA001"
       ],
-      "updated": [
-        "ART-20261224-PAK002"
-      ],
+      "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "KEN-TRANSPORT-NAIROBI-CENTRAL-KIBERA-TALANTA-RAIL-LINK",
-        "PRY-WATER-CONCEPCION-COASTAL-DEFENSE",
-        "JOR-SOC-MIRAS-HOSPITAL-ZARQA",
-        "PAK-WATER-CHILL-DRAINAGE-CHACH-HAZRO",
-        "NZL-TRANSPORT-EASTERN-BUSWAY-PAKURANGA-BOTANY",
-        "KGZ-URBAN-MANAS-FINANCIAL-ECONOMIC-CENTER",
-        "NZL-TRANSPORT-AUCKLAND-HARBOUR-BRIDGE-SUMMER-WORKS-2026-27",
-        "PAK-TRANSPORT-GWADAR-EASTBAY-EXPRESSWAY-PHASE-2",
-        "PAK-WATER-CRMCP-GB-KP",
-        "UAE-URBAN-DAMAC-RIVERSIDE",
-        "USA-SOC-EAST-POTOMAC-PARK-GOLF-LINKS",
-        "WSM-ENERGY-PACIFIC-CAPACITY-SUPPLEMENTATION",
-        "USA-TRANSPORT-CHICAGO-HALSTED-BRIDGE-VIADUCT"
+        "PHL-SOC-ANTIQUE-GOVERNMENT-CENTER",
+        "HUN-TRANSPORT-TISZAFURED-HORTOBAGY-CYCLEWAY",
+        "POL-ENERGY-PORT-POLSKA-ENERGIA",
+        "PAN-WATER-PANAMA-SAN-MIGUELITO-SEWER-O&M",
+        "PAN-WATER-TOCUMEN-ACUEDUCTO-MEJORAS",
+        "PHL-TRANSPORT-QUIRINO-BRIDGE-RETROFIT",
+        "SRB-TRANSPORT-BELGRADE-HUNGARY-RAIL-MAINTENANCE",
+        "HKG-URBAN-TO-KWA-WAN-WING-KWONG-DEVELOPMENT",
+        "HUN-ENERGY-PAKS-II-NEW-UNITS",
+        "POL-ENERGY-ZARNOWIEC-GRYFINO-BESS",
+        "TWN-METRO-TAICHUNG-BLUE-LINE",
+        "TWN-METRO-WANDA-LINE-PHASE-1"
       ],
-      "updated": [
-        "JOR-WATER-NATIONAL-CARRIER"
-      ],
+      "updated": [],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-12-29",
-    "articlePublishedDate": "2026-12-28",
-    "projectUpdatedDate": "2026-12-28"
+    "articlePublishedDate": "2026-12-29",
+    "projectUpdatedDate": "2026-12-29"
   }
 }
