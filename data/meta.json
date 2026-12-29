@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:00:00.802Z",
+  "updatedAt": "2026-12-29T22:03:09.806Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,49 +28,49 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 2984,
-    "projects": 1211
+    "articles": 2998,
+    "projects": 1220
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261229-CZE001",
-        "ART-20261229-CZE002",
-        "ART-20261228-CZE001",
-        "ART-20261227-CZE001",
-        "ART-20261229-LKA001",
-        "ART-20261228-CHL001",
-        "ART-20261228-ISR001",
-        "ART-20261228-LKA001",
-        "ART-20261228-NIC002",
-        "ART-20261227-COL001",
-        "ART-20261227-ISR001",
-        "ART-20261227-ISR002",
-        "ART-20261226-ECU001",
-        "ART-20261224-GNQ001"
+        "ART-20261229-AUS001",
+        "ART-20261229-AUS002",
+        "ART-20261229-MYS001",
+        "ART-20261229-NGA001",
+        "ART-20261229-NGA002",
+        "ART-20261228-IND001",
+        "ART-20261228-IND002",
+        "ART-20261228-MYS001",
+        "ART-20261228-RUS001",
+        "ART-20261228-RUS002",
+        "ART-20261227-KAZ001",
+        "ART-20261227-MYS001",
+        "ART-20261226-BGD001",
+        "ART-20261225-KAZ002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "CZE-ROAD-PARDUBICE-SE-BYPASS",
-        "COL-TRANSPORT-CALI-CHIPICHAPE-BRIDGE",
-        "LKA-URBAN-BELLEVUE-JAELA-MIXED-USE"
+        "AUS-DIGITAL-MOORABOOL-CDC-DATA-CENTRE",
+        "AUS-URBAN-NEWFIELDS-THAGOONA",
+        "NGA-ROAD-FCT-AREA1-INTERCHANGE",
+        "IND-IND-KALYAN-CEMENT-GRINDING-UNIT",
+        "MYS-ENERGY-SEDENAK-NORTH-275KV-SWITCHING-STATION",
+        "RUS-METRO-NIZHNY-NOVGOROD-AVTOZAVODSKAYA-EXTENSION",
+        "KAZ-AIR-ZAISAN-AIRPORT",
+        "IND-TRANSPORT-SIVOK-RANGPO-RAILWAY-LINE",
+        "KAZ-IND-QAZCLINKER-CERAMIC-PLANT"
       ],
-      "updated": [
-        "NIC-ROAD-MANAGUA-NEJAPA-INTERCHANGE",
-        "AZE-RAIL-KHIRDALAN-SUMGAYIT-REHABILITATION",
-        "AZE-URBAN-SHAHDAG-RESIDENCES",
-        "BLR-TRANSPORT-MINSK-ZELENOLUZHSKAYA-LINE-EXTENSION",
-        "NPL-ROAD-PARASI-MAHESHPUR-4LANE"
-      ],
+      "updated": [],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-12-30",
     "articlePublishedDate": "2026-12-29",
-    "projectUpdatedDate": "2026-12-28"
+    "projectUpdatedDate": "2026-12-29"
   }
 }

@@ -1,5 +1,50 @@
 [
   {
+    "프로젝트 고유값": "AUS-DIGITAL-MOORABOOL-CDC-DATA-CENTRE",
+    "프로젝트명": "Moorabool Hyperscale Data Centre Project",
+    "지역": "태평양",
+    "국가": "호주",
+    "섹터": "디지털·데이터센터",
+    "발주처": "CDC Data Centres / CDC SPV LandCo No 6 Pty Ltd",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-AUS001",
+    "비고": "보도상 개발비 AUD 7.6bn 추정. 공식 USD 사업비 확인 전 사업비 열에는 미확인으로 유지함.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "AUS-URBAN-NEWFIELDS-THAGOONA",
+    "프로젝트명": "Newfields Thagoona Masterplanned Community",
+    "지역": "태평양",
+    "국가": "호주",
+    "섹터": "도시개발·주택",
+    "발주처": "Lennium Group / BMD (초기 토목공사)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-AUS002",
+    "비고": "공식 전체 사업비 미확인. 1,400만 호주달러 이상은 주거활성화기금 기반시설 지원액임.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "NGA-ROAD-FCT-AREA1-INTERCHANGE",
+    "프로젝트명": "Abuja Area 1 Interchange Project",
+    "지역": "아프리카",
+    "국가": "나이지리아",
+    "섹터": "교통",
+    "발주처": "Federal Capital Development Authority / Federal Capital Territory Administration",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "completion",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-NGA001",
+    "비고": "Area 1 Interchange는 Inner Southern Expressway와 Ring Road I 교차부에 위치함. 2.6km 진출입·루프도로와 4경간 교량 2개로 구성되며 CGC Nigeria Limited 시공. 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "CZE-ROAD-PARDUBICE-SE-BYPASS",
     "프로젝트명": "Southeastern Pardubice Bypass",
     "지역": "유럽",
@@ -12,6 +57,36 @@
     "최근 업데이트일": "2026-12-28",
     "대표 기사 고유값": "ART-20261228-CZE001",
     "비고": "사업비는 원문상 CZK 515mn(부가세 제외); 공식 USD 사업비 미확인. 2029년 봄 개통 목표.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "IND-IND-KALYAN-CEMENT-GRINDING-UNIT",
+    "프로젝트명": "Kalyan Cement Grinding Unit",
+    "지역": "아시아",
+    "국가": "인도",
+    "섹터": "산업·물류",
+    "발주처": "Ambuja Concrete North Private Limited",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-12-28",
+    "대표 기사 고유값": "ART-20261228-IND001",
+    "비고": "HCC 공사계약액 INR 375 crore, 설비용량 연산 2.9mn tonnes. 총사업비·공식 USD 사업비와 공사기간 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "MYS-ENERGY-SEDENAK-NORTH-275KV-SWITCHING-STATION",
+    "프로젝트명": "Sedenak North 275kV Switching Station Project",
+    "지역": "아시아",
+    "국가": "말련",
+    "섹터": "에너지",
+    "발주처": "Tenaga Nasional Berhad (TNB)",
+    "사업비(달러 기준 추정액)": "USD 18.60mn",
+    "사업비 환산 환율 / 기준": "RM 77.33mn / USD 1 = RM 4.1575 (BNM 2026-12-28 중간환율)",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-12-28",
+    "대표 기사 고유값": "ART-20261228-MYS001",
+    "비고": "공식 계약액 RM77.33mn을 BNM 2026-12-28 환율로 환산한 값이며 총사업비와 구분함. 완공기간 540일, 착수일 미공개.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -28,6 +103,21 @@
     "대표 기사 고유값": "ART-20261228-NIC002",
     "비고": "관련 기사: ART-20261223-NIC001, ART-20261228-NIC002",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "RUS-METRO-NIZHNY-NOVGOROD-AVTOZAVODSKAYA-EXTENSION",
+    "프로젝트명": "Nizhny Novgorod Avtozavodskaya Metro Line Extension",
+    "지역": "유럽",
+    "국가": "러시아",
+    "섹터": "교통",
+    "발주처": "Nizhny Novgorod Region / Nizhny Novgorod Metro",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-28",
+    "대표 기사 고유값": "ART-20261228-RUS001",
+    "비고": "좌측 터널 굴착 완료, 우측 굴착은 거의 완료. 신설 터널 총연장 약 4.5km. 인프라 대출 재원이며 2027년 말 시험운행·2028년 개통 계획. 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "COL-TRANSPORT-CALI-CHIPICHAPE-BRIDGE",
@@ -60,6 +150,21 @@
     "대표 기사 정보 분류": ""
   },
   {
+    "프로젝트 고유값": "KAZ-AIR-ZAISAN-AIRPORT",
+    "프로젝트명": "Zaysan Airport Construction Project",
+    "지역": "중앙아시아",
+    "국가": "카자흐스탄",
+    "섹터": "교통",
+    "발주처": "Kazakhstan Ministry of Transport / Kazaeronavigatsia / East Kazakhstan Region Akimat",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-27",
+    "대표 기사 고유값": "ART-20261227-KAZ001",
+    "비고": "2026-12-27 개항 및 첫 여객편 운항 개시. 활주로 2,200m, 터미널 5,500㎡·시간당 150명 처리. 공식 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "NPL-ROAD-MUGLING-MALEKHU-BRIDGES",
     "프로젝트명": "Nagdhunga-Muglin Road Upgrade Project",
     "지역": "아시아",
@@ -72,6 +177,36 @@
     "최근 업데이트일": "2026-12-26",
     "대표 기사 고유값": "ART-20261226-NPL001",
     "비고": "",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "IND-TRANSPORT-SIVOK-RANGPO-RAILWAY-LINE",
+    "프로젝트명": "Sivok–Rangpo New Broad-Gauge Railway Line (Package II: Melli Yard)",
+    "지역": "아시아",
+    "국가": "인도",
+    "섹터": "교통",
+    "발주처": "IRCON International Limited",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "awarded",
+    "최근 업데이트일": "2026-12-25",
+    "대표 기사 고유값": "ART-20261225-IND001",
+    "비고": "HCC가 Melli Yard 사면보호·부대 인프라 계약(INR 234.07 crore)을 수주함. 계약기간 12개월. 본선 총사업비의 공식 USD 금액 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "KAZ-IND-QAZCLINKER-CERAMIC-PLANT",
+    "프로젝트명": "QAZCLINKER Ceramic Production Plant, Karaganda",
+    "지역": "중앙아시아",
+    "국가": "카자흐스탄",
+    "섹터": "산업·물류",
+    "발주처": "QAZCLINKER LLP / Development Bank of Kazakhstan",
+    "사업비(달러 기준 추정액)": "USD 60.04mn",
+    "사업비 환산 환율 / 기준": "KZT 27,212,784,726 / USD 1 = KZT 453.21 (NBK 2026-12-30)",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-25",
+    "대표 기사 고유값": "ART-20261225-KAZ002",
+    "비고": "공식 총사업비 KZT 27,212,784,726을 NBK 2026-12-30 환율로 환산함. 생산능력 연 1mn㎡, 2027년 4월 가동 목표.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
