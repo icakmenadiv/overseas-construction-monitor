@@ -1,17 +1,47 @@
 [
   {
-    "프로젝트 고유값": "BLR-TRANSPORT-MINSK-ZELENOLUZHSKAYA-LINE-EXTENSION",
-    "프로젝트명": "Minsk Zelenoluzhskaya Metro Line Extension",
+    "프로젝트 고유값": "CZE-ROAD-PARDUBICE-SE-BYPASS",
+    "프로젝트명": "Southeastern Pardubice Bypass",
     "지역": "유럽",
-    "국가": "벨라루스",
+    "국가": "체코",
     "섹터": "교통",
-    "발주처": "",
+    "발주처": "Ředitelství silnic a dálnic (ŘSD)",
     "사업비(달러 기준 추정액)": "미확인",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "construction",
     "최근 업데이트일": "2026-12-28",
-    "대표 기사 고유값": "ART-20261228-BLR001",
-    "비고": "공식 사업비 미확인. 민스크 메트로 연장 공사, TBM Maria의 굴진·점검 업데이트.",
+    "대표 기사 고유값": "ART-20261228-CZE001",
+    "비고": "사업비는 원문상 CZK 515mn(부가세 제외); 공식 USD 사업비 미확인. 2029년 봄 개통 목표.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "NIC-ROAD-MANAGUA-NEJAPA-INTERCHANGE",
+    "프로젝트명": "Nejapa Road Interchange Project",
+    "지역": "중남미",
+    "국가": "니카라과",
+    "섹터": "교통",
+    "발주처": "Alcaldía de Managua",
+    "사업비(달러 기준 추정액)": "",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-28",
+    "대표 기사 고유값": "ART-20261228-NIC002",
+    "비고": "관련 기사: ART-20261223-NIC001, ART-20261228-NIC002",
+    "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "COL-TRANSPORT-CALI-CHIPICHAPE-BRIDGE",
+    "프로젝트명": "Puente de Chipichape",
+    "지역": "중남미",
+    "국가": "콜롬비아",
+    "섹터": "교통",
+    "발주처": "칼리시 인프라국",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-27",
+    "대표 기사 고유값": "ART-20261227-COL001",
+    "비고": "연구·설계 완료. 2027~2028년 재원·예산 승인 미확보로 사업 추진 지연 보도. 공식 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -30,21 +60,6 @@
     "대표 기사 정보 분류": ""
   },
   {
-    "프로젝트 고유값": "AZE-URBAN-SHAHDAG-RESIDENCES",
-    "프로젝트명": "Shahdag Residences",
-    "지역": "유럽",
-    "국가": "아제르바이잔",
-    "섹터": "도시개발·주택",
-    "발주처": "Prime Core Construction",
-    "사업비(달러 기준 추정액)": "미확인",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "construction",
-    "최근 업데이트일": "2026-12-26",
-    "대표 기사 고유값": "ART-20261226-AZE001",
-    "비고": "1단계 472세대. 기사상 2029년 하반기 완료 목표. Shahdag Chalets는 별도 사업으로 식별하지 않음.",
-    "대표 기사 정보 분류": "프로젝트 정보"
-  },
-  {
     "프로젝트 고유값": "NPL-ROAD-MUGLING-MALEKHU-BRIDGES",
     "프로젝트명": "Nagdhunga-Muglin Road Upgrade Project",
     "지역": "아시아",
@@ -57,36 +72,6 @@
     "최근 업데이트일": "2026-12-26",
     "대표 기사 고유값": "ART-20261226-NPL001",
     "비고": "",
-    "대표 기사 정보 분류": "프로젝트 정보"
-  },
-  {
-    "프로젝트 고유값": "NPL-ROAD-PARASI-MAHESHPUR-4LANE",
-    "프로젝트명": "Parasi–Maheshpur Road Expansion and Bhansipur Bridge Replacement Project",
-    "지역": "아시아",
-    "국가": "네팔",
-    "섹터": "교통",
-    "발주처": "Department of Roads / Road Division, Butwal",
-    "사업비(달러 기준 추정액)": "미확인",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "planning",
-    "최근 업데이트일": "2026-12-26",
-    "대표 기사 고유값": "ART-20261226-NPL002",
-    "비고": "",
-    "대표 기사 정보 분류": "프로젝트 정보"
-  },
-  {
-    "프로젝트 고유값": "AZE-RAIL-KHIRDALAN-SUMGAYIT-REHABILITATION",
-    "프로젝트명": "Khirdalan–Sumgayit Railway Infrastructure Rehabilitation",
-    "지역": "유럽",
-    "국가": "아제르바이잔",
-    "섹터": "교통",
-    "발주처": "Azerbaijan Railways (ADY)",
-    "사업비(달러 기준 추정액)": "미확인",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "completion",
-    "최근 업데이트일": "2026-12-25",
-    "대표 기사 고유값": "ART-20261225-AZE001",
-    "비고": "Bilajari 구간 노후 철교 교체와 선로·전차선·신호·배수 정비 완료. 여객운행 재개 일정은 2026-12-28 예정으로 발표됨.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -900,6 +885,21 @@
     "대표 기사 정보 분류": ""
   },
   {
+    "프로젝트 고유값": "AZE-RAIL-KHIRDALAN-SUMGAYIT-REHABILITATION",
+    "프로젝트명": "Khirdalan–Sumgayit Railway Infrastructure Rehabilitation",
+    "지역": "유럽",
+    "국가": "아제르바이잔",
+    "섹터": "교통",
+    "발주처": "Azerbaijan Railways (ADY)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "",
+    "최근 업데이트일": "",
+    "대표 기사 고유값": "",
+    "비고": "",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "AZE-RAIL-RASHT-ASTARA",
     "프로젝트명": "Rasht-Astara 철도 연결사업",
     "지역": "유럽",
@@ -988,6 +988,21 @@
     "대표 기사 고유값": "",
     "비고": "",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "AZE-URBAN-SHAHDAG-RESIDENCES",
+    "프로젝트명": "Shahdag Residences",
+    "지역": "유럽",
+    "국가": "아제르바이잔",
+    "섹터": "도시개발·주택",
+    "발주처": "Prime Core Construction",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "",
+    "최근 업데이트일": "",
+    "대표 기사 고유값": "",
+    "비고": "",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "AZE-WATER-GANJA-WW",
@@ -1483,6 +1498,21 @@
     "대표 기사 고유값": "",
     "비고": "",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "BLR-TRANSPORT-MINSK-ZELENOLUZHSKAYA-LINE-EXTENSION",
+    "프로젝트명": "Minsk Zelenoluzhskaya Metro Line Extension",
+    "지역": "유럽",
+    "국가": "벨라루스",
+    "섹터": "교통",
+    "발주처": "",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "",
+    "최근 업데이트일": "",
+    "대표 기사 고유값": "",
+    "비고": "",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "BOL-ENERGY-BOLIVIA-CHILE-INTERCONNECTION",
@@ -8835,6 +8865,21 @@
     "대표 기사 정보 분류": ""
   },
   {
+    "프로젝트 고유값": "LKA-URBAN-BELLEVUE-JAELA-MIXED-USE",
+    "프로젝트명": "Bellevue Residencies Mixed-Use Development, Ja-Ela",
+    "지역": "아시아",
+    "국가": "스리랑카",
+    "섹터": "도시개발·주택",
+    "발주처": "Bellevue Holdings / Bellevue Residencies",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "",
+    "최근 업데이트일": "",
+    "대표 기사 고유값": "",
+    "비고": "",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "LKA-WATER-HORANA-EPZ-TREATMENT-PLANT",
     "프로젝트명": "Horana Export Processing Zone Water Treatment Plant",
     "지역": "아시아",
@@ -10575,21 +10620,6 @@
     "대표 기사 정보 분류": ""
   },
   {
-    "프로젝트 고유값": "NIC-ROAD-MANAGUA-NEJAPA-INTERCHANGE",
-    "프로젝트명": "Nejapa Road Interchange Project",
-    "지역": "중남미",
-    "국가": "니카라과",
-    "섹터": "교통",
-    "발주처": "Alcaldía de Managua",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
     "프로젝트 고유값": "NIC-ROAD-MANAGUA-VILLA-RECONCILIACION-SUR",
     "프로젝트명": "Villa Reconciliación Sur Street Paving Project",
     "지역": "중남미",
@@ -10813,6 +10843,21 @@
     "대표 기사 고유값": "",
     "비고": "",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "NPL-ROAD-PARASI-MAHESHPUR-4LANE",
+    "프로젝트명": "Parasi–Maheshpur Road Expansion and Bhansipur Bridge Replacement Project",
+    "지역": "아시아",
+    "국가": "네팔",
+    "섹터": "교통",
+    "발주처": "Department of Roads / Road Division, Butwal",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "",
+    "최근 업데이트일": "",
+    "대표 기사 고유값": "",
+    "비고": "",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "NPL-ROAD-SIDDHABABA-TUNNEL",
