@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:19:46.835Z",
+  "updatedAt": "2026-12-30T22:48:54.474Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,54 +28,51 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 3036,
-    "projects": 1241
+    "articles": 3052,
+    "projects": 1247
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261230-SGP001",
-        "ART-20261230-SGP002",
-        "ART-20261229-VNM001",
-        "ART-20261228-SAU001",
-        "ART-20261228-SGP001",
-        "ART-20261228-SGP002",
-        "ART-20261228-SGP003",
-        "ART-20261228-VNM001",
-        "ART-20261226-VNM003",
-        "ART-20261226-VNM004",
-        "ART-20261230-DOM001",
-        "ART-20261230-FJI001",
-        "ART-20261229-PER001",
-        "ART-20261228-LAO001",
-        "ART-20261228-URY003",
-        "ART-20261227-PER001",
-        "ART-20261226-FJI001"
+        "ART-20261231-KWT001",
+        "ART-20261230-IRN001",
+        "ART-20261230-THA001",
+        "ART-20261229-EGY001",
+        "ART-20261229-IRQ001",
+        "ART-20261229-THA001",
+        "ART-20261229-THA002",
+        "ART-20261228-EGY001",
+        "ART-20261228-KWT001",
+        "ART-20261228-MEX001",
+        "ART-20261228-THA001",
+        "ART-20261227-EGY001",
+        "ART-20261227-IRN001",
+        "ART-20261227-KWT001",
+        "ART-20261226-EGY001",
+        "ART-20261224-CHN001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "FJI-ENERGY-LAUTOKA-BA-SOLAR-BESS",
-        "SGP-URBAN-HDB-PROJECT-FB-PART-I-1034-HOMES",
-        "SGP-URBAN-HDB-PROJECT-FB-PART-II-940-HOMES",
-        "VNM-IND-PHUMY-IP-INFRA-PHASE2",
-        "LAO-TRANSPORT-CHIANGMAN-LUANGPRABANG-BRIDGE",
-        "SAU-SOCIAL-EXPO-2030-RIYADH-PAVILION-ICON",
-        "SGP-URBAN-GREATER-SOUTHERN-WATERFRONT-KEPPEL-TANJONG-RECLAMATION",
-        "SGP-URBAN-HDB-PROJECT-HJ-535-HOMES",
-        "VNM-TRANSPORT-BATXAT-BASAI-BORDER-BRIDGE",
-        "FJI-URBAN-NABAVATU-RELOCATION",
-        "VNM-AIR-LONGTHANH-INTERNATIONAL-PH2"
+        "IRQ-OILGAS-DIWANIYAH-REFINERY",
+        "THA-RAIL-MRT-ORANGE-LINE-WESTERN-SECTION",
+        "EGY-IND-PROSTHETICS-INDUSTRIAL-SERVICE-COMPLEX",
+        "EGY-TRANSPORT-ABUTISHT-RAILWAY-CROSSING-BRIDGE",
+        "EGY-TRANSPORT-HSR-LINE2-LUXOR-SOHAG",
+        "CHN-TRANSPORT-GUANGZHOU-NORTH-SECOND-RING-RNE"
       ],
-      "updated": [],
+      "updated": [
+        "KWT-TRANSPORT-KOC-ROAD-MAINTENANCE",
+        "IRN-TRANSPORT-RASHT-ASTARA-RAIL"
+      ],
       "removed": []
     }
   },
   "latest": {
     "articleCollectedDate": "2026-12-31",
-    "articlePublishedDate": "2026-12-30",
-    "projectUpdatedDate": "2026-12-30"
+    "articlePublishedDate": "2026-12-31",
+    "projectUpdatedDate": "2026-12-31"
   }
 }

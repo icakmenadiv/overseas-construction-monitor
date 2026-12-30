@@ -1,5 +1,20 @@
 [
   {
+    "프로젝트 고유값": "KWT-TRANSPORT-KOC-ROAD-MAINTENANCE",
+    "프로젝트명": "KOC 운영지역 도로망 유지관리 사업군",
+    "지역": "중동",
+    "국가": "쿠웨이트",
+    "섹터": "교통",
+    "발주처": "Kuwait Oil Company (KOC)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "contracted",
+    "최근 업데이트일": "2026-12-31",
+    "대표 기사 고유값": "ART-20261227-KWT001",
+    "비고": "관련 기사: ART-20261227-KWT001, ART-20261228-KWT001. KOC의 서로 다른 도로 유지관리 계약 패키지 체결 확인. 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "FJI-ENERGY-LAUTOKA-BA-SOLAR-BESS",
     "프로젝트명": "Lautoka–Ba 태양광·배터리 저장 개발사업",
     "지역": "태평양",
@@ -12,6 +27,21 @@
     "최근 업데이트일": "2026-12-30",
     "대표 기사 고유값": "ART-20261230-FJI001",
     "비고": "165MW 태양광 및 132MWh 저장장치 제안. 2026-12-29 MOU 체결. 사업비·착공·운전 일정 미공개.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "IRN-TRANSPORT-RASHT-ASTARA-RAIL",
+    "프로젝트명": "Rasht-Astara Railway Project",
+    "지역": "중동",
+    "국가": "이란",
+    "섹터": "교통",
+    "발주처": "Construction and Development of Transportation Infrastructure Company / MRUD",
+    "사업비(달러 기준 추정액)": "",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-30",
+    "대표 기사 고유값": "ART-20261230-IRN001",
+    "비고": "",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -150,6 +180,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "IRQ-OILGAS-DIWANIYAH-REFINERY",
+    "프로젝트명": "Diwaniyah Refinery Development Project",
+    "지역": "중동",
+    "국가": "이라크",
+    "섹터": "석유가스·화학",
+    "발주처": "Iraqi Ministry of Oil",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "contracted",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-IRQ001",
+    "비고": "2026-12-29 내각이 개발사업 계약 부속합의 체결을 승인함. 부속합의 금액·공사 범위·계약 당사자 및 실제 체결 여부는 공개 자료에서 확인되지 않음. 후속 공식 공지 확인 필요.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "MAR-URBAN-AGHROUD-TOURISM-RESORT",
     "프로젝트명": "아그루드 해안관광지 개발사업",
     "지역": "아프리카",
@@ -210,6 +255,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "THA-RAIL-MRT-ORANGE-LINE-WESTERN-SECTION",
+    "프로젝트명": "MRT Orange Line Western Section (Bang Khun Non–Thailand Cultural Centre)",
+    "지역": "아시아",
+    "국가": "태국",
+    "섹터": "교통",
+    "발주처": "Mass Rapid Transit Authority of Thailand (MRTA)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-THA001",
+    "비고": "13.4km 서부구간; CH. Karnchang이 환기구 IVS04의 다이어프램 월 및 지하 구조물 시공. 공식 총사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "VNM-IND-PHUMY-IP-INFRA-PHASE2",
     "프로젝트명": "Phu My Industrial Park Phase 2 Infrastructure Project",
     "지역": "아시아",
@@ -252,6 +312,21 @@
     "최근 업데이트일": "2026-12-28",
     "대표 기사 고유값": "ART-20261228-CZE001",
     "비고": "사업비는 원문상 CZK 515mn(부가세 제외); 공식 USD 사업비 미확인. 2029년 봄 개통 목표.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "EGY-IND-PROSTHETICS-INDUSTRIAL-SERVICE-COMPLEX",
+    "프로젝트명": "Prosthetics and Assistive Devices Industrial-Service Complex",
+    "지역": "중동",
+    "국가": "이집트",
+    "섹터": "산업·물류",
+    "발주처": "National Service Projects Organization (NSPO)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "financing",
+    "최근 업데이트일": "2026-12-28",
+    "대표 기사 고유값": "ART-20261228-EGY001",
+    "비고": "법률상 재원 이전액은 총사업비가 아님. 공식 총사업비 미확인",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -420,6 +495,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "EGY-TRANSPORT-ABUTISHT-RAILWAY-CROSSING-BRIDGE",
+    "프로젝트명": "Qena Abutisht Railway Crossing Bridge",
+    "지역": "중동",
+    "국가": "이집트",
+    "섹터": "교통",
+    "발주처": "이집트 교통부 / 도로·교량 총국",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "operation",
+    "최근 업데이트일": "2026-12-27",
+    "대표 기사 고유값": "ART-20261227-EGY001",
+    "비고": "공식 발표에 총사업비 미기재",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "JOR-WATER-NATIONAL-CARRIER",
     "프로젝트명": "National Water Carrier Project",
     "지역": "중동",
@@ -463,6 +553,21 @@
     "대표 기사 고유값": "ART-20261226-CAN001",
     "비고": "CER 규제 심사 중. 210,000 bpd 증산 계획, 펌프장 신설·확장 및 약 30km 신규 관로 포함. 공식 USD 총사업비 미확인; 2027년 봄 착공은 보도상 전망.",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "EGY-TRANSPORT-HSR-LINE2-LUXOR-SOHAG",
+    "프로젝트명": "이집트 고속철 2호선 룩소르–소하그 구간",
+    "지역": "중동",
+    "국가": "이집트",
+    "섹터": "교통",
+    "발주처": "이집트 교통부 / 국가터널청",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-26",
+    "대표 기사 고유값": "ART-20261226-EGY001",
+    "비고": "공식 발표에 총사업비 미기재",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "FJI-URBAN-NABAVATU-RELOCATION",
@@ -552,6 +657,21 @@
     "최근 업데이트일": "2026-12-25",
     "대표 기사 고유값": "ART-20261225-KAZ002",
     "비고": "공식 총사업비 KZT 27,212,784,726을 NBK 2026-12-30 환율로 환산함. 생산능력 연 1mn㎡, 2027년 4월 가동 목표.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "CHN-TRANSPORT-GUANGZHOU-NORTH-SECOND-RING-RNE",
+    "프로젝트명": "Guangzhou North Second Ring Expressway Reconstruction and Expansion Project",
+    "지역": "아시아",
+    "국가": "중국",
+    "섹터": "교통",
+    "발주처": "Guangzhou North Second Ring Transport Technology Company Limited / Yuexiu Transport Infrastructure Limited",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "contracted",
+    "최근 업데이트일": "2026-12-24",
+    "대표 기사 고유값": "ART-20261224-CHN001",
+    "비고": "2026-12-24 포장공사 계약 2건 체결: 합계 약 RMB 1.982bn(VAT 포함), 각각 36개월. 공식 전체 사업비 및 USD 환산 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -6600,21 +6720,6 @@
     "대표 기사 정보 분류": ""
   },
   {
-    "프로젝트 고유값": "IRN-TRANSPORT-RASHT-ASTARA-RAIL",
-    "프로젝트명": "Rasht-Astara Railway Project",
-    "지역": "중동",
-    "국가": "이란",
-    "섹터": "교통",
-    "발주처": "Construction and Development of Transportation Infrastructure Company / MRUD",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
     "프로젝트 고유값": "IRN-WATER-ARAS-HYDROMETRIC-STATIONS",
     "프로젝트명": "아라스강 11개 수문 관측소 건설사업",
     "지역": "중동",
@@ -8527,21 +8632,6 @@
     "섹터": "교통",
     "발주처": "Public Authority for Roads and Land Transport / Ministry of Public Works / CAPT",
     "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
-    "프로젝트 고유값": "KWT-TRANSPORT-KOC-ROAD-MAINTENANCE",
-    "프로젝트명": "KOC 운영지역 도로망 유지관리 사업군",
-    "지역": "중동",
-    "국가": "쿠웨이트",
-    "섹터": "교통",
-    "발주처": "Kuwait Oil Company (KOC)",
-    "사업비(달러 기준 추정액)": "미확인",
     "사업비 환산 환율 / 기준": "",
     "현재 단계": "",
     "최근 업데이트일": "",
