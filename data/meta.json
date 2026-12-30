@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:48:54.474Z",
+  "updatedAt": "2026-12-30T23:30:06.025Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,8 +24,8 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "quick",
-    "requestedMode": "quick"
+    "mode": "reconcile",
+    "requestedMode": "reconcile"
   },
   "counts": {
     "articles": 3052,
@@ -33,40 +33,13 @@
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20261231-KWT001",
-        "ART-20261230-IRN001",
-        "ART-20261230-THA001",
-        "ART-20261229-EGY001",
-        "ART-20261229-IRQ001",
-        "ART-20261229-THA001",
-        "ART-20261229-THA002",
-        "ART-20261228-EGY001",
-        "ART-20261228-KWT001",
-        "ART-20261228-MEX001",
-        "ART-20261228-THA001",
-        "ART-20261227-EGY001",
-        "ART-20261227-IRN001",
-        "ART-20261227-KWT001",
-        "ART-20261226-EGY001",
-        "ART-20261224-CHN001"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [
-        "IRQ-OILGAS-DIWANIYAH-REFINERY",
-        "THA-RAIL-MRT-ORANGE-LINE-WESTERN-SECTION",
-        "EGY-IND-PROSTHETICS-INDUSTRIAL-SERVICE-COMPLEX",
-        "EGY-TRANSPORT-ABUTISHT-RAILWAY-CROSSING-BRIDGE",
-        "EGY-TRANSPORT-HSR-LINE2-LUXOR-SOHAG",
-        "CHN-TRANSPORT-GUANGZHOU-NORTH-SECOND-RING-RNE"
-      ],
-      "updated": [
-        "KWT-TRANSPORT-KOC-ROAD-MAINTENANCE",
-        "IRN-TRANSPORT-RASHT-ASTARA-RAIL"
-      ],
+      "added": [],
+      "updated": [],
       "removed": []
     }
   },
