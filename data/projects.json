@@ -60,6 +60,36 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "GEO-TRANSPORT-SAMGORI-VAZISUBANI-CABLE-CAR",
+    "프로젝트명": "Samgori–Vazisubani Cable Car Reconstruction Project",
+    "지역": "유럽",
+    "국가": "조지아",
+    "섹터": "교통",
+    "발주처": "Tbilisi Transport Company",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "tender",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-GEO001",
+    "비고": "입찰 추정액 GEL 42.4mn(VAT 포함)은 전체 공식 사업비와 구분해 기록. ADB 조달절차 적용 보도는 있으나 이번 기사만으로 금융기관의 확정 금융은 확인되지 않음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "GHA-ENERGY-KAFODZIDZI-ABROBEANO-THERMAL-POWER-PLANT",
+    "프로젝트명": "Kafodzidzi-Abrobeano 1,450MW 화력발전소",
+    "지역": "아프리카",
+    "국가": "가나",
+    "섹터": "에너지",
+    "발주처": "Government of Ghana",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "bid-evaluation",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-GHA001",
+    "비고": "EPC 국제입찰이 마무리 단계라고 재무장관이 2026-12-29 밝힘. 사업비·재원구조 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "GUM-SOC-SIMON-SANCHEZ-HIGH-SCHOOL-REPLACEMENT",
     "프로젝트명": "Simon Sanchez High School Replacement Project",
     "지역": "태평양",
@@ -75,6 +105,36 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "MAR-URBAN-AGHROUD-TOURISM-RESORT",
+    "프로젝트명": "아그루드 해안관광지 개발사업",
+    "지역": "아프리카",
+    "국가": "모로코",
+    "섹터": "도시개발·주택",
+    "발주처": "Société Marocaine d’Ingénierie Touristique (SMIT)",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-MAR001",
+    "비고": "594ha 해안관광지 조성. 지역 공동재원 철회 후 SMIT가 약 MAD 600mn 조달 및 민간 파트너 활용 등을 검토 중. 세계은행 성과연계 EUR 40.6mn은 2027-07-31까지 기반시설 조성 조건부 재원이며 총사업비와 구분. 공식 USD 총사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "MOZ-ROAD-R712-NACALA-A-VELHA",
+    "프로젝트명": "R712 Nacala-a-Velha 도로 포장·확장",
+    "지역": "아프리카",
+    "국가": "모잠비크",
+    "섹터": "교통",
+    "발주처": "Administração Nacional de Estradas (ANE)",
+    "사업비(달러 기준 추정액)": "USD 15.68mn",
+    "사업비 환산 환율 / 기준": "MZN 992mn / Banco de Moçambique 63.27 MZN/USD / 2026-12-29",
+    "현재 단계": "contracted",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-MOZ001",
+    "비고": "공식 사업비 MZN 992mn을 2026-12-29 공식환율로 USD 환산",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "NGA-ROAD-FCT-AREA1-INTERCHANGE",
     "프로젝트명": "Abuja Area 1 Interchange Project",
     "지역": "아프리카",
@@ -87,6 +147,21 @@
     "최근 업데이트일": "2026-12-29",
     "대표 기사 고유값": "ART-20261229-NGA001",
     "비고": "Area 1 Interchange는 Inner Southern Expressway와 Ring Road I 교차부에 위치함. 2.6km 진출입·루프도로와 4경간 교량 2개로 구성되며 CGC Nigeria Limited 시공. 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "ROU-ROAD-A8-JOSENI-DITRAU",
+    "프로젝트명": "A8 Joseni–Ditrău 고속도로 Lot 1D",
+    "지역": "유럽",
+    "국가": "루마니아",
+    "섹터": "교통",
+    "발주처": "CNIR / Danlin XXL–Groma Hold–Intertranscom Impex",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "construction",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-ROU001",
+    "비고": "14.4km A8 구간. 2026-08 착공, 보도 기준 물리적 공정률 20%; Joseni 나들목 교량 거더 설치. 공식 USD 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -253,6 +328,21 @@
     "대표 기사 고유값": "ART-20261226-CAN001",
     "비고": "CER 규제 심사 중. 210,000 bpd 증산 계획, 펌프장 신설·확장 및 약 30km 신규 관로 포함. 공식 USD 총사업비 미확인; 2027년 봄 착공은 보도상 전망.",
     "대표 기사 정보 분류": ""
+  },
+  {
+    "프로젝트 고유값": "GEO-ROAD-ARAGVI-RIVER-BRIDGE-REPLACEMENT",
+    "프로젝트명": "Aragvi River Bridge Replacement Project",
+    "지역": "유럽",
+    "국가": "조지아",
+    "섹터": "교통",
+    "발주처": "Georgian Roads Department",
+    "사업비(달러 기준 추정액)": "USD 8.51mn",
+    "사업비 환산 환율 / 기준": "GEL 22mn / NBG USD/GEL 2.5863 / 2026-12-26",
+    "현재 단계": "completion",
+    "최근 업데이트일": "2026-12-26",
+    "대표 기사 고유값": "ART-20261226-GEO001",
+    "비고": "아라그비강 국제도로 신설 교량 준공. 도로국 발표 사업비 GEL 22mn을 2026-12-26 공식환율 기준 USD로 환산. 2027년 교체 예정으로 언급된 다른 교량은 별도 식별 전까지 본 사업에 포함하지 않음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
     "프로젝트 고유값": "NPL-ROAD-MUGLING-MALEKHU-BRIDGES",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:35:36.529Z",
+  "updatedAt": "2026-12-30T09:49:22.510Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,37 +28,36 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 3009,
-    "projects": 1224
+    "articles": 3019,
+    "projects": 1230
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261229-BHR001",
-        "ART-20261229-BHR002",
-        "ART-20261229-GUM001",
-        "ART-20261228-BHR001",
-        "ART-20261228-BHR002",
-        "ART-20261228-CAN001",
-        "ART-20261228-GUM001",
-        "ART-20261227-BHR003",
-        "ART-20261227-GUM001",
-        "ART-20261226-CAN001"
+        "ART-20261229-ETH001",
+        "ART-20261229-GEO001",
+        "ART-20261229-GHA001",
+        "ART-20261229-MAR001",
+        "ART-20261229-MOZ001",
+        "ART-20261229-ROU001",
+        "ART-20261228-MDA001",
+        "ART-20261228-ROU001",
+        "ART-20261228-ROU002",
+        "ART-20261226-GEO001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "BHR-ENERGY-400KV-TRANSMISSION-NETWORK",
-        "BHR-ROAD-SHAIKH-SALMAN-ISA-TOWN-GATE-WIDENING",
-        "GUM-SOC-SIMON-SANCHEZ-HIGH-SCHOOL-REPLACEMENT",
-        "CAN-OIL-TRANSMOUNTAIN-MAINLINE-OPTIMIZATION"
+        "GEO-TRANSPORT-SAMGORI-VAZISUBANI-CABLE-CAR",
+        "GHA-ENERGY-KAFODZIDZI-ABROBEANO-THERMAL-POWER-PLANT",
+        "MAR-URBAN-AGHROUD-TOURISM-RESORT",
+        "MOZ-ROAD-R712-NACALA-A-VELHA",
+        "ROU-ROAD-A8-JOSENI-DITRAU",
+        "GEO-ROAD-ARAGVI-RIVER-BRIDGE-REPLACEMENT"
       ],
-      "updated": [
-        "BHR-TRANSPORT-KING-FAISAL-HIGHWAY-UPGRADE",
-        "BHR-IND-SALMAN-INDUSTRIAL-CITY-EXPANSION"
-      ],
+      "updated": [],
       "removed": []
     }
   },
