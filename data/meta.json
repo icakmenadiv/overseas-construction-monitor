@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:49:22.510Z",
+  "updatedAt": "2026-12-30T17:19:46.835Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,42 +28,54 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 3019,
-    "projects": 1230
+    "articles": 3036,
+    "projects": 1241
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261229-ETH001",
-        "ART-20261229-GEO001",
-        "ART-20261229-GHA001",
-        "ART-20261229-MAR001",
-        "ART-20261229-MOZ001",
-        "ART-20261229-ROU001",
-        "ART-20261228-MDA001",
-        "ART-20261228-ROU001",
-        "ART-20261228-ROU002",
-        "ART-20261226-GEO001"
+        "ART-20261230-SGP001",
+        "ART-20261230-SGP002",
+        "ART-20261229-VNM001",
+        "ART-20261228-SAU001",
+        "ART-20261228-SGP001",
+        "ART-20261228-SGP002",
+        "ART-20261228-SGP003",
+        "ART-20261228-VNM001",
+        "ART-20261226-VNM003",
+        "ART-20261226-VNM004",
+        "ART-20261230-DOM001",
+        "ART-20261230-FJI001",
+        "ART-20261229-PER001",
+        "ART-20261228-LAO001",
+        "ART-20261228-URY003",
+        "ART-20261227-PER001",
+        "ART-20261226-FJI001"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "GEO-TRANSPORT-SAMGORI-VAZISUBANI-CABLE-CAR",
-        "GHA-ENERGY-KAFODZIDZI-ABROBEANO-THERMAL-POWER-PLANT",
-        "MAR-URBAN-AGHROUD-TOURISM-RESORT",
-        "MOZ-ROAD-R712-NACALA-A-VELHA",
-        "ROU-ROAD-A8-JOSENI-DITRAU",
-        "GEO-ROAD-ARAGVI-RIVER-BRIDGE-REPLACEMENT"
+        "FJI-ENERGY-LAUTOKA-BA-SOLAR-BESS",
+        "SGP-URBAN-HDB-PROJECT-FB-PART-I-1034-HOMES",
+        "SGP-URBAN-HDB-PROJECT-FB-PART-II-940-HOMES",
+        "VNM-IND-PHUMY-IP-INFRA-PHASE2",
+        "LAO-TRANSPORT-CHIANGMAN-LUANGPRABANG-BRIDGE",
+        "SAU-SOCIAL-EXPO-2030-RIYADH-PAVILION-ICON",
+        "SGP-URBAN-GREATER-SOUTHERN-WATERFRONT-KEPPEL-TANJONG-RECLAMATION",
+        "SGP-URBAN-HDB-PROJECT-HJ-535-HOMES",
+        "VNM-TRANSPORT-BATXAT-BASAI-BORDER-BRIDGE",
+        "FJI-URBAN-NABAVATU-RELOCATION",
+        "VNM-AIR-LONGTHANH-INTERNATIONAL-PH2"
       ],
       "updated": [],
       "removed": []
     }
   },
   "latest": {
-    "articleCollectedDate": "2026-12-30",
-    "articlePublishedDate": "2026-12-29",
-    "projectUpdatedDate": "2026-12-29"
+    "articleCollectedDate": "2026-12-31",
+    "articlePublishedDate": "2026-12-30",
+    "projectUpdatedDate": "2026-12-30"
   }
 }
