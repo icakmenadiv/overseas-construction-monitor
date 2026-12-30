@@ -30,6 +30,51 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "BHR-ENERGY-400KV-TRANSMISSION-NETWORK",
+    "프로젝트명": "Bahrain 400 kV Electricity Transmission Network Development",
+    "지역": "중동",
+    "국가": "바레인",
+    "섹터": "에너지",
+    "발주처": "Electricity and Water Authority / Kuwait Fund for Arab Economic Development",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "financing",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-BHR002",
+    "비고": "400kV 망 개발 관련 Kuwait Fund 다섯 번째 대출 협정 체결. 총사업비는 이번 자료에서 확인되지 않음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "BHR-ROAD-SHAIKH-SALMAN-ISA-TOWN-GATE-WIDENING",
+    "프로젝트명": "Shaikh Salman Highway Widening & Isa Town Gate Upgrade",
+    "지역": "중동",
+    "국가": "바레인",
+    "섹터": "교통",
+    "발주처": "Ministry of Works",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "bid-evaluation",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-BHR001",
+    "비고": "7개 응찰 개찰, 평가 중이며 낙찰 미확정. 공식 총사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "GUM-SOC-SIMON-SANCHEZ-HIGH-SCHOOL-REPLACEMENT",
+    "프로젝트명": "Simon Sanchez High School Replacement Project",
+    "지역": "태평양",
+    "국가": "괌",
+    "섹터": "사회인프라",
+    "발주처": "Guam Department of Public Works / Guam Department of Education",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "pre-procurement",
+    "최근 업데이트일": "2026-12-29",
+    "대표 기사 고유값": "ART-20261229-GUM001",
+    "비고": "연방기관의 조달 기술 지원 요청은 탐색 단계이며, 괌 정부의 조달 책임이나 기존 leaseback 구조 변경은 확정되지 않음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "NGA-ROAD-FCT-AREA1-INTERCHANGE",
     "프로젝트명": "Abuja Area 1 Interchange Project",
     "지역": "아프리카",
@@ -42,6 +87,21 @@
     "최근 업데이트일": "2026-12-29",
     "대표 기사 고유값": "ART-20261229-NGA001",
     "비고": "Area 1 Interchange는 Inner Southern Expressway와 Ring Road I 교차부에 위치함. 2.6km 진출입·루프도로와 4경간 교량 2개로 구성되며 CGC Nigeria Limited 시공. 공식 USD 사업비 미확인.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "BHR-TRANSPORT-KING-FAISAL-HIGHWAY-UPGRADE",
+    "프로젝트명": "King Faisal Highway Upgrade (Al Farooq–Al Fateh Interchanges)",
+    "지역": "중동",
+    "국가": "바레인",
+    "섹터": "교통",
+    "발주처": "Ministry of Works",
+    "사업비(달러 기준 추정액)": "USD 202.27mn",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "financing",
+    "최근 업데이트일": "2026-12-28",
+    "대표 기사 고유값": "ART-20261228-BHR001",
+    "비고": "IsDB 금융 최대 USD 180.72mn; 총사업비 USD 202.27mn. 슈라 비준안 승인 후 국왕 비준 절차 및 입찰 진행 중.",
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
@@ -120,6 +180,21 @@
     "대표 기사 정보 분류": "프로젝트 정보"
   },
   {
+    "프로젝트 고유값": "BHR-IND-SALMAN-INDUSTRIAL-CITY-EXPANSION",
+    "프로젝트명": "Salman Industrial City Expansion",
+    "지역": "중동",
+    "국가": "바레인",
+    "섹터": "산업·물류",
+    "발주처": "Ministry of Industry and Commerce / Ministry of Works",
+    "사업비(달러 기준 추정액)": "USD 341.22mn",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "financing",
+    "최근 업데이트일": "2026-12-27",
+    "대표 기사 고유값": "ART-20261227-BHR003",
+    "비고": "IsDB 금융 최대 USD 330.07mn; 슈라가 비준안을 2026-12-27 승인했으며 국왕 비준 절차가 남음.",
+    "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
     "프로젝트 고유값": "COL-TRANSPORT-CALI-CHIPICHAPE-BRIDGE",
     "프로젝트명": "Puente de Chipichape",
     "지역": "중남미",
@@ -163,6 +238,21 @@
     "대표 기사 고유값": "ART-20261227-KAZ001",
     "비고": "2026-12-27 개항 및 첫 여객편 운항 개시. 활주로 2,200m, 터미널 5,500㎡·시간당 150명 처리. 공식 사업비 미확인.",
     "대표 기사 정보 분류": "프로젝트 정보"
+  },
+  {
+    "프로젝트 고유값": "CAN-OIL-TRANSMOUNTAIN-MAINLINE-OPTIMIZATION",
+    "프로젝트명": "Trans Mountain Mainline Optimization Project",
+    "지역": "북미",
+    "국가": "캐나다",
+    "섹터": "석유가스·화학",
+    "발주처": "Trans Mountain Corporation",
+    "사업비(달러 기준 추정액)": "미확인",
+    "사업비 환산 환율 / 기준": "",
+    "현재 단계": "planning",
+    "최근 업데이트일": "2026-12-26",
+    "대표 기사 고유값": "ART-20261226-CAN001",
+    "비고": "CER 규제 심사 중. 210,000 bpd 증산 계획, 펌프장 신설·확장 및 약 30km 신규 관로 포함. 공식 USD 총사업비 미확인; 2027년 봄 착공은 보도상 전망.",
+    "대표 기사 정보 분류": ""
   },
   {
     "프로젝트 고유값": "NPL-ROAD-MUGLING-MALEKHU-BRIDGES",
@@ -1425,21 +1515,6 @@
     "대표 기사 정보 분류": ""
   },
   {
-    "프로젝트 고유값": "BHR-IND-SALMAN-INDUSTRIAL-CITY-EXPANSION",
-    "프로젝트명": "Salman Industrial City Expansion",
-    "지역": "중동",
-    "국가": "바레인",
-    "섹터": "산업·물류",
-    "발주처": "Ministry of Industry and Commerce / Ministry of Works",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
     "프로젝트 고유값": "BHR-ROAD-SHAIKH-JABER-HWY-PH2",
     "프로젝트명": "Shaikh Jaber Al Ahmad Al Sabah Highway Phase Two Development Project",
     "지역": "중동",
@@ -1460,21 +1535,6 @@
     "지역": "중동",
     "국가": "바레인",
     "섹터": "사회인프라",
-    "발주처": "Ministry of Works",
-    "사업비(달러 기준 추정액)": "",
-    "사업비 환산 환율 / 기준": "",
-    "현재 단계": "",
-    "최근 업데이트일": "",
-    "대표 기사 고유값": "",
-    "비고": "",
-    "대표 기사 정보 분류": ""
-  },
-  {
-    "프로젝트 고유값": "BHR-TRANSPORT-KING-FAISAL-HIGHWAY-UPGRADE",
-    "프로젝트명": "King Faisal Highway Upgrade (Al Farooq–Al Fateh Interchanges)",
-    "지역": "중동",
-    "국가": "바레인",
-    "섹터": "교통",
     "발주처": "Ministry of Works",
     "사업비(달러 기준 추정액)": "",
     "사업비 환산 환율 / 기준": "",
