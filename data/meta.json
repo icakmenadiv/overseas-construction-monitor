@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:26:21.298Z",
+  "updatedAt": "2026-12-31T23:28:45.330Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,8 +24,8 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "reconcile",
-    "requestedMode": "reconcile"
+    "mode": "quick",
+    "requestedMode": "quick"
   },
   "counts": {
     "articles": 3114,
@@ -33,52 +33,14 @@
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20261231-POL001",
-        "ART-20261231-POL002",
-        "ART-20261231-TWN001",
-        "ART-20261231-TWN002",
-        "ART-20261230-HKG001",
-        "ART-20261230-HUN001",
-        "ART-20261230-PAN001",
-        "ART-20261230-PAN002",
-        "ART-20261230-POL001",
-        "ART-20261230-POL002",
-        "ART-20261230-TWN001",
-        "ART-20261229-HUN001",
-        "ART-20261229-OMN001",
-        "ART-20261229-OMN002",
-        "ART-20261229-POL001",
-        "ART-20261228-PAN001",
-        "ART-20261228-PAN002"
-      ],
+      "added": [],
       "updated": [],
-      "removed": [
-        "ART-20261229-GUM001",
-        "ART-20261228-GUM001",
-        "ART-20261227-GUM001"
-      ]
+      "removed": []
     },
     "projects": {
-      "added": [
-        "POL-PORT-SWINOUJSCIE-POMERANIA",
-        "POL-ROAD-S19-BOCKI-MALEWICE-CHLEBCZYN",
-        "HKG-RAIL-NORTHERN-LINK-MAIN-SPUR",
-        "HUN-TRANSPORT-MAV-STADLER-GTW-FLEET",
-        "POL-RAIL-LODZ-CROSS-CITY-TUNNEL",
-        "TWN-BRIDGE-MATAIAN-RIVER-RECONSTRUCTION",
-        "OMN-DIGITAL-NATIONAL-CRITICAL-COMMUNICATIONS-NETWORK",
-        "OMN-IND-DUQM-FLAT-GLASS-PV-MANUFACTURING",
-        "POL-SOC-TORUN-CAMERIMAGE-PHASE2",
-        "PAN-PORT-TABOGA-MARITIME-FACILITIES",
-        "PAN-SOCIAL-CIUDAD-JUDICIAL-PANAMA"
-      ],
-      "updated": [
-        "HUN-TRANSPORT-TISZAFURED-HORTOBAGY-CYCLEWAY"
-      ],
-      "removed": [
-        "HKG-URBAN-TO-KWA-WAN-WING-KWONG-DEVELOPMENT"
-      ]
+      "added": [],
+      "updated": [],
+      "removed": []
     }
   },
   "latest": {
