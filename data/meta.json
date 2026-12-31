@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:09:06.797Z",
+  "updatedAt": "2026-12-31T23:26:21.298Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -24,70 +24,66 @@
       "articles": "csv-export",
       "projects": "csv-export"
     },
-    "mode": "quick",
-    "requestedMode": "quick"
+    "mode": "reconcile",
+    "requestedMode": "reconcile"
   },
   "counts": {
-    "articles": 3100,
-    "projects": 1269
+    "articles": 3114,
+    "projects": 1279
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261230-IDN001",
-        "ART-20261230-IDN002",
-        "ART-20261230-UAE001",
-        "ART-20261230-UAE002",
-        "ART-20261230-UAE003",
-        "ART-20261230-USA001",
-        "ART-20261229-IDN001",
-        "ART-20261229-PHL002",
-        "ART-20261229-PHL003",
-        "ART-20261229-USA001",
-        "ART-20261228-IDN001",
-        "ART-20261228-IDN002",
-        "ART-20261228-IDN003",
-        "ART-20261228-PHL001",
-        "ART-20261228-USA001",
-        "ART-20261228-USA002",
-        "ART-20261230-NZL001",
-        "ART-20261230-PRY001",
-        "ART-20261230-SLV001",
-        "ART-20261229-BOL001",
-        "ART-20261229-PRY001",
-        "ART-20261229-WSM001"
+        "ART-20261231-POL001",
+        "ART-20261231-POL002",
+        "ART-20261231-TWN001",
+        "ART-20261231-TWN002",
+        "ART-20261230-HKG001",
+        "ART-20261230-HUN001",
+        "ART-20261230-PAN001",
+        "ART-20261230-PAN002",
+        "ART-20261230-POL001",
+        "ART-20261230-POL002",
+        "ART-20261230-TWN001",
+        "ART-20261229-HUN001",
+        "ART-20261229-OMN001",
+        "ART-20261229-OMN002",
+        "ART-20261229-POL001",
+        "ART-20261228-PAN001",
+        "ART-20261228-PAN002"
       ],
       "updated": [],
-      "removed": []
+      "removed": [
+        "ART-20261229-GUM001",
+        "ART-20261228-GUM001",
+        "ART-20261227-GUM001"
+      ]
     },
     "projects": {
       "added": [
-        "IDN-TRANSPORT-BOGOR-TRAM-LINE",
-        "IDN-WATER-JAKARTA-CONDET-SEMANAN-WTP",
-        "UAE-IND-AL-TAWEELAH-RESTORATION",
-        "PHL-DIGITAL-AUTOMATED-FARE-COLLECTION-SYSTEM",
-        "PHL-SOC-PPP-SCHOOL-INFRASTRUCTURE-PHASE-III",
-        "USA-TRANSPORT-RIVERSIDE-MARKET-STREET-BRIDGE",
-        "IDN-URBAN-NUSANTARA-NEW-CAPITAL",
-        "PHL-SOC-PHILIPPINE-INTERNATIONAL-EXHIBITION-CENTER-PHASE1",
-        "NZL-SOCIAL-ANGLESEA-ORTHOPAEDIC-HOSPITAL",
-        "SLV-TRANSPORT-PACIFIC-AIRPORT"
+        "POL-PORT-SWINOUJSCIE-POMERANIA",
+        "POL-ROAD-S19-BOCKI-MALEWICE-CHLEBCZYN",
+        "HKG-RAIL-NORTHERN-LINK-MAIN-SPUR",
+        "HUN-TRANSPORT-MAV-STADLER-GTW-FLEET",
+        "POL-RAIL-LODZ-CROSS-CITY-TUNNEL",
+        "TWN-BRIDGE-MATAIAN-RIVER-RECONSTRUCTION",
+        "OMN-DIGITAL-NATIONAL-CRITICAL-COMMUNICATIONS-NETWORK",
+        "OMN-IND-DUQM-FLAT-GLASS-PV-MANUFACTURING",
+        "POL-SOC-TORUN-CAMERIMAGE-PHASE2",
+        "PAN-PORT-TABOGA-MARITIME-FACILITIES",
+        "PAN-SOCIAL-CIUDAD-JUDICIAL-PANAMA"
       ],
       "updated": [
-        "USA-SOC-EAST-POTOMAC-PARK-GOLF-LINKS",
-        "IDN-OILGAS-MASELA-ABADI-LNG",
-        "ARM-TRANSPORT-ZVARTNOTS-AIRPORT-NEW-TERMINAL",
-        "PAK-TRANSPORT-KARACHI-PORT-QAYUMABAD-CORRIDOR",
-        "PAK-WATER-STAR-WASH-PHASE1",
-        "SDN-TRANSPORT-HALFAYA-BRIDGE-REHABILITATION",
-        "SDN-WATER-SAWAKIN-PORT-SUDAN-VILLAGE-REHAB"
+        "HUN-TRANSPORT-TISZAFURED-HORTOBAGY-CYCLEWAY"
       ],
-      "removed": []
+      "removed": [
+        "HKG-URBAN-TO-KWA-WAN-WING-KWONG-DEVELOPMENT"
+      ]
     }
   },
   "latest": {
     "articleCollectedDate": "2027-01-01",
     "articlePublishedDate": "2026-12-31",
-    "projectUpdatedDate": "2026-12-30"
+    "projectUpdatedDate": "2026-12-31"
   }
 }
