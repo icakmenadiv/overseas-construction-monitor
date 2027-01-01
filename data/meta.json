@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:28:45.330Z",
+  "updatedAt": "2027-01-01T03:55:21.954Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,18 +28,43 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 3114,
-    "projects": 1279
+    "articles": 3127,
+    "projects": 1286
   },
   "diff": {
     "articles": {
-      "added": [],
+      "added": [
+        "ART-20261231-BRA001",
+        "ART-20261231-MNG001",
+        "ART-20261231-SRB001",
+        "ART-20261230-GBR001",
+        "ART-20261230-MMR001",
+        "ART-20261230-MNG001",
+        "ART-20261230-MNG002",
+        "ART-20261229-GBR002",
+        "ART-20261229-SRB003",
+        "ART-20261229-SRB004",
+        "ART-20261229-SRB005",
+        "ART-20261228-BRA001",
+        "ART-20261228-MNG003"
+      ],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [],
-      "updated": [],
+      "added": [
+        "MNG-TRANSPORT-ULAANBAATAR-RAILWAY-CROSSING-UNDERPASSES",
+        "SRB-TRANSPORT-MORAVA-CORRIDOR",
+        "MMR-PORT-KYAUKPYU-DEEPSEA-SEZ",
+        "MNG-TRANSPORT-ULAANBAATAR-METRO",
+        "BRA-TRANSPORT-NOVA-LIMA-AVENIDA-LINHA-FERREA",
+        "SRB-WATER-NIS-WATER-SEWER-NETWORK-FRAMEWORK",
+        "MNG-URBAN-GREEN-HOUSING-PHASE2"
+      ],
+      "updated": [
+        "GBR-TRANSPORT-HS2-PHASE-1",
+        "SRB-SOC-EXPO-2027-BELGRADE-EXHIBITION-COMPLEX"
+      ],
       "removed": []
     }
   },
