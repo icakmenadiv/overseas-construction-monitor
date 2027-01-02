@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:34:49.849Z",
+  "updatedAt": "2027-01-02T19:38:18.723Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -33,50 +33,13 @@
   },
   "diff": {
     "articles": {
-      "added": [
-        "ART-20270102-FJI001",
-        "ART-20270102-FJI002",
-        "ART-20261230-TUN002",
-        "ART-20261231-DOM001",
-        "ART-20261231-GHA001",
-        "ART-20261231-GHA002",
-        "ART-20261231-TUN001",
-        "ART-20261231-TUN002",
-        "ART-20261231-TUN003",
-        "ART-20261230-DOM002",
-        "ART-20261230-DOM003",
-        "ART-20261230-TUN001",
-        "ART-20261230-URY001",
-        "ART-20261230-URY002",
-        "ART-20270102-PER003",
-        "ART-20261229-DOM001",
-        "ART-20261229-TUN001",
-        "ART-20261229-TUN002",
-        "ART-20270102-000001",
-        "ART-20270102-PER001",
-        "ART-20270102-PER002"
-      ],
+      "added": [],
       "updated": [],
       "removed": []
     },
     "projects": {
-      "added": [
-        "FJI-WASTE-SIGATOKA-DUMPSITE-REMEDIATION",
-        "DOM-PORT-MANZANILLO-TOURISM-TERMINAL",
-        "GHA-ROAD-ACCRA-KUMASI-EXPRESSWAY",
-        "DOM-PORT-MANZANILLO-LOGISTICS-TERMINAL-FACILITIES",
-        "TUN-ENERGY-BORJ-BOURGUIBA-PV-200MW-100MWH",
-        "URY-AIR-ROCHA-INTERNATIONAL-AIRPORT",
-        "URY-ENERGY-FRAY-BENTOS-SOLAR-PARK",
-        "PER-RAIL-LIMA-CHOSICA",
-        "PER-TRANSPORT-AREQUIPA-COLCA-TOURISM-CORRIDOR",
-        "TUN-ENERGY-STEG-BESS-7SITES-214MW-421MWH",
-        "TUN-TRANSPORT-GATE-OF-AFRICA-CORRIDOR"
-      ],
-      "updated": [
-        "TUN-PORT-ENFIDHA-DEEPWATER",
-        "TUN-ENERGY-ELMED-INTERCONNECTOR"
-      ],
+      "added": [],
+      "updated": [],
       "removed": []
     }
   },
