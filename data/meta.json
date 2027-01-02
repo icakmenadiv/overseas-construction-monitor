@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:28:45.090Z",
+  "updatedAt": "2027-01-02T00:53:12.323Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -25,48 +25,29 @@
       "projects": "csv-export"
     },
     "mode": "quick",
-    "requestedMode": "reconcile"
+    "requestedMode": "quick"
   },
   "counts": {
-    "articles": 3174,
-    "projects": 1313
+    "articles": 3177,
+    "projects": 1315
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20270101-KAZ001",
-        "ART-20261231-DZA001",
-        "ART-20261231-DZA002",
-        "ART-20261231-DZA003",
-        "ART-20261231-KAZ001",
-        "ART-20261231-NGA001",
-        "ART-20261230-AUS001",
-        "ART-20261230-DZA001",
-        "ART-20261230-NGA001"
+        "ART-20261230-CAN001",
+        "ART-20261229-CAN001",
+        "ART-20261229-CAN002"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "DZA-PORT-ANNABA-PHOSPHATE-EXPANSION",
-        "DZA-WATER-SOUTH-SOUTH-TINDOUF-TRANSFER",
-        "AUS-DIGITAL-SWANBANK-DATA-CENTRE",
-        "KAZ-URBAN-ALMATY-SQUARE-MIXED-USE",
-        "NGA-ROAD-FCT-GAMES-VILLAGE-INTERCHANGE"
+        "CAN-IND-CARIBOO-GOLD-PROJECT",
+        "CAN-TRANSPORT-GRAYS-BAY-ROAD-PORT"
       ],
       "updated": [
-        "DZA-RAIL-EASTERN-MINING-LINE",
-        "DZA-RAIL-LAGHOUAT-GHARDAIA-ELMENEA",
-        "BGD-PORT-BAY-TERMINAL-PSA-FIRST-TERMINAL",
-        "BGD-TRANSPORT-KALURGHAT-RAIL-ROAD-BRIDGE",
-        "BGD-TRANSPORT-TORA-SECOND-BRIDGE",
-        "IND-ROAD-BAR-BILARA-JODHPUR-NH25-OM",
-        "IND-ROAD-BIHAR-CONNECTIVITY-SUSTAINABILITY",
-        "IND-TRANSPORT-JAIPUR-METRO-PHASE-II",
-        "IND-WATER-PUDUCHERRY-URBAN-LIVABILITY",
-        "MYS-TRANSPORT-JOHOR-BAHRU-SINGAPORE-RTS-LINK",
-        "RUS-ROAD-TSKAD-LENINGRADSKOE-HWY-INTERCHANGE-PHASE2"
+        "BHR-ENERGY-400KV-TRANSMISSION-NETWORK"
       ],
       "removed": []
     }
