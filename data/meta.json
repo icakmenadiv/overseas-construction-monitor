@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:53:12.323Z",
+  "updatedAt": "2027-01-02T07:16:09.491Z",
   "source": {
     "spreadsheetId": "11WmfuDj7FSk5LRvEB2CArVETZOA9NgpySLYscG223-E",
     "resultGid": "748239675",
@@ -28,26 +28,32 @@
     "requestedMode": "quick"
   },
   "counts": {
-    "articles": 3177,
-    "projects": 1315
+    "articles": 3186,
+    "projects": 1317
   },
   "diff": {
     "articles": {
       "added": [
-        "ART-20261230-CAN001",
-        "ART-20261229-CAN001",
-        "ART-20261229-CAN002"
+        "ART-20261231-MAR001",
+        "ART-20261231-MDA001",
+        "ART-20261230-ETH001",
+        "ART-20261230-GEO001",
+        "ART-20261230-TKM001",
+        "ART-20261230-TKM002",
+        "ART-20261229-GUM001",
+        "ART-20261229-ROU002",
+        "ART-20261229-ROU003"
       ],
       "updated": [],
       "removed": []
     },
     "projects": {
       "added": [
-        "CAN-IND-CARIBOO-GOLD-PROJECT",
-        "CAN-TRANSPORT-GRAYS-BAY-ROAD-PORT"
+        "TKM-SOC-ARKADAG-RUHY-MOSQUE",
+        "ROU-RAIL-BUCHAREST-ILFOV-METROPOLITAN-TRAIN"
       ],
       "updated": [
-        "BHR-ENERGY-400KV-TRANSMISSION-NETWORK"
+        "ETH-AIR-BISHOFTU-INTERNATIONAL-AIRPORT"
       ],
       "removed": []
     }
